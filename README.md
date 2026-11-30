@@ -51,7 +51,7 @@ The problem with such an approach is, that this would make it difficult to build
 
 ## Instructional Examples
 
-In this section, some instructional examples of the data are listed. The examples are chosen to show the different types of relationships and events that can happen in the political party data.
+In this section, some instructional examples of the data are listed. The examples are chosen to show the different types of relationships and events that can happen in the political party data. These examples can be understood best with the help of the [version.link schema](https://version.link) and the following [image](images/party-motions.png).
 
 ### Successor-of Event
 
