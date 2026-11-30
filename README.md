@@ -13,7 +13,7 @@ The conversion is done by using Jupyter notebooks in the folder `notebooks`. The
 - `2a_I14Y.ipynb` contains all the necessary code to convert the JSON files from `1_json.ipynb` into an I14Y concept and upload it to the I14Y platform. It also contains the logic to decide whether a new version of the concept needs to be pushed to the I14Y platform or not.
 - `2b_LINDAS.ipynb` contains all the necessary code to convert the JSON files from `1_json.ipynb` into a LINDAS Shared Dimension in RDF according to the version.link schema and upload it to the LINDAS platform.
 - `3_queries.ipynb` contains some example queries to work with the LINDAS data.
-- `4_delete.ipynb` contains the code to delete the LINDAS Shared Dimension and the I14Y concept from the respective platforms.
+- `4_delete.ipynb` contains the code to delete the data from LINDAS (I14Y data can be deleted via Web UI).
 
 ## version.link
 
