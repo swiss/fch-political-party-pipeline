@@ -6,9 +6,9 @@ source_comment: ",,,,
 2,44,2,,,year,1848-07-01T12:00:00,,,exact,1978-11-19T12:00:00,,
 3,46,2,,,exact,1978-11-19T12:00:00,,,,,,
 4,220,3,,,year,1926-06-30T12:00:00,,,year,1935-06-30T12:00:00,,
-5,180,3,,,exact,1935-06-30T12:00:00,,,,,,
-6,9,4,,,year,1849-07-01T12:00:00,,,year,1869-07-01T12:00:00,,
-7,7,4,,,year,1869-07-01T12:00:00,,,,,,
+5,180,3,,,year,1935-06-30T12:00:00,,,,,,
+6,9,4,,,year,1849-06-30T12:00:00,,,year,1869-06-30T12:00:00,,
+7,7,4,,,year,1869-06-30T12:00:00,,,,,,
 8,7,5,,,exact,1848-11-16T12:00:00,,"page_number_string: 
 notes: 
 source_full_citation: Bundesrat. (2025). Alle Bundesrätinnen und Bundesräte. Abgerufen am 7. November 2025 von https://www.admin.ch/gov/de/start/bundesrat/geschichte-des-bundesrats/bundesraete-und-ihre-wahl.html
@@ -26,7 +26,7 @@ source_comment: ",,,,
 19,151,9,,,year,1931-06-30T12:00:00,,,year,1943-06-30T12:00:00,,
 20,168,9,,,year,1923-06-30T12:00:00,,,year,1931-06-30T12:00:00,,
 21,157,9,,,year,1911-06-30T12:00:00,,,year,1923-06-30T12:00:00,,
-22,64,10,,,exact,1972-06-30T12:00:00,,,,,,
+22,64,10,,,year,1972-06-30T12:00:00,,,,,,
 23,7,11,,,year,1888-06-30T12:00:00,,,,,,
 24,100,12,,,exact,2008-09-14T12:00:00,,,,,,
 25,130,12,,,month,1875-05-15T12:00:00,,"page_number_string: 89-90, 96-97
@@ -39,16 +39,10 @@ notes:
 source_full_citation: Statistisches Amt des Kantons Zürich. (2021). Statistisches Jahrbuch des Kantons Zürich 2021. Statistisches Amt des Kantons Zürich. https://www.zh.ch/de/politik-staat/statistik-daten/datenkatalog.html#/datasets/124@statistisches-amt-kanton-zuerich
 source_comment: "
 28,223,3,,,exact,1917-07-08T12:00:00,,,exact,1923-04-15T12:00:00,,
-29,196,3,,,year,1878-07-01T12:00:00,,"page_number_string: 115
-notes: 
-source_full_citation: Hohl, A. (2000). Der Kampf um die Grösse des Kantonsrates. In Staatsarchiv des Kantons Zürich (Hrsg.), Kleine Zürcher Verfassungsgeschichte 1218-2000 (S. 115-117). Chronos.
-source_comment: ",multiyear,1890-07-01T12:00:00,,"page_number_string: 115
-notes: 
-source_full_citation: Hohl, A. (2000). Der Kampf um die Grösse des Kantonsrates. In Staatsarchiv des Kantons Zürich (Hrsg.), Kleine Zürcher Verfassungsgeschichte 1218-2000 (S. 115-117). Chronos.
-source_comment: "
-30,222,3,,,year,1869-07-01T12:00:00,,,multiyear,1878-07-01T12:00:00,,
-31,243,3,,,year,1902-07-01T12:00:00,,,multiyear,1911-07-01T12:00:00,,
-32,219,3,,,year,1911-07-01T12:00:00,,,exact,1917-07-08T12:00:00,,
+29,196,3,,,year,1878-06-30T12:00:00,,,year,1890-06-30T12:00:00,,
+30,222,3,,,year,1869-06-30T12:00:00,,,year,1878-06-30T12:00:00,,
+31,243,3,,,year,1902-06-30T12:00:00,,,year,1911-06-30T12:00:00,,
+32,219,3,,,year,1911-06-30T12:00:00,,,exact,1917-07-08T12:00:00,,
 33,80,14,,,year,1926-06-30T12:00:00,,,year,1983-06-30T12:00:00,,
 34,84,14,,,year,1983-06-30T12:00:00,,,year,1995-06-30T12:00:00,,
 35,90,14,,,year,1995-06-30T12:00:00,,,,,,
@@ -107,7 +101,7 @@ source_comment: "
 88,147,33,,,year,1912-06-30T12:00:00,,,year,1921-06-30T12:00:00,,
 89,125,33,,,year,1904-06-30T12:00:00,,,year,1912-06-30T12:00:00,,
 90,108,33,,,year,1896-06-30T12:00:00,,,year,1904-06-30T12:00:00,,
-91,5,34,,,year,1856-07-01T12:00:00,,,,,,
+91,5,34,,,year,1856-06-30T12:00:00,,,,,,
 92,60,35,,,exact,2008-09-28T12:00:00,,,,,,
 93,80,35,,,year,1964-06-30T12:00:00,,,exact,2008-09-28T12:00:00,,
 94,82,35,,,year,1956-06-30T12:00:00,,,year,1964-06-30T12:00:00,,

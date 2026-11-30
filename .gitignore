@@ -13,5 +13,6 @@ wheels/
 .DS_Store
 
 # Environment files
+.env
 .env.int
 .env.prod
