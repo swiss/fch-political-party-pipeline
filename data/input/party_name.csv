@@ -111,7 +111,7 @@ source_comment:
 page_number_string: 35
 notes: 
 source_full_citation: Altermatt, U. (2012). Das historische Dilemma der CVP. hier+jetzt.
-source_comment: ",de-CH,KCSVP,Konservativ-Christlichsoziale Volkspartei,KCSVP,,,,fr-CH,PCSC,Parti chrétien-social conservateur,PDSC,,,,,,,,,,,year,1957-07-01T12:00:00,,,year,1970-07-01T12:00:00,,,,,,,,,
+source_comment: ",de-CH,KCSVP,Konservativ-Christlichsoziale Volkspartei,KCSVP,,,,fr-CH,PCSC,Parti chrétien-social conservateur,PDSC,,,,,,,,,,,year,1957-07-01T12:00:00,,,exact,1970-12-12T12:00:00,,,,,,,,,
 13,10,,"page_number_string: 
 notes: 
 source_full_citation: CVP Schweiz. (2013). Statuten der CVP Schweiz. Abgerufen am 23. September 2025 von https://web.archive.org/web/20191012000043/https://www.cvp.ch/sites/default/files/Statuten_2013-d.pdf
@@ -999,7 +999,7 @@ source_comment: ",de-CH,,Liberal-Demokratische Bürgerpartei,LDP BS,,,,,,,,,,,,,
 161,92,,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Liberal-Demokratische Partei (Basel-Stadt). Abgerufen am 23. Januar 2026 von https://de.wikipedia.org/wiki/Liberal-Demokratische_Partei_(Basel-Stadt)
-source_comment: ",de-CH,LDP,Liberal-Demokratische Partei Basel-Stadt,LDP BS,,,,,,,,,,,,,,,,,,year,1978-07-01T12:00:00,,,,,,,,,,,,,
+source_comment: ",de-CH,LDP,Liberal-Demokratische Partei Basel-Stadt,LDP BS,,,,,,,,,,,,,,,,,,year,1978-07-01T12:00:00,,,exact,2009-01-01T12:00:00,,,,,,,,,
 162,91,,"page_number_string: 
 notes: 
 source_full_citation: Basler Stadtbuch. (2026). Chronik. Abgerufen am 23. Januar 2026 von https://www.baslerstadtbuch.ch/chronik/1905/02/13/der-vorstand-der-neu-organisierten-liberalen-partei-des-kantons-basel-stadt-konstituiert-sich.html
@@ -1727,13 +1727,13 @@ source_comment: ",de-CH,SP-SZ,Sozialdemokratische Partei des Kantons Schwyz,SP S
 293,183,,"page_number_string: 
 notes: 
 source_full_citation: FDP.Die Liberalen Kanton Schwyz. (2026). Geschichte. Abgerufen am 16. März 2026 von https://www.fdp-sz.ch/partei/geschichte
-source_comment: ",de-CH,LVP,Liberale-Volkspartei des Kantons Schwyz,LVP SZ,,,,,,,,,,,,,,,,,,unknown,1912-07-01T12:00:00,,,year,2000-07-01T12:00:00,,,,,,,,,
+source_comment: ",de-CH,LVP,Liberale Volkspartei des Kantons Schwyz,LVP SZ,,,,,,,,,,,,,,,,,,unknown,1912-07-01T12:00:00,,,year,2000-07-01T12:00:00,,,,,,,,,
 294,183,,"page_number_string: 
 notes: 
 source_full_citation: FDP Kanton Schwyz. (2002). Willkommen. Abgerufen am 16. März 2026 von https://web.archive.org/web/20020810215313/http:/www.fdp-sz.ch/01-news/fdp.htm
 source_comment: ",de-CH,FDP Kanton Schwyz,Freisinnig-Demokratische Partei des Kantons Schwyz,FDP SZ,,,,,,,,,,,,,,,,,,year,2000-07-01T12:00:00,,,multiyear,2008-01-01T12:00:00,,,,,,,,,
 295,183,"note_translations: languages_code: de-CH
-note: Die Namensänderung erfolgte spätestens im März 2009.",,de-CH,,FDP.Die Liberalen Kanton Schwyz,FDPLIB SZ,,,,,,,,,,,,,,,,,,multiyear,2008-01-01T12:00:00,,,,,,,,,,,,,
+note: Die Namensänderung erfolgte spätestens im März 2009.",,de-CH,,FDP.Die Liberalen Kanton Schwyz,FDP.Lib SZ,,,,,,,,,,,,,,,,,,multiyear,2008-01-01T12:00:00,,,,,,,,,,,,,
 296,184,,,de-CH,CVP SZ,Christlichdemokratische Volkspartei des Kantons Schwyz,CVP SZ,,,,,,,,,,,,,,,,,,exact,1971-11-27T12:00:00,,,exact,2021-08-26T12:00:00,,,,,,,,,
 297,184,,,de-CH,Mitte SZ,Die Mitte Schwyz,Mitte SZ,,,,,,,,,,,,,,,,,,exact,2021-08-26T12:00:00,,,,,,,,,,,,,
 298,185,"note_translations: languages_code: de-CH
@@ -1987,7 +1987,7 @@ source_comment: ",de-CH,SP Kanton Zug,Sozialdemokratische Partei des Kantons Zug
 355,223,,"page_number_string: 
 notes: 
 source_full_citation: FDP.Die Liberalen Kanton Zug. (2012). Statuten der FDP.Die Liberalen Zug. Abgerufen am 13. April 2026 von https://www.fdp-zg.ch/fileadmin/groups/147/Zug_Kanton/pdf/fdp_statuten_20120329_ohne_anhang-b.pdf
-source_comment: ",de-CH,,FDP.Die Liberalen Zug,FDPLIB ZG,,,,,,,,,,,,,,,,,,multiyear,2010-01-01T12:00:00,,,,,,,,,,,,,
+source_comment: ",de-CH,,FDP.Die Liberalen Zug,FDP.Lib ZG,,,,,,,,,,,,,,,,,,multiyear,2010-01-01T12:00:00,,,,,,,,,,,,,
 356,224,,"page_number_string: 
 notes: 
 source_full_citation: Morosoli, R. (2013). Kanton Zug: Der Staat im 19. und 20. Jahrhundert, Politische Geschichte und Verfassungsgeschichte. In Historisches Lexikon der Schweiz (HLS). Abgerufen am 13. April 2026 von https://hls-dhs-dss.ch/de/articles/007373/2019-04-24/#HPolitischeGeschichteundVerfassungsgeschichte
@@ -2256,7 +2256,7 @@ source_comment: ",fr-CH,,Ecologie et Solidarité,E&S FR,,,,,,,,,,,,,,,,,,year,19
 400,248,,"page_number_string: 170
 notes: 
 source_full_citation: Müller, H. (1918). Der schweizerische Grütliverein und die ""Junge Schweiz"". Wissen und Leben, 20, 168-175. https://doi.org/10.5169/seals-749829
-source_comment: ",de-CH,,Grütliverein,Grüt.,,,,fr-CH,,Société du Grutli,Grut.,,,,,,,,,,,exact,1838-05-20T12:00:00,,,year,1925-07-01T12:00:00,,,,,,,,,
+source_comment: ",de-CH,,Grütliverein,Grüt.,,,,fr-CH,,Société du Grutli,Grut.,,,,,,,,,,,exact,1838-05-20T12:00:00,,,year,1917-07-01T12:00:00,,,,,,,,,
 401,249,,"page_number_string: 
 notes: 
 source_full_citation: SVP Kanton Solothurn. (2002). Statuten. Abgerufen am 21. April 2026 von https://www.svp-so.ch/wp-content/uploads/sites/24/SVP-SO_Statuten.pdf
@@ -2727,7 +2727,7 @@ source_comment: ",de-CH,APSG,Auto-Partei St.Gallen,AP SG,,,,,,,,,,,,,,,,,,year,1
 497,311,,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Die Mitte Graubünden. Abgerufen am 13. Mai 2026 von https://de.wikipedia.org/wiki/Die_Mitte_Graub%C3%Bcnden
-source_comment: ",de-CH,,Demokratische Partei Graubündens,Dem. GR,,,,,,,,,,,,,,,,,,exact,1919-09-14T12:00:00,,,year,1971-07-01T12:00:00,,,,,,,,,
+source_comment: ",de-CH,,Demokratische Partei Graubündens,Dem. GR,,,,,,,,,,,,,,,,,,exact,1919-09-14T12:00:00,,,year,1971-09-22T12:00:00,,,,,,,,,
 498,311,,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Die Mitte Graubünden. Abgerufen am 13. Mai 2026 von https://de.wikipedia.org/wiki/Die_Mitte_Graub%C3%Bcnden
@@ -2736,7 +2736,7 @@ source_comment:
 page_number_string: 
 notes: 
 source_full_citation: SVP Kanton Graubünden. (2001). Statuten. Abgerufen am 13. Mai 2026 von https://web.archive.org/web/20080216091250/http:/www.svp-gr.ch/Daten/framegesamt.htm
-source_comment: ",de-CH,SVP Graubünden,Schweizerische Volkspartei Graubünden,SVP GR,,,,,,,,,,,,,,,,,,year,1971-07-01T12:00:00,,,exact,2008-06-16T12:00:00,,,,,,,,,
+source_comment: ",de-CH,SVP Graubünden,Schweizerische Volkspartei Graubünden,SVP GR,,,,,,,,,,,,,,,,,,year,1971-09-22T12:00:00,,,exact,2008-06-16T12:00:00,,,,,,,,,
 499,311,,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Die Mitte Graubünden. Abgerufen am 13. Mai 2026 von https://de.wikipedia.org/wiki/Die_Mitte_Graub%C3%Bcnden
@@ -3111,7 +3111,7 @@ source_full_citation: PRD canton de Vaud. (2007). Présentation. Consulté le 02
 source_comment: ",fr-CH,PRDV,Parti radical-démocratique vaudois,PRD VD,,,,,,,,,,,,,,,,,,year,1845-07-01T12:00:00,,,exact,2012-09-05T12:00:00,,,,,,,,,
 577,362,,"page_number_string: 
 notes: 
-source_full_citation: PLR canton de Vaud. (2026). Fusion libérale-radicale. Consulté le 02 juin 2026, sur https://www.plr-vd.ch/parti/histoire-du-parti/fusion-liberale-radicale
+source_full_citation: PLR canton de Vaud. (2026). Fusion libérale-radicale. Consulté le 22 novembre 2026, sur https://web.archive.org/web/20261122221140/https://www.plr-vd.ch/parti/histoire-du-parti/fusion-liberale-radicale
 source_comment: ",fr-CH,PLRV,PLR.Les Libéraux-Radicaux Vaud,PLR VD,,,,,,,,,,,,,,,,,,exact,2012-09-26T12:00:00,,,,,,,,,,,,,
 578,363,,"page_number_string: 
 notes: 
@@ -3120,7 +3120,7 @@ source_comment:
 
 page_number_string: 
 notes: 
-source_full_citation: PLR canton de Vaud. (2026). Fusion libérale-radicale. Consulté le 02 juin 2026, sur https://www.plr-vd.ch/parti/histoire-du-parti/fusion-liberale-radicale
+source_full_citation: PLR canton de Vaud. (2026). Fusion libérale-radicale. Consulté le 22 novembre 2026, sur https://web.archive.org/web/20261122221140/https://www.plr-vd.ch/parti/histoire-du-parti/fusion-liberale-radicale
 source_comment: ",fr-CH,PLV,Parti libéral vaudois,PL VD,,,,,,,,,,,,,,,,,,year,1913-07-01T12:00:00,,,exact,2012-09-26T12:00:00,,,,,,,,,
 579,364,,"page_number_string: 
 notes: 
@@ -3492,7 +3492,12 @@ source_comment: ",de-CH,POCH,Progressive Organisationen der Schweiz,POCH,,,,fr-C
 653,93,,"page_number_string: 322
 notes: 
 source_full_citation: Lüthi, W. (1984). Parteien. In L. Burckhardt, R. Frey, G. Kreis & G. Schmid (Hrsg.), Das politische System Basel-Stadt. Geschichte, Strukturen, Institutionen , Politikbereiche (S. 319-332). Verlag Helbing & Lichtenhahn.
-source_comment: ",de-CH,,Standesring BS,LdU BS,,,,,,,,,,,,,,,,,,year,1937-07-01T12:00:00,,,,,,,,,,,,,
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: LdU Schweiz (11. Juni 1937). Landesring der Unabhängigen: Mitteilungen über die Organisation. Die Tat. Abgerufen am 25. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=DTT19370611-01.2.10
+source_comment: ",de-CH,,Standesring der Unabhängigen Baselstadt,LdU BS,,,,,,,,,,,,,,,,,,exact,1937-03-09T12:00:00,,,unknown,1999-12-04T12:00:00,,,,,,,,,
 654,409,,"page_number_string: 322
 notes: 
 source_full_citation: Lüthi, W. (1984). Parteien. In L. Burckhardt, R. Frey, G. Kreis & G. Schmid (Hrsg.), Das politische System Basel-Stadt. Geschichte, Strukturen, Institutionen , Politikbereiche (S. 319-332). Verlag Helbing & Lichtenhahn.
@@ -3990,3 +3995,52 @@ source_comment: ",fr-CH,LJS,Libertés et Justice sociale,LJS GE,,,,,,,,,,,,,,,,,
 notes: 
 source_full_citation: Das-Was canton de Fribourg. (2026). Contact. Consulté le 12 novembre 2026, sur https://www.daswas.ch/index.html
 source_comment: ",de-CH,Das-Was,Würde Aktion Solidarität,Das-Was FR,,,,fr-CH,Das-Was,Dignité Action Solidarité,Das-Was FR,,,,,,,,,,,multimonth,2026-01-01T12:00:00,,,,,,,,,,,,,
+747,248,,"page_number_string: 34
+notes: 
+source_full_citation: Rauber, M. (2023). Zerrissen zwischen Sozialismus und Freisinn. Die letzten zehn Jahre des Schweizerischen Grütlivereins (1915 – 1925). [Masterarbeit Universität Bern].
+source_comment: ",de-CH,,Grütliverein - Sozialdemokratische Volkspartei der Schweiz,Grüt.,,,,,,,,,,,,,,,,,,year,1917-07-01T12:00:00,,,year,1925-07-01T12:00:00,,,,,,,,,
+748,92,,"page_number_string: 1
+notes: 
+source_full_citation: LDP Kanton Basel-Stadt. (2026). Statuten. Abgerufen am 22. November 2026 von https://web.archive.org/web/20261122224545/https://www.ldp.ch/statuten
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: Bernath, M., Bühlmann, M., Hohl, S. & Schoenholtz, S. (2025). Ausgewählte Beiträge zur Schweizer Politik: Dossier: Die Fusion von LPS und FDP, 2003-2013. Année Politique Suisse. Abgerufen am 09. September 2025 von https://anneepolitique.swiss/dossiers/384-dossier-die-fusion-von-lps-und-fdp
+source_comment: ",de-CH,LDP,Liberal-Demokratische Partei Basel-Stadt,LDP BS,,,,,,,,,,,,,,,,,,year,2013-07-01T12:00:00,,"page_number_string: 
+notes: 
+source_full_citation: Bernath, M., Bühlmann, M., Hohl, S. & Schoenholtz, S. (2025). Ausgewählte Beiträge zur Schweizer Politik: Dossier: Die Fusion von LPS und FDP, 2003-2013. Année Politique Suisse. Abgerufen am 09. September 2025 von https://anneepolitique.swiss/dossiers/384-dossier-die-fusion-von-lps-und-fdp
+source_comment: ",,,,,,,,,,,
+749,92,,"page_number_string: 
+notes: 
+source_full_citation: Bernath, M., Bühlmann, M., Hohl, S. & Schoenholtz, S. (2025). Ausgewählte Beiträge zur Schweizer Politik: Dossier: Die Fusion von LPS und FDP, 2003-2013. Année Politique Suisse. Abgerufen am 09. September 2025 von https://anneepolitique.swiss/dossiers/384-dossier-die-fusion-von-lps-und-fdp
+source_comment: 
+
+page_number_string: 17
+notes: 
+source_full_citation: FDP.Die Liberalen Schweiz. (2009). Statuten. Abgerufen am 12. September 2025 von https://web.archive.org/web/20150924011318/http://www.fdp.ch/images/stories/20140111_Statuten_FDP_Die_Liberalen_d.pdf
+source_comment: ",de-CH,LDP,Die Liberalen LDP,LDP BS,,,,,,,,,,,,,,,,,,exact,2009-01-01T12:00:00,,,year,2013-07-01T12:00:00,,,,,,,,,
+750,463,,"page_number_string: 
+notes: 
+source_full_citation: LdU Kanton Zürich. (1967). Wahlzettel für die Wahl von 2 Mitgliedern des Ständerats. Zürcher Oberländer. Abgerufen am 23. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=ZOB19671028-01.2.52.1
+source_comment: ",de-CH,,Landesring Kanton Zürich,LdU ZH,,,,,,,,,,,,,,,,,,year,1936-07-01T12:00:00,,,year,1999-07-01T12:00:00,,,,,,,,,
+751,53,,"page_number_string: 
+notes: 
+source_full_citation: LdU Schweiz (11. Juni 1937). Landesring der Unabhängigen: Mitteilungen über die Organisation. Die Tat. Abgerufen am 25. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=DTT19370611-01.2.10
+source_comment: ",de-CH,,Standesring Bern,LdU Bern,,,,,,,,,,,,,,,,,,exact,1937-02-23T12:00:00,,,exact,1999-12-15T12:00:00,,,,,,,,,
+752,464,,"page_number_string: 
+notes: 
+source_full_citation: LdU Schweiz (14. April 1939). Landesring der Unabhängigen: Mitteilungen über die Organisation. Die Tat. Abgerufen am 25. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=DTT19390414-01.2.29
+source_comment: ",de-CH,,Standesring Luzern,LdU LU,,,,,,,,,,,,,,,,,,multiyear,1938-01-01T12:00:00,,,year,1994-07-01T12:00:00,,,,,,,,,
+753,465,,"page_number_string: 
+notes: 
+source_full_citation: LdU Schweiz. (19. November 1937). Landesring der Unabhängigen: Mitteilungen über die Organisation. Die Tat. Abgerufen am 25. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=DTT19371119-01.2.8
+source_comment: ",de-CH,,Standesring Glarus,LdU GL,,,,,,,,,,,,,,,,,,year,1937-07-01T12:00:00,,,unknown,1950-01-01T12:00:00,,,,,,,,,
+754,466,,"page_number_string: 
+notes: 
+source_full_citation: LdU Schweiz. (19. November 1937). Landesring der Unabhängigen: Mitteilungen über die Organisation. Die Tat. Abgerufen am 25. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=DTT19371119-01.2.8
+source_comment: ",de-CH,,Standesring Zug,LdU ZG,,,,,,,,,,,,,,,,,,year,1937-07-01T12:00:00,,,unknown,1985-01-01T12:00:00,,,,,,,,,
+755,467,,"page_number_string: 
+notes: 
+source_full_citation: LdU Schweiz. (19. November 1937). Landesring der Unabhängigen: Mitteilungen über die Organisation. Die Tat. Abgerufen am 25. November 2026 von https://www.e-newspaperarchives.ch/?a=d&d=DTT19371119-01.2.8
+source_comment: ",de-CH,,Standesring Solothurn,LdU SO,,,,,,,,,,,,,,,,,,year,1937-07-01T12:00:00,,,unknown,2000-01-01T12:00:00,,,,,,,,,

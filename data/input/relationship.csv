@@ -176,7 +176,7 @@ notes:
 source_full_citation: Junker, B. (1977). Bauernparteien in der Schweiz. In H. Gollwitzer (Hrsg.), Europäische Bauernparteien im 20. Jahrhundert (S. 507–523). G. Fischer.
 source_comment: ",year,1922-07-01T12:00:00,,"page_number_string: 
 notes: ",,,,
-67,53,34,1,,,year,1937-07-01T12:00:00,,,exact,1999-12-04T12:00:00,,
+67,53,34,1,,,exact,1937-02-23T12:00:00,,,exact,1999-12-04T12:00:00,,
 68,49,35,3,,,exact,2008-06-21T12:00:00,,,,,,
 69,54,1,1,,,exact,1992-04-30T12:00:00,,,,,,
 70,55,2,1,,,year,1895-07-01T12:00:00,,,,,,
@@ -714,7 +714,12 @@ source_comment: ",exact,1985-04-21T12:00:00,,,exact,1991-05-04T12:00:00,,
 252,175,14,1,,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Partito Comunista (Svizzera). Consultato il 02 marzo 2026 dal https://it.wikipedia.org/wiki/Partito_Comunista_(Svizzera)
-source_comment: ",month,1944-10-15T12:00:00,,,year,2014-07-01T12:00:00,,
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Parteistärken mit Zuteilung der Mischlisten auf die Parteien. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654122.html
+source_comment: ",month,1944-10-15T12:00:00,,,month,2014-12-15T12:00:00,,
 253,176,14,1,,,exact,2015-01-25T12:00:00,,,,,,
 254,167,177,2,,"page_number_string: 
 notes: 
@@ -1222,7 +1227,10 @@ source_comment: ",year,2011-07-01T12:00:00,,,exact,2016-02-12T12:00:00,,
 442,299,2,1,,,exact,1905-01-15T12:00:00,,,,,,
 443,300,9,1,,,exact,1894-02-25T12:00:00,,,exact,2009-01-01T12:00:00,,
 444,300,3,1,,,exact,2009-01-01T12:00:00,,,,,,
-445,301,10,1,,,exact,1912-04-22T12:00:00,,,exact,2021-01-01T12:00:00,,
+445,301,10,1,,"page_number_string: 318
+notes: 
+source_full_citation: Holenstein, T. (1934). Geschichte der konservativen Volkspartei des Kantons St.Gallen. Verlag Buchdruckerei Ostschweiz AG St.Gallen.
+source_comment: ",exact,1912-04-22T12:00:00,,,exact,2021-01-01T12:00:00,,
 446,301,4,1,,,exact,2021-01-01T12:00:00,,,,,,
 447,302,43,1,,"page_number_string: 
 notes: 
@@ -1260,14 +1268,14 @@ source_comment: ",exact,1971-09-22T12:00:00,,,exact,2008-06-16T12:00:00,,
 461,311,13,1,,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Bürgerlich-Demokratische Partei. Abgerufen am 13. Mai 2026 von https://de.wikipedia.org/wiki/B%C3%BCrgerlich-Demokratische_Partei
-source_comment: ",exact,2008-11-01T12:00:00,,,exact,2021-06-06T12:00:00,,
+source_comment: ",exact,2008-11-01T12:00:00,,,exact,2021-01-01T12:00:00,,
 462,312,1,1,,,exact,2008-06-19T12:00:00,,,,,,
 463,312,311,3,,,exact,2008-06-19T12:00:00,,,,,,
 464,300,313,2,,"page_number_string: 41
 notes: 
 source_full_citation: Ehinger, P. (1982). Ringen um die Verfassungen. 1803 bis 1890: Die Parteiorganisation entsteht. In Freisinnig-Demokratische Partei (FDP) des Kantons St. Gallen (Hrsg.), Vom liberalen Verein zur modernen FDP - Geschichte des St. Galler Freisinns 1857-1982, S. 24-43. Buchdruckerei Flawil.
 source_comment: ",exact,1890-12-14T12:00:00,,,,,,
-465,93,34,1,,,year,1937-07-01T12:00:00,,,unknown,1999-12-04T12:00:00,,
+465,93,34,1,,,exact,1937-03-09T12:00:00,,,unknown,1999-12-04T12:00:00,,
 466,278,34,1,,,month,1937-03-15T12:00:00,,,unknown,1999-12-04T12:00:00,,
 467,315,313,3,,"page_number_string: 141
 notes: 
@@ -1459,14 +1467,14 @@ source_comment: ",multiyear,1925-01-01T12:00:00,,,exact,2009-01-01T12:00:00,,
 notes: 
 source_full_citation: Bernath, M., Bühlmann, M., Hohl, S. & Schoenholtz, S. (2025). Ausgewählte Beiträge zur Schweizer Politik: Dossier: Die Fusion von LPS und FDP, 2003-2013. Année Politique Suisse. Abgerufen am 09. September 2025 von https://anneepolitique.swiss/dossiers/384-dossier-die-fusion-von-lps-und-fdp
 source_comment: ",exact,2012-09-26T12:00:00,,,,,,
-547,363,15,1,,,year,1913-07-01T12:00:00,,,exact,2012-09-26T12:00:00,,
+547,363,15,1,,,year,1913-07-01T12:00:00,,,exact,2009-01-01T12:00:00,,
 548,362,363,2,,"page_number_string: 
 notes: 
-source_full_citation: PLR canton de Vaud. (2026). Fusion libérale-radicale. Consulté le 02 juin 2026, sur https://www.plr-vd.ch/parti/histoire-du-parti/fusion-liberale-radicale
+source_full_citation: PLR canton de Vaud. (2026). Fusion libérale-radicale. Consulté le 22 novembre 2026, sur https://web.archive.org/web/20261122221140/https://www.plr-vd.ch/parti/histoire-du-parti/fusion-liberale-radicale
 source_comment: ",exact,2012-09-26T12:00:00,,,,,,
 549,364,4,1,,,exact,2021-04-30T12:00:00,,,,,,
 550,365,10,1,,,month,1952-03-15T12:00:00,,,exact,2021-01-01T12:00:00,,
-551,365,4,1,,,exact,2021-01-01T12:00:00,,,,,,
+551,365,4,1,,,exact,2021-01-01T12:00:00,,,exact,2021-04-30T12:00:00,,
 552,364,365,2,,"page_number_string: 
 notes: 
 source_full_citation: Skjellaug, A. (03 mai 2021). Poussé vers la sortie, Claude Béglé décide de qui!er Le Centre. In Le Temps.
@@ -1557,7 +1565,10 @@ source_comment: ",multiyear,1925-01-01T12:00:00,,,exact,2009-01-01T12:00:00,,
 594,397,396,2,,,exact,2011-05-24T12:00:00,,,,,,
 595,398,15,1,,,exact,1913-10-08T12:00:00,,,exact,2009-01-01T12:00:00,,
 596,398,3,1,,,exact,2009-01-01T12:00:00,,,exact,2011-05-24T12:00:00,,
-597,397,398,2,,,exact,2011-05-24T12:00:00,,,,,,
+597,397,398,2,,"page_number_string: 
+notes: 
+source_full_citation: Bernath, M., Bühlmann, M., Hohl, S. & Schoenholtz, S. (2025). Ausgewählte Beiträge zur Schweizer Politik: Dossier: Die Fusion von LPS und FDP, 2003-2013. Année Politique Suisse. Abgerufen am 09. September 2025 von https://anneepolitique.swiss/dossiers/384-dossier-die-fusion-von-lps-und-fdp
+source_comment: ",exact,2011-05-24T12:00:00,,,,,,
 598,399,10,1,,,exact,1912-04-22T12:00:00,,,exact,2021-01-01T12:00:00,,
 599,399,4,1,,,exact,2021-01-01T12:00:00,,,,,,
 600,400,5,1,,,exact,1983-05-28T12:00:00,,,,,,
@@ -1969,3 +1980,11 @@ source_comment: ",exact,1984-10-07T12:00:00,,,exact,1985-04-21T12:00:00,,
 notes: 
 source_full_citation: Grüne Schweiz. (1989). Kriterien grüner Politik, Programm-Richtlinien, Geschichte, Daten. Grüne Partei der Schweiz.
 source_comment: ",exact,1987-09-13T12:00:00,,,exact,1988-11-05T12:00:00,,
+712,363,3,1,,,exact,2009-01-01T12:00:00,,,exact,2012-09-26T12:00:00,,
+713,311,4,1,,,exact,2021-01-01T12:00:00,,,exact,2021-06-07T12:00:00,,
+714,463,34,1,,,year,1936-07-01T12:00:00,,,year,1999-07-01T12:00:00,,
+715,453,364,3,,,exact,2026-09-01T12:00:00,,,,,,
+716,464,34,1,,,multiyear,1938-01-01T12:00:00,,,year,1994-07-01T12:00:00,,
+717,465,34,1,,,year,1937-07-01T12:00:00,,,unknown,1950-01-01T12:00:00,,
+718,466,34,1,,,year,1937-07-01T12:00:00,,,unknown,1985-01-01T12:00:00,,
+719,467,34,1,,,year,1937-07-01T12:00:00,,,unknown,2000-01-01T12:00:00,,

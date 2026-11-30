@@ -6589,7 +6589,7 @@ source_comment: "
 notes: 
 source_full_citation: Bundesamt für Statistik. (2026). Kantonale Regierungswahlen: Mandatsverteilung nach Partei und Kanton. Abgerufen am 14. Oktober 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsregierungen.assetdetail.36879286.html
 source_comment: "
-1809,49,1,3,1,194,,"note_translations: languages_code: de-CH
+1809,49,1,3,1,,170,"note_translations: languages_code: de-CH
 note: Aus der SVP ausgeschlossene oder ausgetretene Regierungsmitglieder, die der neu gegründeten BDP (Bürgerlich-Demokratische Partei) beigetreten sind.","page_number_string: 
 notes: 
 source_full_citation: Bundesamt für Statistik. (2026). Kantonale Regierungswahlen: Mandatsverteilung nach Partei und Kanton. Abgerufen am 14. Oktober 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsregierungen.assetdetail.36879286.html
@@ -17929,7 +17929,7 @@ source_comment: "
 notes: 
 source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Parteistärken mit Zuteilung der Mischlisten auf die Parteien. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654122.html
 source_comment: "
-4580,138,1.636473958,27,2,549,,,"page_number_string: 
+4580,138,3.2,27,2,549,,,"page_number_string: 
 notes: 
 source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Parteistärken mit Zuteilung der Mischlisten auf die Parteien. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654122.html
 source_comment: "
@@ -17958,10 +17958,6 @@ notes:
 source_full_citation: Bundesamt für Statistik. (2020). Kanton Jura: nationale und kantonale Wahlen seit 1979. Abgerufen am 13. Februar 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.14880084.html
 source_comment: "
 4587,137,2.414902273,27,2,548,,,"page_number_string: 
-notes: 
-source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Parteistärken mit Zuteilung der Mischlisten auf die Parteien. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654122.html
-source_comment: "
-4588,137,1.589866307,27,2,549,,,"page_number_string: 
 notes: 
 source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Parteistärken mit Zuteilung der Mischlisten auf die Parteien. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654122.html
 source_comment: "
@@ -61082,4 +61078,629 @@ source_comment: "
 15275,161,1,22,1,,168,,"page_number_string: 
 notes: 
 source_full_citation: Keystone-SDA. (7. Oktober 2026). SVP-Politiker Marchesi übernimmt Regierungssitz von Lega-Mann Zali. Abgerufen am 15. November 2026 von https://web.archive.org/web/20261115210546/https://www.swissinfo.ch/ger/svp-politiker-marchesi-%C3%BCbernimmt-regierungssitz-von-lega-mann-zali/92181490
+source_comment: "
+15277,35,1,3,1,,171,"note_translations: languages_code: de-CH
+note: Übertritt Urs Gasche von der SVP zur BDP",
+15278,210,0,9,1,948,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Regierungswahlen: Mandatsverteilung nach Partei und Kanton. Abgerufen am 14. Oktober 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsregierungen.assetdetail.36879286.html
+source_comment: "
+15279,210,0,9,1,,172,"note_translations: languages_code: de-CH
+note: Übertritt von Robert Marti von der SVP zur BDP",
+15280,218,1,9,1,,173,"note_translations: languages_code: de-CH
+note: Übertritt von Regierungsrat Robert Marti von der SVP zur BDP",
+15281,426,0,2,1,,174,,"page_number_string: 
+notes: 
+source_full_citation: Bloch, B. (2026). Über mich. Abgerufen am 12. August 2026 von https://web.archive.org/web/20260812105046/https://www.beatbloch.ch/
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: Staatsarchiv des Kantons Zürich. (2026). Kantonsratsmitglieder ab 1803. Abgerufen am 12. August 2026 von https://web.archive.org/web/20260812105103/https://www.web.statistik.zh.ch/webapp/KRRRPublic/app?id=22953
+source_comment: "
+15282,463,15,2,1,44,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15283,463,29,2,1,45,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15284,463,20,2,1,46,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15285,463,11.9,2,2,46,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15286,463,23,2,1,47,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15287,463,13.7,2,2,47,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15288,463,18,2,1,48,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15289,463,10.3,2,2,48,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15290,463,19,2,1,49,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15291,463,12.9,2,2,49,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15292,463,18,2,1,50,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15293,463,11.9,2,2,50,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15294,463,31,2,1,51,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15295,463,16.4,2,2,51,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15296,463,26,2,1,52,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15297,463,14.7,2,2,52,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15298,463,20,2,1,53,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15299,463,10.9,2,2,53,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15300,463,14,2,1,54,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15301,463,8.3,2,2,54,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15302,463,12,2,1,55,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15303,463,7.3,2,2,55,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15304,463,10,2,1,56,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15305,463,6.4,2,2,56,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15306,463,2,2,1,57,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15307,463,4.21976751934145,2,2,57,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15308,463,6,2,1,58,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15309,463,4.67848642658746,2,2,58,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15310,463,2,2,1,59,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15311,463,2.38914703456593,2,2,59,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15312,463,1,2,1,66,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Regierungswahlen: Mandatsverteilung nach Partei und Kanton. Abgerufen am 14. Oktober 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsregierungen.assetdetail.36879286.html
+source_comment: "
+15313,463,1,2,1,67,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Regierungswahlen: Mandatsverteilung nach Partei und Kanton. Abgerufen am 14. Oktober 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsregierungen.assetdetail.36879286.html
+source_comment: "
+15314,463,1,2,1,120,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Ständeratswahlen: Mandatsverteilung nach Parteien und Kantonen. Abgerufen am 01. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765099.html
+source_comment: "
+15315,463,1,2,1,119,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Ständeratswahlen: Mandatsverteilung nach Parteien und Kantonen. Abgerufen am 01. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765099.html
+source_comment: "
+15316,463,1,2,1,116,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Ständeratswahlen: Mandatsverteilung nach Parteien und Kantonen. Abgerufen am 01. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765099.html
+source_comment: "
+15317,463,1,2,1,115,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Ständeratswahlen: Mandatsverteilung nach Parteien und Kantonen. Abgerufen am 01. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765099.html
+source_comment: "
+15318,463,1,2,1,114,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Ständeratswahlen: Mandatsverteilung nach Parteien und Kantonen. Abgerufen am 01. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765099.html
+source_comment: "
+15319,463,5,2,1,100,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15320,463,18.28588125,2,2,100,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15321,463,5,2,1,99,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15322,463,17.42357961,2,2,99,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15323,463,4,2,1,98,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15324,463,11.7,2,2,98,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15325,463,6,2,1,97,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15326,463,18.81699735,2,2,97,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15327,463,6,2,1,96,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15328,463,16.40780745,2,2,96,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15329,463,6,2,1,95,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15330,463,16.38637676,2,2,95,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15331,463,5,2,1,94,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15332,463,15.35273186,2,2,94,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15333,463,5,2,1,93,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15334,463,13.17076933,2,2,93,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15335,463,9,2,1,92,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15336,463,23.00129592,2,2,92,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15337,463,6,2,1,91,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15338,463,16.51592784,2,2,91,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15339,463,6,2,1,90,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15340,463,15.59145453,2,2,90,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15341,463,4,2,1,89,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15342,463,11.16484501,2,2,89,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15343,463,4,2,1,88,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15344,463,9.94046967,2,2,88,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15345,463,4,2,1,87,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15346,463,11.58207347,2,2,87,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15347,463,2,2,1,86,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15348,463,6.103876142,2,2,86,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15349,463,2,2,1,85,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15350,463,5.313787563,2,2,85,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15351,463,1,2,1,84,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15352,463,2.053148147,2,2,84,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Zürich: nationale und kantonale Wahlen seit 1919. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.7806622.html
+source_comment: "
+15353,464,10,4,1,251,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15354,464,5.5,4,2,251,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15355,464,5,4,1,252,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15356,464,3.3,4,2,252,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15357,464,4,4,1,253,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15358,464,2.7,4,2,253,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15359,464,3,4,1,254,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15360,464,1.51,4,2,254,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15361,464,3,4,1,255,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15362,464,2.6,4,2,255,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15363,464,5,4,1,256,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15364,464,3.18,4,2,256,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15365,464,12,4,1,257,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15366,464,6.83,4,2,257,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15367,464,12,4,1,258,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15368,464,7.35,4,2,258,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15369,464,8,4,1,259,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15370,464,4.61,4,2,259,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15371,464,3,4,1,260,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15372,464,2.39,4,2,260,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15373,464,2,4,1,261,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15374,464,1.38,4,2,261,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15375,464,0,4,1,262,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15376,464,0.8,4,2,262,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15377,464,0,4,1,263,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15378,464,0.220897865058589,4,2,263,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15379,464,0,4,1,221,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15380,464,3.85187535950176,4,2,221,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15381,464,0,4,1,216,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15382,464,5.06379453189727,4,2,216,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15383,464,0,4,1,215,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15384,464,8.52328559691995,4,2,215,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15385,464,0,4,1,214,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15386,464,8.72499079130782,4,2,214,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15387,464,0,4,1,213,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15388,464,5.25979752228538,4,2,213,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2019). Kanton Luzern: nationale und kantonale Wahlen seit 1919. Abgerufen am 11. Dezember 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.8586505.html
+source_comment: "
+15389,466,1,10,1,998,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15390,466,1,10,1,999,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15391,466,1,10,1,1000,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15392,466,1,10,1,1001,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15393,466,2.30129764801298,10,2,1001,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15394,466,1,10,1,1002,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15395,466,2.21537850188754,10,2,1002,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15396,466,1,10,1,1003,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15397,466,2.37930437792006,10,2,1003,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15398,466,3,10,1,1004,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15399,466,5.36915813242707,10,2,1004,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15400,466,1,10,1,1005,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15401,466,2.65042313772901,10,2,1005,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15402,466,0,10,1,1006,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15403,466,0.56152927120669,10,2,1006,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Zug: nationale und kantonale Wahlen seit 1919. Abgerufen am 14. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.6266225.html
+source_comment: "
+15404,467,11,12,1,1154,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15405,467,2.1,12,2,1155,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15406,467,0,12,1,1155,,,
+15407,467,0,12,1,1156,,,
+15408,467,1.8,12,2,1156,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15409,467,6,12,1,1161,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15410,467,5.9,12,2,1161,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15411,467,1,12,1,1162,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15412,467,2.5,12,2,1162,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15413,467,0,12,1,1164,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15414,467,0.2,12,2,1164,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15415,467,0,12,1,1165,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15416,467,0.8,12,2,1165,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15417,467,0,12,1,1166,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15418,467,1.79301363751462,12,2,1166,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15419,467,0,12,1,1167,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 17. September 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36654111.html
+source_comment: "
+15420,467,0.577805822600002,12,2,1167,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15421,467,0,12,1,1108,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15422,467,3.78291603013904,12,2,1108,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15423,467,0,12,1,1109,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15424,467,1.7979571848328,12,2,1109,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15425,467,0,12,1,1115,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15426,467,7.16457355453368,12,2,1115,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15427,467,0,12,1,1118,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15428,467,3.96750484846971,12,2,1118,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15429,467,0,12,1,1119,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15430,467,3.54593517491845,12,2,1119,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15431,467,0,12,1,1120,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15432,467,2.90760629545179,12,2,1120,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
+source_comment: "
+15433,467,0,12,1,1121,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2023). Nationalratswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 06. Oktober 2025 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.28765024.html
+source_comment: "
+15434,467,1.63654441212819,12,2,1121,,,"page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2017). Kanton Solothurn: nationale und kantonale Wahlen seit 1896. Abgerufen am 22. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.2162847.html
 source_comment: "

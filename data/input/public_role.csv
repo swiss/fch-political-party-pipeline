@@ -45,7 +45,7 @@ page_number_string:
 notes: 
 source_full_citation: Wikipedia. (2025). Kantonsrat (Luzern). Abgerufen am 12. Dezember 2025 von https://de.wikipedia.org/wiki/Kantonsrat_(Luzern)
 source_comment: ",de-CH,Kantonsratsmitglied Luzern,,,,,,,,,,
-10,10,ur-cantparl-member,1,"[325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348]",[22],,,de-CH,Landratsmitglied Uri,,,,,,,,,,
+10,10,ur-cantparl-member,1,"[325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348]","[22,411,412,413,414,415,416]",,,de-CH,Landratsmitglied Uri,,,,,,,,,,
 11,11,ur-cantgov-member,1,"[349,350,351,352,353,354,355,356,357,358,359,360]",[23],,,de-CH,Regierungsratsmitglied Uri,,,,,,,,,,
 12,12,bs-cantparl-member,1,"[403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430]","[24,25,400,401]",,,de-CH,Grossratsmitglied Basel-Stadt,,,,,,,,,,
 13,13,bs-cantgov-member,1,"[431,432,433,434,435,436,437,438,439,440,441,442]",[26],,,de-CH,Regierungsratsmitglied Basel-Stadt,,,,,,,,,,
@@ -83,9 +83,14 @@ notes:
 source_full_citation: Wikipedia. (2026). Landrat (Nidwalden). Abgerufen am 27. März 2026 von https://de.wikipedia.org/wiki/Landrat_(Nidwalden)
 source_comment: ",de-CH,Landratsmitglied Nidwalden,,,,,,,,,,
 26,26,nw-cantgov-member,1,"[861,862,863,864,865,866,867,868,869,870,871,872]","[60,398,399]",,,de-CH,Regierungsratsmitglied Nidwalden,,,,,,,,,,
-27,27,gl-cantparl-member,1,"[915,916,917,918,919,920,921,922,923,924,925,926,927,928,929,930,931,932,933,934,935,936,937,938,939,940,2014]","[61,62]",,"page_number_string: 
+27,27,gl-cantparl-member,1,"[915,916,917,918,919,920,921,922,923,924,925,926,927,928,929,930,931,932,933,934,935,936,937,938,939,940,2014]","[61,62,424,425,426,427,428,429]",,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Landrat (Glarus). Abgerufen am 07. April 2026 von https://de.wikipedia.org/wiki/Landrat_(Glarus)
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2018). Kanton Glarus: nationale und kantonale Wahlen seit 1919. Abgerufen am 07. April 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/katalog.assetdetail.5486690.html
 source_comment: ",de-CH,Landratsmitglied Glarus,,,,,,,,,,
 28,28,gl-cantgov-member,1,"[941,942,943,944,945,946,947,948,949,950,951,2015]","[63,64]",,"page_number_string: 
 notes: 
@@ -114,11 +119,24 @@ notes:
 source_full_citation: Wikipedia. (2026). Kantonsrat (Schaffhausen). Abgerufen am 28. April 2026 von https://de.wikipedia.org/wiki/Kantonsrat_(Schaffhausen)
 source_comment: ",de-CH,Kantonsratsmitglied Schaffhausen,,,,,,,,,,
 36,36,sh-cantgov-member,1,"[1251,1252,1253,1254,1255,1256,1257,1258,1259,1260,1261,1262]",[101],,,de-CH,Regierungsratsmitglied Schaffhausen,,,,,,,,,,
-37,37,ar-cantparl-member,1,"[1305,1306,1307,1308,1309,1310]",[102],,,de-CH,Kantonsratsmitglied Appenzell Ausserrhoden,,,,,,,,,,
+37,37,ar-cantparl-member,1,"[1305,1306,1307,1308,1309,1310]","[102,430,431,432]",,"page_number_string: 
+notes: 
+source_full_citation: Vatter, A., Arnold, T., Arens, A., Vogel, L.-R., Bühlmann, M., Schaub, H.-P., Dlabac, O., Wirz, R., Freiburghaus, R., & Della Porta, D. (2024): Patterns of Democracy in the Swiss Cantons, 1979–2023 (dataset). University of Bern, Institute of Political Science. Abgerufen am 20. November 2026 von https://www.ipw.unibe.ch/ueber_uns/personen/vatter/pdsk/datasets/patterns_of_democracy_in_the_swiss_cantons_dataset/index_ger.html
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: Bundesamt für Statistik. (2026). Kantonale Parlamentswahlen: Mandatsverteilung nach Parteien und Kanton. Abgerufen am 14. Oktober 2026 von https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen/kantonale-wahlen/kantonsparlamente.assetdetail.36879283.html
+source_comment: ",de-CH,Kantonsratsmitglied Appenzell Ausserrhoden,,,,,,,,,,
 38,38,ar-cantgov-member,1,"[1311,1312,1313,1314,1315,1316,1317,1318,1319,1320,1321,1322,1323,1324,1325,1326,1327,1328,1329,1330,1331,1332,1333,1334,1335,1336]","[103,410]",,,de-CH,Regierungsratsmitglied Appenzell Ausserrhoden,,,,,,,,,,
-39,39,ai-cantparl-member,1,[],[104],,"page_number_string: 
+39,39,ai-cantparl-member,1,[],"[104,417,418,419,420,421,422,423,433]",,"page_number_string: 
 notes: 
 source_full_citation: Wikipedia. (2026). Grosser Rat (Appenzell Innerrhoden). Abgerufen am 05. Mai 2026 von https://de.wikipedia.org/wiki/Grosser_Rat_(Appenzell_Innerrhoden)
+source_comment: 
+
+page_number_string: 
+notes: 
+source_full_citation: Vatter, A., Arnold, T., Arens, A., Vogel, L.-R., Bühlmann, M., Schaub, H.-P., Dlabac, O., Wirz, R., Freiburghaus, R., & Della Porta, D. (2024): Patterns of Democracy in the Swiss Cantons, 1979–2023 (dataset). University of Bern, Institute of Political Science. Abgerufen am 20. November 2026 von https://www.ipw.unibe.ch/ueber_uns/personen/vatter/pdsk/datasets/patterns_of_democracy_in_the_swiss_cantons_dataset/index_ger.html
 source_comment: ",de-CH,Grossratsmitglied Appenzell Innerrhoden,,,,,,,,,,
 40,40,ai-cantgov-member,1,"[1379,1380,1381,1382,1383,1384,1385,1386,1387,1388,1389,1390,1391,1392,1393,1394,1395,1396,1397,1398,1399,1400,1401,1402,1403,1404,1405,1406,1407,1408,1409,1410,1411,1412,1413,1414,1415,1416,1417,1418,1419,1420,1421,1422,1423]","[105,106]",,"page_number_string: 
 notes: 

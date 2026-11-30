@@ -152,10 +152,10 @@
         "Fondation: 'Christlichsoziale Partei Graubünden' comme successeur de: 'Christlichsoziale Partei Graubünden' et: 'Christlichsoziale Partei von Graubünden'"@fr,
         "Fondazione: 'Christlichsoziale Partei Graubünden' come successore di: 'Christlichsoziale Partei Graubünden' e: 'Christlichsoziale Partei von Graubünden'"@it .
 
-<https://politics.ld.admin.ch/political-party-event/0c35b4c1/description> schema:name "Abspaltung: 'Eidgenössisch-Demokratische Union Schweiz' von: 'Nationale Aktion gegen die Überfremdung von Volk und Heimat'"@de,
-        "Split: 'Eidgenössisch-Demokratische Union Schweiz' from: 'Nationale Aktion gegen die Überfremdung von Volk und Heimat'"@en,
-        "Scission: 'Union Démocratique Fédérale Suisse' de: 'Action nationale contre la surpopulation étrangère'"@fr,
-        "Scissione: 'Eidgenössisch-Demokratische Union Schweiz' da: 'Nationale Aktion gegen die Überfremdung von Volk und Heimat'"@it .
+<https://politics.ld.admin.ch/political-party-event/0c35b4c1/description> schema:name "Abspaltung: 'Eidgenössisch-Demokratische Union Schweiz' von: 'Schweizerische Republikanische Bewegung'"@de,
+        "Split: 'Eidgenössisch-Demokratische Union Schweiz' from: 'Schweizerische Republikanische Bewegung'"@en,
+        "Scission: 'Union Démocratique Fédérale Suisse' de: 'Mouvement national d'action républicaine et sociale suisse'"@fr,
+        "Scissione: 'Eidgenössisch-Demokratische Union Schweiz' da: 'Schweizerische Republikanische Bewegung'"@it .
 
 <https://politics.ld.admin.ch/political-party-event/0c6ff50e> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
@@ -175,13 +175,6 @@
     dct:date "1994-07-01"^^xsd:date ;
     pol:datePrecision "year"^^xsd:string ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/306_1994-07-01> .
-
-<https://politics.ld.admin.ch/political-party-event/0d7eefd4> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
-        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
-        vl:ChangeEvent ;
-    dct:date "2026-09-01"^^xsd:date ;
-    pol:datePrecision "exact"^^xsd:string ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/453_2026-09-01> .
 
 <https://politics.ld.admin.ch/political-party-event/0da31da0> a vl:ChangeEvent ;
     dct:date "1993-07-01"^^xsd:date ;
@@ -764,6 +757,13 @@
     pol:datePrecision "unknown"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/424_1994-06-04> .
 
+<https://politics.ld.admin.ch/political-party-event/4279348c> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1937-02-23"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/53_1937-02-23> .
+
 <https://politics.ld.admin.ch/political-party-event/428f3a17/description> schema:name "Gründung: 'Freisinnig-Demokratische Partei des Kantons Zürich' als Nachfolger von: 'Freisinnige Partei' und: 'Demokratische Partei des Kantons Zürich'"@de,
         "Founding: 'Freisinnig-Demokratische Partei des Kantons Zürich' as successor of: 'Freisinnige Partei' and: 'Demokratische Partei des Kantons Zürich'"@en,
         "Fondation: 'Freisinnig-Demokratische Partei des Kantons Zürich' comme successeur de: 'Freisinnige Partei' et: 'Demokratische Partei des Kantons Zürich'"@fr,
@@ -886,11 +886,6 @@
         "Founding: 'Die Mitte Basel-Landschaft' as successor of: 'Christlichdemokratische Volkspartei des Kantons Basel-Landschaft' and: 'Bürgerlich-Demokratische Partei Kanton Basel-Landschaft'"@en,
         "Fondation: 'Die Mitte Basel-Landschaft' comme successeur de: 'Christlichdemokratische Volkspartei des Kantons Basel-Landschaft' et: 'Bürgerlich-Demokratische Partei Kanton Basel-Landschaft'"@fr,
         "Fondazione: 'Die Mitte Basel-Landschaft' come successore di: 'Christlichdemokratische Volkspartei des Kantons Basel-Landschaft' e: 'Bürgerlich-Demokratische Partei Kanton Basel-Landschaft'"@it .
-
-<https://politics.ld.admin.ch/political-party-event/4cb83cff/description> schema:name "Gründung: 'PLR.Les Libéraux-Radicaux Vaud' als Nachfolger von: 'Parti radical-démocratique vaudois' und: 'Parti libéral vaudois'"@de,
-        "Founding: 'PLR.Les Libéraux-Radicaux Vaud' as successor of: 'Parti radical-démocratique vaudois' and: 'Parti libéral vaudois'"@en,
-        "Fondation: 'PLR.Les Libéraux-Radicaux Vaud' comme successeur de: 'Parti radical-démocratique vaudois' et: 'Parti libéral vaudois'"@fr,
-        "Fondazione: 'PLR.Les Libéraux-Radicaux Vaud' come successore di: 'Parti radical-démocratique vaudois' e: 'Parti libéral vaudois'"@it .
 
 <https://politics.ld.admin.ch/political-party-event/4ce93f1b> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
@@ -2268,6 +2263,11 @@
     pol:datePrecision "exact"^^xsd:string ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/95_1970-01-15> .
 
+<https://politics.ld.admin.ch/political-party-event/be5b56bb/description> schema:name "Gründung: 'PLR.Les Libéraux-Radicaux Vaud' als Nachfolger von: 'Parti radical-démocratique vaudois' und: 'Parti libéral vaudois'"@de,
+        "Founding: 'PLR.Les Libéraux-Radicaux Vaud' as successor of: 'Parti radical-démocratique vaudois' and: 'Parti libéral vaudois'"@en,
+        "Fondation: 'PLR.Les Libéraux-Radicaux Vaud' comme successeur de: 'Parti radical-démocratique vaudois' et: 'Parti libéral vaudois'"@fr,
+        "Fondazione: 'PLR.Les Libéraux-Radicaux Vaud' come successore di: 'Parti radical-démocratique vaudois' e: 'Parti libéral vaudois'"@it .
+
 <https://politics.ld.admin.ch/political-party-event/bf1528ef/description> schema:name "Gründung: 'Schweizerische Demokratische Partei' als Nachfolger von: 'Vorläufer der Demokraten'"@de,
         "Founding: 'Schweizerische Demokratische Partei' as successor of: 'Vorläufer der Demokraten'"@en,
         "Fondation: 'Parti démocratique suisse' comme successeur de: 'Précurseurs du parti démocratique'"@fr,
@@ -2552,12 +2552,6 @@
     pol:datePrecision "year"^^xsd:string ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/174_2005-07-01> .
 
-<https://politics.ld.admin.ch/political-party-event/ddef2d10> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
-        vl:ChangeEvent ;
-    dct:date "1937-07-01"^^xsd:date ;
-    pol:datePrecision "year"^^xsd:string ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/53_1937-07-01> .
-
 <https://politics.ld.admin.ch/political-party-event/de780052> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -2624,6 +2618,11 @@
     dct:date "2011-01-01"^^xsd:date ;
     pol:datePrecision "unknown"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/435_1998-07-15> .
+
+<https://politics.ld.admin.ch/political-party-event/e6fc2fc0/description> schema:name "Abspaltung: 'Mouvement Libéral' von: 'Le Centre Vaud'"@de,
+        "Split: 'Mouvement Libéral' from: 'Le Centre Vaud'"@en,
+        "Scission: 'Mouvement Libéral' de: 'Le Centre Vaud'"@fr,
+        "Scissione: 'Mouvement Libéral' da: 'Le Centre Vaud'"@it .
 
 <https://politics.ld.admin.ch/political-party-event/e710f9ed> a vl:ChangeEvent ;
     dct:date "1987-07-01"^^xsd:date ;
@@ -2961,13 +2960,6 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/333_2008-11-21> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/333_2021-01-01> .
 
-<https://politics.ld.admin.ch/political-party-event/03096d97> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
-        vl:ChangeEvent ;
-    dct:date "1970-12-12"^^xsd:date ;
-    pol:datePrecision "exact"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1970-07-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/10_1970-12-12> .
-
 <https://politics.ld.admin.ch/political-party-event/03440f88> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
     dct:date "1956-07-01"^^xsd:date ;
@@ -3067,12 +3059,6 @@
     pol:datePrecision "exact"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/332_1892-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/332_1912-04-22> .
-
-<https://politics.ld.admin.ch/political-party-event/0834b136> a vl:ChangeEvent ;
-    dct:date "1970-07-01"^^xsd:date ;
-    pol:datePrecision "year"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1957-07-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/10_1970-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/08a5bdb5> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -3411,6 +3397,12 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/24_1971-08-18> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/24_2008-01-01> .
 
+<https://politics.ld.admin.ch/political-party-event/1a4557f5> a vl:ChangeEvent ;
+    dct:date "1999-12-04"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/53_1937-02-23> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/53_1999-12-04> .
+
 <https://politics.ld.admin.ch/political-party-event/1a8e9aa5> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/AffiliatedWithStart>,
         vl:ChangeEvent ;
     dct:date "1901-07-01"^^xsd:date ;
@@ -3563,6 +3555,13 @@
     pol:datePrecision "exact"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/44_1983-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/44_1985-11-17> .
+
+<https://politics.ld.admin.ch/political-party-event/25a45e00> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1917-07-01"^^xsd:date ;
+    pol:datePrecision "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1916-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/248_1917-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/25d39406> a vl:ChangeEvent ;
     dct:date "1983-05-28"^^xsd:date ;
@@ -4176,6 +4175,13 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/15_1977-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/15_2005-06-25> .
 
+<https://politics.ld.admin.ch/political-party-event/48affe95> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1971-09-22"^^xsd:date ;
+    pol:datePrecision "unknown"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1941-12-15> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/311_1971-09-22> .
+
 <https://politics.ld.admin.ch/political-party-event/496e93ce> a vl:ChangeEvent ;
     dct:date "2009-01-01"^^xsd:date ;
     pol:datePrecision "exact"^^xsd:string ;
@@ -4218,6 +4224,12 @@
     pol:datePrecision "exact"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/5_1986-05-24> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/5_1993-09-05> .
+
+<https://politics.ld.admin.ch/political-party-event/4bbb0d30> a vl:ChangeEvent ;
+    dct:date "2021-01-01"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2008-11-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/311_2021-01-01> .
 
 <https://politics.ld.admin.ch/political-party-event/4bd0bb21> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -4441,6 +4453,13 @@
     pol:datePrecision "year"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/321_2007-06-26> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/321_2007-07-01> .
+
+<https://politics.ld.admin.ch/political-party-event/58e725aa> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1970-12-12"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1957-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/10_1970-12-12> .
 
 <https://politics.ld.admin.ch/political-party-event/590b39b8> a vl:ChangeEvent ;
     dct:date "2009-01-01"^^xsd:date ;
@@ -4924,12 +4943,6 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/425_1989-05-03> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/425_1994-06-04> .
 
-<https://politics.ld.admin.ch/political-party-event/7437ab16> a vl:ChangeEvent ;
-    dct:date "1971-09-22"^^xsd:date ;
-    pol:datePrecision "exact"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1971-07-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/311_1971-09-22> .
-
 <https://politics.ld.admin.ch/political-party-event/7505c436> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
     dct:date "1912-07-01"^^xsd:date ;
@@ -4976,16 +4989,6 @@
     pol:datePrecision "year"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/130_1991-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/130_1993-07-01> .
-
-<https://politics.ld.admin.ch/political-party-event/771a022a> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
-        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
-        vl:ChangeEvent ;
-    dct:date "1937-07-01"^^xsd:date,
-        "1999-12-04"^^xsd:date ;
-    pol:datePrecision "unknown"^^xsd:string,
-        "year"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/93_1937-07-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/93_1937-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/773b5922> a vl:ChangeEvent ;
     dct:date "1984-03-25"^^xsd:date ;
@@ -5216,6 +5219,15 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/70_1971-01-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/70_2021-01-01> .
 
+<https://politics.ld.admin.ch/political-party-event/86442549> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1936-07-01"^^xsd:date,
+        "1999-07-01"^^xsd:date ;
+    pol:datePrecision "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/463_1936-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/463_1936-07-01> .
+
 <https://politics.ld.admin.ch/political-party-event/86e988a8> a vl:ChangeEvent ;
     dct:date "1925-07-01"^^xsd:date ;
     pol:datePrecision "year"^^xsd:string ;
@@ -5338,6 +5350,16 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/161_1971-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/161_1971-09-22> .
 
+<https://politics.ld.admin.ch/political-party-event/8d611a9c> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1938-01-01"^^xsd:date,
+        "1994-07-01"^^xsd:date ;
+    pol:datePrecision "multiyear"^^xsd:string,
+        "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/464_1938-01-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/464_1938-01-01> .
+
 <https://politics.ld.admin.ch/political-party-event/8d944329> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -5411,7 +5433,8 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/69_1912-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/69_1999-07-01> .
 
-<https://politics.ld.admin.ch/political-party-event/91d0d361> a vl:ChangeEvent ;
+<https://politics.ld.admin.ch/political-party-event/91d0d361> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
     dct:date "2009-01-01"^^xsd:date ;
     pol:datePrecision "exact"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/92_1978-07-01> ;
@@ -5454,6 +5477,13 @@
     pol:datePrecision "year"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/282_1910-07-03> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/283_1919-07-01> .
+
+<https://politics.ld.admin.ch/political-party-event/957962d2> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "2013-07-01"^^xsd:date ;
+    pol:datePrecision "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/92_2009-01-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/92_2013-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/95ce186f> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -5612,6 +5642,16 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/301_1834-12-28> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/301_1850-01-01> .
 
+<https://politics.ld.admin.ch/political-party-event/9f74187d> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1937-07-01"^^xsd:date,
+        "1985-01-01"^^xsd:date ;
+    pol:datePrecision "unknown"^^xsd:string,
+        "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/466_1937-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/466_1937-07-01> .
+
 <https://politics.ld.admin.ch/political-party-event/9f85215b> a vl:ChangeEvent ;
     dct:date "2021-01-01"^^xsd:date ;
     pol:datePrecision "exact"^^xsd:string ;
@@ -5656,12 +5696,6 @@
     pol:datePrecision "year"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/45_1991-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/45_2011-07-01> .
-
-<https://politics.ld.admin.ch/political-party-event/a27f34a7> a vl:ChangeEvent ;
-    dct:date "1999-12-04"^^xsd:date ;
-    pol:datePrecision "exact"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/53_1937-07-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/53_1999-12-04> .
 
 <https://politics.ld.admin.ch/political-party-event/a2a559b6> a vl:ChangeEvent ;
     dct:date "1912-04-22"^^xsd:date ;
@@ -5715,6 +5749,12 @@
     pol:datePrecision "unknown"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/125_1979-01-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/125_2009-01-01> .
+
+<https://politics.ld.admin.ch/political-party-event/a6b0c2b5> a vl:ChangeEvent ;
+    dct:date "2009-01-01"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/363_1913-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/363_2009-01-01> .
 
 <https://politics.ld.admin.ch/political-party-event/a759eb6b> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
@@ -6127,6 +6167,16 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/41_1984-10-07> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/41_1997-07-01> .
 
+<https://politics.ld.admin.ch/political-party-event/c05a81d8> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1937-07-01"^^xsd:date,
+        "1950-01-01"^^xsd:date ;
+    pol:datePrecision "unknown"^^xsd:string,
+        "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/465_1937-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/465_1937-07-01> .
+
 <https://politics.ld.admin.ch/political-party-event/c0697878> a vl:ChangeEvent ;
     dct:date "2008-11-01"^^xsd:date ;
     pol:datePrecision "exact"^^xsd:string ;
@@ -6392,13 +6442,6 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/254_1972-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/254_2021-01-01> .
 
-<https://politics.ld.admin.ch/political-party-event/d12bfa0b> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
-        vl:ChangeEvent ;
-    dct:date "1971-07-01"^^xsd:date ;
-    pol:datePrecision "year"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1941-12-15> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/311_1971-07-01> .
-
 <https://politics.ld.admin.ch/political-party-event/d20a134c> a vl:ChangeEvent ;
     dct:date "2009-01-01"^^xsd:date ;
     pol:datePrecision "exact"^^xsd:string ;
@@ -6430,6 +6473,12 @@
     pol:datePrecision "month"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/175_1944-08-15> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/175_1944-10-15> .
+
+<https://politics.ld.admin.ch/political-party-event/d43ac52c> a vl:ChangeEvent ;
+    dct:date "2021-06-06"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2021-01-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/311_2021-06-06> .
 
 <https://politics.ld.admin.ch/political-party-event/d444c68b> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -6536,12 +6585,6 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/269_1918-12-19> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/269_2009-01-01> .
 
-<https://politics.ld.admin.ch/political-party-event/d8653d9f> a vl:ChangeEvent ;
-    dct:date "2021-06-06"^^xsd:date ;
-    pol:datePrecision "exact"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2008-11-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/311_2021-06-06> .
-
 <https://politics.ld.admin.ch/political-party-event/d8a38be0> a vl:ChangeEvent ;
     dct:date "1991-07-01"^^xsd:date ;
     pol:datePrecision "year"^^xsd:string ;
@@ -6645,6 +6688,16 @@
     pol:datePrecision "exact"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/353_1849-01-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/329_1902-05-04> .
+
+<https://politics.ld.admin.ch/political-party-event/dd2ce84c> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1937-03-09"^^xsd:date,
+        "1999-12-04"^^xsd:date ;
+    pol:datePrecision "exact"^^xsd:string,
+        "unknown"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/93_1937-03-09> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/93_1937-03-09> .
 
 <https://politics.ld.admin.ch/political-party-event/dd8f2d0c> a vl:ChangeEvent ;
     dct:date "2009-01-01"^^xsd:date ;
@@ -6827,12 +6880,6 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/321_2007-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/321_2010-07-01> .
 
-<https://politics.ld.admin.ch/political-party-event/e85182f0> a vl:ChangeEvent ;
-    dct:date "2014-07-01"^^xsd:date ;
-    pol:datePrecision "year"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/175_2007-09-16> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/175_2014-07-01> .
-
 <https://politics.ld.admin.ch/political-party-event/e8c2b0ee> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SuccessorOf>,
         vl:ChangeEvent ;
     dct:date "1991-01-24"^^xsd:date ;
@@ -6988,6 +7035,12 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/361_1894-02-25> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/361_1919-07-01> .
 
+<https://politics.ld.admin.ch/political-party-event/f1690c6f> a vl:ChangeEvent ;
+    dct:date "2014-12-15"^^xsd:date ;
+    pol:datePrecision "month"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/175_2007-09-16> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/175_2014-12-15> .
+
 <https://politics.ld.admin.ch/political-party-event/f1a189ac> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/AffiliatedWithStart>,
         vl:ChangeEvent ;
     dct:date "2005-06-25"^^xsd:date ;
@@ -7121,6 +7174,16 @@
     pol:datePrecision "exact"^^xsd:string ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/398_1958-07-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/398_2009-01-01> .
+
+<https://politics.ld.admin.ch/political-party-event/f6fe1d68> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        vl:ChangeEvent ;
+    dct:date "1937-07-01"^^xsd:date,
+        "2000-01-01"^^xsd:date ;
+    pol:datePrecision "unknown"^^xsd:string,
+        "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/467_1937-07-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/467_1937-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/f71c50df> a vl:ChangeEvent ;
     dct:date "1988-05-08"^^xsd:date ;
@@ -7609,17 +7672,6 @@
         <https://politics.ld.admin.ch/political-party-version/116_2021-01-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/106_2022-01-01> .
 
-<https://politics.ld.admin.ch/political-party-event/4cb83cff> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
-        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
-        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SuccessorOf>,
-        vl:ChangeEvent ;
-    dct:date "2012-09-26"^^xsd:date ;
-    pol:changeEventDescription <https://politics.ld.admin.ch/political-party-event/4cb83cff/description> ;
-    pol:datePrecision "exact"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/361_2009-01-01>,
-        <https://politics.ld.admin.ch/political-party-version/363_1913-07-01> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/362_2012-09-26> .
-
 <https://politics.ld.admin.ch/political-party-event/4d71bc80> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SuccessorOf>,
@@ -8021,6 +8073,17 @@
     vl:successor <https://politics.ld.admin.ch/political-party-version/5_2007-07-19>,
         <https://politics.ld.admin.ch/political-party-version/6_2007-07-19> .
 
+<https://politics.ld.admin.ch/political-party-event/be5b56bb> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SuccessorOf>,
+        vl:ChangeEvent ;
+    dct:date "2012-09-26"^^xsd:date ;
+    pol:changeEventDescription <https://politics.ld.admin.ch/political-party-event/be5b56bb/description> ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/361_2009-01-01>,
+        <https://politics.ld.admin.ch/political-party-version/363_2009-01-01> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/362_2012-09-26> .
+
 <https://politics.ld.admin.ch/political-party-event/c06a5c10> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SuccessorOf>,
@@ -8142,6 +8205,17 @@
         <https://politics.ld.admin.ch/political-party-version/149_2010-01-01> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/145_2013-09-12> .
 
+<https://politics.ld.admin.ch/political-party-event/e6fc2fc0> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
+        <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SplitFrom>,
+        vl:ChangeEvent ;
+    dct:date "2026-09-01"^^xsd:date ;
+    pol:changeEventDescription <https://politics.ld.admin.ch/political-party-event/e6fc2fc0/description> ;
+    pol:datePrecision "exact"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/364_2021-04-30> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/364_2026-09-01>,
+        <https://politics.ld.admin.ch/political-party-version/453_2026-09-01> .
+
 <https://politics.ld.admin.ch/political-party-event/e900820c> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/Founding>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         <https://politics.ld.admin.ch/vocabulary/political-party/change-event/SplitFrom>,
@@ -8256,9 +8330,9 @@
         <https://politics.ld.admin.ch/political-party-version/220_1925-07-01> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/48fdabd6> .
 
-<https://politics.ld.admin.ch/political-party-version/248_1925-07-01> vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1916-07-01>,
+<https://politics.ld.admin.ch/political-party-version/248_1925-07-01> vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1917-07-01>,
         <https://politics.ld.admin.ch/political-party-version/2_1921-03-06> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/7e1cb8d6> .
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/077e5a15> .
 
 <https://politics.ld.admin.ch/political-party-version/255_2021-07-01> vl:predecessor <https://politics.ld.admin.ch/political-party-version/254_2021-01-01>,
         <https://politics.ld.admin.ch/political-party-version/255_2021-01-01> ;
@@ -10075,36 +10149,6 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/362_2012-09-26> .
 
-<https://politics.ld.admin.ch/political-party/363> a schema:PoliticalParty,
-        vl:Deprecated,
-        vl:Identity ;
-    schema:alternateName "PLV"@fr ;
-    schema:areaServed <https://ld.admin.ch/canton/22> ;
-    schema:color "#618DEA" ;
-    schema:identifier "363" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Parti libéral vaudois"@fr ;
-    schema:validFrom "1913-07-01"^^xsd:date ;
-    schema:validThrough "2012-09-25"^^xsd:date ;
-    pol:bfsIdentifier "5" ;
-    pol:childOf <https://politics.ld.admin.ch/political-party/15> ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/363_1913-07-01> .
-
-<https://politics.ld.admin.ch/political-party/364> a schema:PoliticalParty,
-        vl:Identity ;
-    schema:alternateName "Le Centre-VD"@fr ;
-    schema:areaServed <https://ld.admin.ch/canton/22> ;
-    schema:color "#D6862B" ;
-    schema:identifier "364" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Le Centre Vaud"@fr ;
-    schema:validFrom "2021-04-30"^^xsd:date ;
-    pol:bfsIdentifier "34" ;
-    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/364_2021-04-30> .
-
 <https://politics.ld.admin.ch/political-party/367> a schema:PoliticalParty,
         vl:Deprecated,
         vl:Identity ;
@@ -10621,6 +10665,71 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/462_2026-01-01> .
 
+<https://politics.ld.admin.ch/political-party/463> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:areaServed <https://ld.admin.ch/canton/1> ;
+    schema:identifier "463" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Landesring Kanton Zürich"@de ;
+    schema:validFrom "1936-07-01"^^xsd:date ;
+    schema:validThrough "1999-06-30"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/463_1936-07-01> .
+
+<https://politics.ld.admin.ch/political-party/464> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:areaServed <https://ld.admin.ch/canton/3> ;
+    schema:identifier "464" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Standesring Luzern"@de ;
+    schema:validFrom "1938-01-01"^^xsd:date ;
+    schema:validThrough "1994-06-30"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/464_1938-01-01> .
+
+<https://politics.ld.admin.ch/political-party/465> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:areaServed <https://ld.admin.ch/canton/8> ;
+    schema:identifier "465" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Standesring Glarus"@de ;
+    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:validThrough "1949-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/465_1937-07-01> .
+
+<https://politics.ld.admin.ch/political-party/466> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:areaServed <https://ld.admin.ch/canton/9> ;
+    schema:identifier "466" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Standesring Zug"@de ;
+    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:validThrough "1984-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/466_1937-07-01> .
+
+<https://politics.ld.admin.ch/political-party/467> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:areaServed <https://ld.admin.ch/canton/11> ;
+    schema:identifier "467" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Standesring Solothurn"@de ;
+    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:validThrough "1999-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/467_1937-07-01> .
+
 <https://politics.ld.admin.ch/political-party/47> a schema:PoliticalParty,
         vl:Identity ;
     schema:alternateName "EVP Kanton Bern"@de,
@@ -10886,13 +10995,13 @@
     schema:color "#1BAA6E" ;
     schema:identifier "93" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Standesring BS"@de ;
-    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:name "Standesring der Unabhängigen Baselstadt"@de ;
+    schema:validFrom "1937-03-09"^^xsd:date ;
     schema:validThrough "1999-12-03"^^xsd:date ;
     pol:bfsIdentifier "6" ;
     pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/93_1937-07-01> .
+    vl:version <https://politics.ld.admin.ch/political-party-version/93_1937-03-09> .
 
 <https://politics.ld.admin.ch/political-party/96> a schema:PoliticalParty,
         vl:Deprecated,
@@ -10922,6 +11031,14 @@
     pol:bfsIdentifier "12" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/99_1991-07-01> .
+
+<https://politics.ld.admin.ch/political-party-event/077e5a15> a vl:ChangeEvent ;
+    dct:date "1925-07-01"^^xsd:date ;
+    pol:datePrecision "year"^^xsd:string ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1917-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/2_1921-03-06> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/248_1925-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/2_1925-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/3af7187f> a <https://politics.ld.admin.ch/vocabulary/political-party/change-event/NameChangeStart>,
         vl:ChangeEvent ;
@@ -10971,14 +11088,6 @@
         <https://politics.ld.admin.ch/political-party-version/52_1882-12-15> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/35_1922-07-01>,
         <https://politics.ld.admin.ch/political-party-version/52_1922-07-01> .
-
-<https://politics.ld.admin.ch/political-party-event/7e1cb8d6> a vl:ChangeEvent ;
-    dct:date "1925-07-01"^^xsd:date ;
-    pol:datePrecision "year"^^xsd:string ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1916-07-01>,
-        <https://politics.ld.admin.ch/political-party-version/2_1921-03-06> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/248_1925-07-01>,
-        <https://politics.ld.admin.ch/political-party-version/2_1925-07-01> .
 
 <https://politics.ld.admin.ch/political-party-event/86da9215> a vl:ChangeEvent ;
     dct:date "2021-07-01"^^xsd:date ;
@@ -12112,19 +12221,6 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/bfea597e> .
 
-<https://politics.ld.admin.ch/political-party-version/453_2026-09-01> a schema:PoliticalParty,
-        vl:Version ;
-    schema:areaServed <https://ld.admin.ch/canton/22> ;
-    schema:identifier "453_2026-09-01" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
-    schema:name "Mouvement Libéral"@fr ;
-    schema:validFrom "2026-09-01"^^xsd:date ;
-    pol:validFromPrecision "exact" ;
-    vl:identity <https://politics.ld.admin.ch/political-party/453> ;
-    vl:identityIdentifier "453" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/0d7eefd4> .
-
 <https://politics.ld.admin.ch/political-party-version/461_2023-05-15> a schema:PoliticalParty,
         vl:Version ;
     schema:alternateName "LJS"@fr ;
@@ -13039,6 +13135,36 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/358_1919-07-01> .
 
+<https://politics.ld.admin.ch/political-party/363> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:alternateName "PLV"@fr ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:color "#618DEA" ;
+    schema:identifier "363" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Parti libéral vaudois"@fr ;
+    schema:validFrom "1913-07-01"^^xsd:date ;
+    schema:validThrough "2012-09-25"^^xsd:date ;
+    pol:bfsIdentifier "5" ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/3> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/363_2009-01-01> .
+
+<https://politics.ld.admin.ch/political-party/364> a schema:PoliticalParty,
+        vl:Identity ;
+    schema:alternateName "Le Centre-VD"@fr ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:color "#D6862B" ;
+    schema:identifier "364" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Le Centre Vaud"@fr ;
+    schema:validFrom "2021-04-30"^^xsd:date ;
+    pol:bfsIdentifier "34" ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/364_2026-09-01> .
+
 <https://politics.ld.admin.ch/political-party/366> a schema:PoliticalParty,
         vl:Deprecated,
         vl:Identity ;
@@ -13439,7 +13565,8 @@
     schema:color "#1BAA6E" ;
     schema:identifier "53" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:name "Standesring Bern"@de ;
+    schema:validFrom "1937-02-23"^^xsd:date ;
     schema:validThrough "1999-12-14"^^xsd:date ;
     pol:bfsIdentifier "6" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
@@ -14481,20 +14608,20 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/d3a2d6bc> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/175_1944-10-15> .
 
-<https://politics.ld.admin.ch/political-party-version/175_2014-07-01> a schema:PoliticalParty,
+<https://politics.ld.admin.ch/political-party-version/175_2014-12-15> a schema:PoliticalParty,
         vl:Version ;
     schema:alternateName "PC"@it ;
     schema:areaServed <https://ld.admin.ch/canton/21> ;
-    schema:identifier "175_2014-07-01" ;
+    schema:identifier "175_2014-12-15" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
     schema:name "Partito Comunista"@it ;
-    schema:validFrom "2014-07-01"^^xsd:date ;
-    pol:validFromPrecision "year" ;
+    schema:validFrom "2014-12-15"^^xsd:date ;
+    pol:validFromPrecision "month" ;
     vl:identity <https://politics.ld.admin.ch/political-party/175> ;
     vl:identityIdentifier "175" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/175_2007-09-16> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/e85182f0> .
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/f1690c6f> .
 
 <https://politics.ld.admin.ch/political-party-version/181_1972-04-10> a schema:PoliticalParty,
         vl:Version ;
@@ -17273,6 +17400,43 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/de95a90d> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/361_1894-02-25> .
 
+<https://politics.ld.admin.ch/political-party-version/363_1913-07-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:alternateName "PLV"@fr ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:identifier "363_1913-07-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/15> ;
+    schema:name "Parti libéral vaudois"@fr ;
+    schema:validFrom "1913-07-01"^^xsd:date ;
+    schema:validThrough "2008-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/15> ;
+    pol:validFromPrecision "year" ;
+    pol:validThroughPrecision "exact" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/363> ;
+    vl:identityIdentifier "363" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/16b2603b> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/a6b0c2b5> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/363_2009-01-01> .
+
+<https://politics.ld.admin.ch/political-party-version/364_2026-09-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:alternateName "Le Centre-VD"@fr ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:identifier "364_2026-09-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/4> ;
+    schema:name "Le Centre Vaud"@fr ;
+    schema:validFrom "2026-09-01"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
+    pol:validFromPrecision "exact" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/364> ;
+    vl:identityIdentifier "364" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/364_2021-04-30> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/e6fc2fc0> .
+
 <https://politics.ld.admin.ch/political-party-version/365_1952-03-15> a schema:PoliticalParty,
         vl:Version ;
     schema:areaServed <https://ld.admin.ch/canton/22> ;
@@ -18367,6 +18531,20 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/135cef95> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/451_1991-12-04> .
 
+<https://politics.ld.admin.ch/political-party-version/453_2026-09-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:identifier "453_2026-09-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:name "Mouvement Libéral"@fr ;
+    schema:validFrom "2026-09-01"^^xsd:date ;
+    pol:validFromPrecision "exact" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/453> ;
+    vl:identityIdentifier "453" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/364_2021-04-30> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/e6fc2fc0> .
+
 <https://politics.ld.admin.ch/political-party-version/454_1988-10-15> a schema:PoliticalParty,
         vl:Version ;
     schema:areaServed <https://ld.admin.ch/canton/14> ;
@@ -18497,6 +18675,96 @@
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/040c937b> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/040c937b> .
 
+<https://politics.ld.admin.ch/political-party-version/463_1936-07-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/canton/1> ;
+    schema:identifier "463_1936-07-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
+    schema:name "Landesring Kanton Zürich"@de ;
+    schema:validFrom "1936-07-01"^^xsd:date ;
+    schema:validThrough "1999-06-30"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    pol:validFromPrecision "year" ;
+    pol:validThroughPrecision "year" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/463> ;
+    vl:identityIdentifier "463" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/86442549> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/86442549> .
+
+<https://politics.ld.admin.ch/political-party-version/464_1938-01-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/canton/3> ;
+    schema:identifier "464_1938-01-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
+    schema:name "Standesring Luzern"@de ;
+    schema:validFrom "1938-01-01"^^xsd:date ;
+    schema:validThrough "1994-06-30"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    pol:validFromPrecision "multiyear" ;
+    pol:validThroughPrecision "year" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/464> ;
+    vl:identityIdentifier "464" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/8d611a9c> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/8d611a9c> .
+
+<https://politics.ld.admin.ch/political-party-version/465_1937-07-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/canton/8> ;
+    schema:identifier "465_1937-07-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
+    schema:name "Standesring Glarus"@de ;
+    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:validThrough "1949-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    pol:validFromPrecision "year" ;
+    pol:validThroughPrecision "unknown" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/465> ;
+    vl:identityIdentifier "465" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/c05a81d8> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/c05a81d8> .
+
+<https://politics.ld.admin.ch/political-party-version/466_1937-07-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/canton/9> ;
+    schema:identifier "466_1937-07-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
+    schema:name "Standesring Zug"@de ;
+    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:validThrough "1984-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    pol:validFromPrecision "year" ;
+    pol:validThroughPrecision "unknown" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/466> ;
+    vl:identityIdentifier "466" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/9f74187d> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/9f74187d> .
+
+<https://politics.ld.admin.ch/political-party-version/467_1937-07-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/canton/11> ;
+    schema:identifier "467_1937-07-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
+    schema:name "Standesring Solothurn"@de ;
+    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:validThrough "1999-12-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
+    pol:validFromPrecision "year" ;
+    pol:validThroughPrecision "unknown" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/467> ;
+    vl:identityIdentifier "467" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/f6fe1d68> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/f6fe1d68> .
+
 <https://politics.ld.admin.ch/political-party-version/50_2018-07-01> a schema:PoliticalParty,
         vl:Version ;
     schema:alternateName "PdA POP BE"@de,
@@ -18516,22 +18784,23 @@
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/50_2003-05-05> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/06ccb2da> .
 
-<https://politics.ld.admin.ch/political-party-version/53_1937-07-01> a schema:PoliticalParty,
+<https://politics.ld.admin.ch/political-party-version/53_1937-02-23> a schema:PoliticalParty,
         vl:Version ;
     schema:areaServed <https://ld.admin.ch/canton/2> ;
-    schema:identifier "53_1937-07-01" ;
+    schema:identifier "53_1937-02-23" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
     schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
-    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:name "Standesring Bern"@de ;
+    schema:validFrom "1937-02-23"^^xsd:date ;
     schema:validThrough "1999-12-03"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
-    pol:validFromPrecision "year" ;
+    pol:validFromPrecision "exact" ;
     pol:validThroughPrecision "exact" ;
     vl:identity <https://politics.ld.admin.ch/political-party/53> ;
     vl:identityIdentifier "53" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/ddef2d10> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/a27f34a7> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/4279348c> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/1a4557f5> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/53_1999-12-04> .
 
 <https://politics.ld.admin.ch/political-party-version/55_1920-01-01> a schema:PoliticalParty,
@@ -19120,40 +19389,40 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/139a4c4b> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/90_2019-07-01> .
 
-<https://politics.ld.admin.ch/political-party-version/92_2009-01-01> a schema:PoliticalParty,
+<https://politics.ld.admin.ch/political-party-version/92_2013-07-01> a schema:PoliticalParty,
         vl:Version ;
     schema:alternateName "LDP"@de ;
     schema:areaServed <https://ld.admin.ch/canton/12> ;
-    schema:identifier "92_2009-01-01" ;
+    schema:identifier "92_2013-07-01" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
     schema:isPartOf <https://politics.ld.admin.ch/political-party/3> ;
     schema:name "Liberal-Demokratische Partei Basel-Stadt"@de ;
-    schema:validFrom "2009-01-01"^^xsd:date ;
+    schema:validFrom "2013-07-01"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/3> ;
-    pol:validFromPrecision "exact" ;
+    pol:validFromPrecision "year" ;
     vl:identity <https://politics.ld.admin.ch/political-party/92> ;
     vl:identityIdentifier "92" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/92_1978-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/91d0d361> .
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/92_2009-01-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/957962d2> .
 
-<https://politics.ld.admin.ch/political-party-version/93_1937-07-01> a schema:PoliticalParty,
+<https://politics.ld.admin.ch/political-party-version/93_1937-03-09> a schema:PoliticalParty,
         vl:Version ;
     schema:areaServed <https://ld.admin.ch/canton/12> ;
-    schema:identifier "93_1937-07-01" ;
+    schema:identifier "93_1937-03-09" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
     schema:isPartOf <https://politics.ld.admin.ch/political-party/34> ;
-    schema:name "Standesring BS"@de ;
-    schema:validFrom "1937-07-01"^^xsd:date ;
+    schema:name "Standesring der Unabhängigen Baselstadt"@de ;
+    schema:validFrom "1937-03-09"^^xsd:date ;
     schema:validThrough "1999-12-03"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/34> ;
-    pol:validFromPrecision "year" ;
+    pol:validFromPrecision "exact" ;
     pol:validThroughPrecision "unknown" ;
     vl:identity <https://politics.ld.admin.ch/political-party/93> ;
     vl:identityIdentifier "93" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/771a022a> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/771a022a> .
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/dd2ce84c> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/dd2ce84c> .
 
 <https://politics.ld.admin.ch/political-party-version/94_1961-07-01> a schema:PoliticalParty,
         vl:Version ;
@@ -19907,20 +20176,6 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/83_2006-11-29> .
 
-<https://politics.ld.admin.ch/political-party/92> a schema:PoliticalParty,
-        vl:Identity ;
-    schema:alternateName "LDP"@de ;
-    schema:areaServed <https://ld.admin.ch/canton/12> ;
-    schema:color "#618DEA" ;
-    schema:identifier "92" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Liberal-Demokratische Partei Basel-Stadt"@de ;
-    schema:validFrom "1957-03-01"^^xsd:date ;
-    pol:bfsIdentifier "5" ;
-    pol:childOf <https://politics.ld.admin.ch/political-party/3> ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/92_2009-01-01> .
-
 <https://politics.ld.admin.ch/political-party/94> a schema:PoliticalParty,
         vl:Identity ;
     schema:alternateName "SD des Kantons Basel-Stadt"@de ;
@@ -20286,32 +20541,15 @@
     schema:name "Konservativ-Christlichsoziale Volkspartei"@de,
         "Parti chrétien-social conservateur"@fr ;
     schema:validFrom "1957-07-01"^^xsd:date ;
-    schema:validThrough "1970-06-30"^^xsd:date ;
-    pol:validFromPrecision "year" ;
-    pol:validThroughPrecision "year" ;
-    vl:identity <https://politics.ld.admin.ch/political-party/10> ;
-    vl:identityIdentifier "10" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1912-04-22> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/d6b9d1cc> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/0834b136> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/10_1970-07-01> .
-
-<https://politics.ld.admin.ch/political-party-version/10_1970-07-01> a schema:PoliticalParty,
-        vl:Version ;
-    schema:areaServed <https://ld.admin.ch/country/CHE> ;
-    schema:identifier "10_1970-07-01" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
-    schema:validFrom "1970-07-01"^^xsd:date ;
     schema:validThrough "1970-12-11"^^xsd:date ;
     pol:validFromPrecision "year" ;
     pol:validThroughPrecision "exact" ;
     vl:identity <https://politics.ld.admin.ch/political-party/10> ;
     vl:identityIdentifier "10" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1957-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/0834b136> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/03096d97> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1912-04-22> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/d6b9d1cc> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/58e725aa> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/10_1970-12-12> .
 
 <https://politics.ld.admin.ch/political-party-version/111_1988-07-01> a schema:PoliticalParty,
@@ -21713,17 +21951,17 @@
     schema:isPartOf <https://politics.ld.admin.ch/political-party/14> ;
     schema:name "Partito Comunista"@it ;
     schema:validFrom "2007-09-16"^^xsd:date ;
-    schema:validThrough "2014-06-30"^^xsd:date ;
+    schema:validThrough "2014-12-14"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/14> ;
     pol:validFromPrecision "exact" ;
-    pol:validThroughPrecision "year" ;
+    pol:validThroughPrecision "month" ;
     vl:identity <https://politics.ld.admin.ch/political-party/175> ;
     vl:identityIdentifier "175" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/175_1963-07-01> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/4332adb1> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/e85182f0> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/175_2014-07-01> .
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/f1690c6f> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/175_2014-12-15> .
 
 <https://politics.ld.admin.ch/political-party-version/183_1894-02-25> a schema:PoliticalParty,
         vl:Version ;
@@ -21751,7 +21989,7 @@
     schema:identifier "183_1912-07-01" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
     schema:isPartOf <https://politics.ld.admin.ch/political-party/9> ;
-    schema:name "Liberale-Volkspartei des Kantons Schwyz"@de ;
+    schema:name "Liberale Volkspartei des Kantons Schwyz"@de ;
     schema:validFrom "1912-07-01"^^xsd:date ;
     schema:validThrough "2000-06-30"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/9> ;
@@ -23375,6 +23613,25 @@
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/7236e129> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/a8a7d771> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/248_1916-07-01> .
+
+<https://politics.ld.admin.ch/political-party-version/248_1916-07-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:areaServed <https://ld.admin.ch/country/CHE> ;
+    schema:identifier "248_1916-07-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:name "Grütliverein"@de,
+        "Société du Grutli"@fr ;
+    schema:validFrom "1916-07-01"^^xsd:date ;
+    schema:validThrough "1917-06-30"^^xsd:date ;
+    pol:validFromPrecision "exact" ;
+    pol:validThroughPrecision "year" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/248> ;
+    vl:identityIdentifier "248" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1901-07-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/a8a7d771> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/25a45e00> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/248_1917-07-01> .
 
 <https://politics.ld.admin.ch/political-party-version/24_2008-01-01> a schema:PoliticalParty,
         vl:Version ;
@@ -25010,37 +25267,16 @@
     schema:isPartOf <https://politics.ld.admin.ch/political-party/18> ;
     schema:name "Demokratische Partei Graubündens"@de ;
     schema:validFrom "1941-12-15"^^xsd:date ;
-    schema:validThrough "1971-06-30"^^xsd:date ;
+    schema:validThrough "1971-09-21"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/18> ;
     pol:validFromPrecision "month" ;
-    pol:validThroughPrecision "year" ;
+    pol:validThroughPrecision "unknown" ;
     vl:identity <https://politics.ld.admin.ch/political-party/311> ;
     vl:identityIdentifier "311" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1919-09-14> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/ed4c199b> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/d12bfa0b> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/311_1971-07-01> .
-
-<https://politics.ld.admin.ch/political-party-version/311_1971-07-01> a schema:PoliticalParty,
-        vl:Version ;
-    schema:alternateName "SVP Graubünden"@de ;
-    schema:areaServed <https://ld.admin.ch/canton/18> ;
-    schema:identifier "311_1971-07-01" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
-    schema:isPartOf <https://politics.ld.admin.ch/political-party/18> ;
-    schema:name "Schweizerische Volkspartei Graubünden"@de ;
-    schema:validFrom "1971-07-01"^^xsd:date ;
-    schema:validThrough "1971-09-21"^^xsd:date ;
-    pol:childOf <https://politics.ld.admin.ch/political-party/18> ;
-    pol:validFromPrecision "year" ;
-    pol:validThroughPrecision "exact" ;
-    vl:identity <https://politics.ld.admin.ch/political-party/311> ;
-    vl:identityIdentifier "311" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1941-12-15> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/d12bfa0b> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/7437ab16> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/48affe95> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/311_1971-09-22> .
 
 <https://politics.ld.admin.ch/political-party-version/311_1971-09-22> a schema:PoliticalParty,
@@ -25054,13 +25290,13 @@
     schema:validFrom "1971-09-22"^^xsd:date ;
     schema:validThrough "2008-06-15"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/1> ;
-    pol:validFromPrecision "exact" ;
+    pol:validFromPrecision "unknown" ;
     pol:validThroughPrecision "exact" ;
     vl:identity <https://politics.ld.admin.ch/political-party/311> ;
     vl:identityIdentifier "311" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1971-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/7437ab16> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_1941-12-15> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/48affe95> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/dc397acb> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/311_2008-06-16> .
 
@@ -25111,7 +25347,7 @@
     schema:isPartOf <https://politics.ld.admin.ch/political-party/13> ;
     schema:name "Bürgerlich-Demokratische Partei Kanton Graubünden"@de ;
     schema:validFrom "2008-11-01"^^xsd:date ;
-    schema:validThrough "2021-06-05"^^xsd:date ;
+    schema:validThrough "2020-12-31"^^xsd:date ;
     pol:childOf <https://politics.ld.admin.ch/political-party/13> ;
     pol:validFromPrecision "exact" ;
     pol:validThroughPrecision "exact" ;
@@ -25120,7 +25356,28 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2008-07-02> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/1d7cf22e> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/d8653d9f> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/4bbb0d30> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/311_2021-01-01> .
+
+<https://politics.ld.admin.ch/political-party-version/311_2021-01-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:alternateName "BDP Graubünden"@de ;
+    schema:areaServed <https://ld.admin.ch/canton/18> ;
+    schema:identifier "311_2021-01-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/4> ;
+    schema:name "Bürgerlich-Demokratische Partei Kanton Graubünden"@de ;
+    schema:validFrom "2021-01-01"^^xsd:date ;
+    schema:validThrough "2021-06-05"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
+    pol:validFromPrecision "exact" ;
+    pol:validThroughPrecision "exact" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/311> ;
+    vl:identityIdentifier "311" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2008-11-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/4bbb0d30> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/d43ac52c> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/311_2021-06-06> .
 
 <https://politics.ld.admin.ch/political-party-version/313_1873-04-02> a schema:PoliticalParty,
@@ -26310,46 +26567,8 @@
     vl:identityIdentifier "362" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/361_2009-01-01>,
-        <https://politics.ld.admin.ch/political-party-version/363_1913-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/4cb83cff> .
-
-<https://politics.ld.admin.ch/political-party-version/363_1913-07-01> a schema:PoliticalParty,
-        vl:Version ;
-    schema:alternateName "PLV"@fr ;
-    schema:areaServed <https://ld.admin.ch/canton/22> ;
-    schema:identifier "363_1913-07-01" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
-    schema:isPartOf <https://politics.ld.admin.ch/political-party/15> ;
-    schema:name "Parti libéral vaudois"@fr ;
-    schema:validFrom "1913-07-01"^^xsd:date ;
-    schema:validThrough "2012-09-25"^^xsd:date ;
-    pol:childOf <https://politics.ld.admin.ch/political-party/15> ;
-    pol:validFromPrecision "year" ;
-    pol:validThroughPrecision "exact" ;
-    vl:identity <https://politics.ld.admin.ch/political-party/363> ;
-    vl:identityIdentifier "363" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/16b2603b> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/4cb83cff> ;
-    vl:successor <https://politics.ld.admin.ch/political-party-version/362_2012-09-26> .
-
-<https://politics.ld.admin.ch/political-party-version/364_2021-04-30> a schema:PoliticalParty,
-        vl:Version ;
-    schema:alternateName "Le Centre-VD"@fr ;
-    schema:areaServed <https://ld.admin.ch/canton/22> ;
-    schema:identifier "364_2021-04-30" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
-    schema:isPartOf <https://politics.ld.admin.ch/political-party/4> ;
-    schema:name "Le Centre Vaud"@fr ;
-    schema:validFrom "2021-04-30"^^xsd:date ;
-    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
-    pol:validFromPrecision "exact" ;
-    vl:identity <https://politics.ld.admin.ch/political-party/364> ;
-    vl:identityIdentifier "364" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/365_2021-01-22>,
-        <https://politics.ld.admin.ch/political-party-version/366_2021-01-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/56eb94c0> .
+        <https://politics.ld.admin.ch/political-party-version/363_2009-01-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/be5b56bb> .
 
 <https://politics.ld.admin.ch/political-party-version/365_1970-01-01> a schema:PoliticalParty,
         vl:Version ;
@@ -28770,6 +28989,7 @@
     schema:areaServed <https://ld.admin.ch/canton/2> ;
     schema:identifier "53_1999-12-04" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:name "Standesring Bern"@de ;
     schema:validFrom "1999-12-04"^^xsd:date ;
     schema:validThrough "1999-12-14"^^xsd:date ;
     pol:validFromPrecision "exact" ;
@@ -28777,8 +28997,8 @@
     vl:identity <https://politics.ld.admin.ch/political-party/53> ;
     vl:identityIdentifier "53" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/53_1937-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/a27f34a7> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/53_1937-02-23> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/1a4557f5> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/31cfd8a0> .
 
 <https://politics.ld.admin.ch/political-party-version/55_1895-07-01> a schema:PoliticalParty,
@@ -29997,6 +30217,27 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/91d0d361> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/92_2009-01-01> .
 
+<https://politics.ld.admin.ch/political-party-version/92_2009-01-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:alternateName "LDP"@de ;
+    schema:areaServed <https://ld.admin.ch/canton/12> ;
+    schema:identifier "92_2009-01-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/3> ;
+    schema:name "Die Liberalen LDP"@de ;
+    schema:validFrom "2009-01-01"^^xsd:date ;
+    schema:validThrough "2013-06-30"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/3> ;
+    pol:validFromPrecision "exact" ;
+    pol:validThroughPrecision "year" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/92> ;
+    vl:identityIdentifier "92" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/92_1978-07-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/91d0d361> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/957962d2> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/92_2013-07-01> .
+
 <https://politics.ld.admin.ch/political-party-version/94_1990-07-01> a schema:PoliticalParty,
         vl:Version ;
     schema:alternateName "UVP"@de ;
@@ -30662,6 +30903,20 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/81_2004-07-01> .
 
+<https://politics.ld.admin.ch/political-party/92> a schema:PoliticalParty,
+        vl:Identity ;
+    schema:alternateName "LDP"@de ;
+    schema:areaServed <https://ld.admin.ch/canton/12> ;
+    schema:color "#618DEA" ;
+    schema:identifier "92" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Liberal-Demokratische Partei Basel-Stadt"@de ;
+    schema:validFrom "1957-03-01"^^xsd:date ;
+    pol:bfsIdentifier "5" ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/3> ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/92_2013-07-01> .
+
 <https://politics.ld.admin.ch/political-party-version/105_1919-08-03> a schema:PoliticalParty,
         vl:Version ;
     schema:areaServed <https://ld.admin.ch/canton/13> ;
@@ -30720,8 +30975,8 @@
     vl:identity <https://politics.ld.admin.ch/political-party/10> ;
     vl:identityIdentifier "10" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1970-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/03096d97> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/10_1957-07-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/58e725aa> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/5cc4f96c> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/10_1976-05-22>,
         <https://politics.ld.admin.ch/political-party-version/65_1976-05-22> .
@@ -32063,23 +32318,22 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/0669f257> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/237_2021-07-01> .
 
-<https://politics.ld.admin.ch/political-party-version/248_1916-07-01> a schema:PoliticalParty,
+<https://politics.ld.admin.ch/political-party-version/248_1917-07-01> a schema:PoliticalParty,
         vl:Version ;
     schema:areaServed <https://ld.admin.ch/country/CHE> ;
-    schema:identifier "248_1916-07-01" ;
+    schema:identifier "248_1917-07-01" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
-    schema:name "Grütliverein"@de,
-        "Société du Grutli"@fr ;
-    schema:validFrom "1916-07-01"^^xsd:date ;
+    schema:name "Grütliverein - Sozialdemokratische Volkspartei der Schweiz"@de ;
+    schema:validFrom "1917-07-01"^^xsd:date ;
     schema:validThrough "1925-06-30"^^xsd:date ;
-    pol:validFromPrecision "exact" ;
+    pol:validFromPrecision "year" ;
     pol:validThroughPrecision "year" ;
     vl:identity <https://politics.ld.admin.ch/political-party/248> ;
     vl:identityIdentifier "248" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1901-07-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/a8a7d771> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/7e1cb8d6> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/248_1916-07-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/25a45e00> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/077e5a15> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/248_1925-07-01> .
 
 <https://politics.ld.admin.ch/political-party-version/24_1971-08-18> a schema:PoliticalParty,
@@ -32432,7 +32686,7 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/2_1916-07-01> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/efd16cb0> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/7e1cb8d6> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/077e5a15> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/248_1925-07-01>,
         <https://politics.ld.admin.ch/political-party-version/2_1925-07-01> .
 
@@ -32453,7 +32707,7 @@
     vl:identityIdentifier "2" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/2_1921-03-06> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/7e1cb8d6> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/077e5a15> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/27aa8a60> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/2_1994-06-04>,
         <https://politics.ld.admin.ch/political-party-version/422_1994-06-04> .
@@ -32504,15 +32758,17 @@
     schema:areaServed <https://ld.admin.ch/canton/18> ;
     schema:identifier "311_2021-06-06" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/4> ;
     schema:validFrom "2021-06-06"^^xsd:date ;
     schema:validThrough "2021-06-06"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
     pol:validFromPrecision "exact" ;
     pol:validThroughPrecision "exact" ;
     vl:identity <https://politics.ld.admin.ch/political-party/311> ;
     vl:identityIdentifier "311" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2008-11-01> ;
-    vl:startEvent <https://politics.ld.admin.ch/political-party-event/d8653d9f> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/311_2021-01-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/d43ac52c> ;
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/9a1eb122> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/319_2021-06-07> .
 
@@ -32953,7 +33209,28 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:predecessor <https://politics.ld.admin.ch/political-party-version/361_1925-01-01> ;
     vl:startEvent <https://politics.ld.admin.ch/political-party-event/dd8f2d0c> ;
-    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/4cb83cff> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/be5b56bb> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/362_2012-09-26> .
+
+<https://politics.ld.admin.ch/political-party-version/363_2009-01-01> a schema:PoliticalParty,
+        vl:Version ;
+    schema:alternateName "PLV"@fr ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:identifier "363_2009-01-01" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/3> ;
+    schema:name "Parti libéral vaudois"@fr ;
+    schema:validFrom "2009-01-01"^^xsd:date ;
+    schema:validThrough "2012-09-25"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/3> ;
+    pol:validFromPrecision "exact" ;
+    pol:validThroughPrecision "exact" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/363> ;
+    vl:identityIdentifier "363" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/363_1913-07-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/a6b0c2b5> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/be5b56bb> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/362_2012-09-26> .
 
 <https://politics.ld.admin.ch/political-party-version/365_2021-01-22> a schema:PoliticalParty,
@@ -34033,7 +34310,7 @@
     schema:validFrom "1944-08-15"^^xsd:date ;
     pol:bfsIdentifier "9" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/175_2014-07-01> .
+    vl:version <https://politics.ld.admin.ch/political-party-version/175_2014-12-15> .
 
 <https://politics.ld.admin.ch/political-party/222> a schema:PoliticalParty,
         vl:Identity ;
@@ -34346,6 +34623,29 @@
     vl:stopEvent <https://politics.ld.admin.ch/political-party-event/b6e9d0d6> ;
     vl:successor <https://politics.ld.admin.ch/political-party-version/13_2008-11-01>,
         <https://politics.ld.admin.ch/political-party-version/1_2008-11-01> .
+
+<https://politics.ld.admin.ch/political-party-version/364_2021-04-30> a schema:PoliticalParty,
+        vl:Version ;
+    schema:alternateName "Le Centre-VD"@fr ;
+    schema:areaServed <https://ld.admin.ch/canton/22> ;
+    schema:identifier "364_2021-04-30" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party-version> ;
+    schema:isPartOf <https://politics.ld.admin.ch/political-party/4> ;
+    schema:name "Le Centre Vaud"@fr ;
+    schema:validFrom "2021-04-30"^^xsd:date ;
+    schema:validThrough "2026-08-31"^^xsd:date ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
+    pol:validFromPrecision "exact" ;
+    pol:validThroughPrecision "exact" ;
+    vl:identity <https://politics.ld.admin.ch/political-party/364> ;
+    vl:identityIdentifier "364" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:predecessor <https://politics.ld.admin.ch/political-party-version/365_2021-01-22>,
+        <https://politics.ld.admin.ch/political-party-version/366_2021-01-01> ;
+    vl:startEvent <https://politics.ld.admin.ch/political-party-event/56eb94c0> ;
+    vl:stopEvent <https://politics.ld.admin.ch/political-party-event/e6fc2fc0> ;
+    vl:successor <https://politics.ld.admin.ch/political-party-version/364_2026-09-01>,
+        <https://politics.ld.admin.ch/political-party-version/453_2026-09-01> .
 
 <https://politics.ld.admin.ch/political-party-version/382_1981-07-01> a schema:PoliticalParty,
         vl:Version ;
@@ -34817,6 +35117,21 @@
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/17_1905-03-19> .
 
+<https://politics.ld.admin.ch/political-party/18> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:areaServed <https://ld.admin.ch/country/CHE> ;
+    schema:color "#88B3D7" ;
+    schema:identifier "18" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Demokratische Partei der Schweiz"@de,
+        "Parti démocratique suisse"@fr ;
+    schema:validFrom "1941-12-15"^^xsd:date ;
+    schema:validThrough "1971-09-21"^^xsd:date ;
+    pol:bfsIdentifier "25" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/18_1941-12-15> .
+
 <https://politics.ld.admin.ch/political-party/302> a schema:PoliticalParty,
         vl:Identity ;
     schema:alternateName "GRÜNE SG"@de ;
@@ -34901,41 +35216,9 @@
     schema:validFrom "1919-09-14"^^xsd:date ;
     schema:validThrough "2021-06-06"^^xsd:date ;
     pol:bfsIdentifier "32" ;
+    pol:childOf <https://politics.ld.admin.ch/political-party/4> ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/311_2021-06-06> .
-
-<https://politics.ld.admin.ch/political-party/34> a schema:PoliticalParty,
-        vl:Deprecated,
-        vl:Identity ;
-    schema:alternateName "LdU"@de,
-        "AdI"@fr ;
-    schema:areaServed <https://ld.admin.ch/country/CHE> ;
-    schema:color "#1BAA6E" ;
-    schema:identifier "34" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Landesring der Unabhängigen"@de,
-        "Alliance des Indépendants"@fr ;
-    schema:validFrom "1936-12-30"^^xsd:date ;
-    schema:validThrough "1999-12-03"^^xsd:date ;
-    owl:sameAs <https://www.wikidata.org/wiki/Q550295> ;
-    pol:bfsIdentifier "6" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/34_1936-12-30> .
-
-<https://politics.ld.admin.ch/political-party/18> a schema:PoliticalParty,
-        vl:Deprecated,
-        vl:Identity ;
-    schema:areaServed <https://ld.admin.ch/country/CHE> ;
-    schema:color "#88B3D7" ;
-    schema:identifier "18" ;
-    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Demokratische Partei der Schweiz"@de,
-        "Parti démocratique suisse"@fr ;
-    schema:validFrom "1941-12-15"^^xsd:date ;
-    schema:validThrough "1971-09-21"^^xsd:date ;
-    pol:bfsIdentifier "25" ;
-    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/18_1941-12-15> .
 
 <https://politics.ld.admin.ch/political-party/320> a schema:PoliticalParty,
         vl:Deprecated,
@@ -35060,14 +35343,13 @@
     schema:areaServed <https://ld.admin.ch/country/CHE> ;
     schema:identifier "248" ;
     schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
-    schema:name "Grütliverein"@de,
-        "Société du Grutli"@fr ;
+    schema:name "Grütliverein - Sozialdemokratische Volkspartei der Schweiz"@de ;
     schema:validFrom "1838-05-20"^^xsd:date ;
     schema:validThrough "1925-06-30"^^xsd:date ;
     owl:sameAs <https://www.wikidata.org/wiki/Q683672> ;
     pol:bfsIdentifier "22" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
-    vl:version <https://politics.ld.admin.ch/political-party-version/248_1916-07-01> .
+    vl:version <https://politics.ld.admin.ch/political-party-version/248_1917-07-01> .
 
 <https://politics.ld.admin.ch/political-party/33> a schema:PoliticalParty,
         vl:Identity ;
@@ -35084,6 +35366,24 @@
     pol:bfsIdentifier "15" ;
     vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
     vl:version <https://politics.ld.admin.ch/political-party-version/33_1990-06-09> .
+
+<https://politics.ld.admin.ch/political-party/34> a schema:PoliticalParty,
+        vl:Deprecated,
+        vl:Identity ;
+    schema:alternateName "LdU"@de,
+        "AdI"@fr ;
+    schema:areaServed <https://ld.admin.ch/country/CHE> ;
+    schema:color "#1BAA6E" ;
+    schema:identifier "34" ;
+    schema:inDefinedTermSet <https://politics.ld.admin.ch/political-party> ;
+    schema:name "Landesring der Unabhängigen"@de,
+        "Alliance des Indépendants"@fr ;
+    schema:validFrom "1936-12-30"^^xsd:date ;
+    schema:validThrough "1999-12-03"^^xsd:date ;
+    owl:sameAs <https://www.wikidata.org/wiki/Q550295> ;
+    pol:bfsIdentifier "6" ;
+    vl:inVersionedIdentitySet <https://politics.ld.admin.ch/.well-known/void/dataset/party-id/versioned-identity-set> ;
+    vl:version <https://politics.ld.admin.ch/political-party-version/34_1936-12-30> .
 
 <https://politics.ld.admin.ch/political-party/66> a schema:PoliticalParty,
         vl:Identity ;
@@ -35759,6 +36059,11 @@
         <https://politics.ld.admin.ch/political-party/460>,
         <https://politics.ld.admin.ch/political-party/461>,
         <https://politics.ld.admin.ch/political-party/462>,
+        <https://politics.ld.admin.ch/political-party/463>,
+        <https://politics.ld.admin.ch/political-party/464>,
+        <https://politics.ld.admin.ch/political-party/465>,
+        <https://politics.ld.admin.ch/political-party/466>,
+        <https://politics.ld.admin.ch/political-party/467>,
         <https://politics.ld.admin.ch/political-party/47>,
         <https://politics.ld.admin.ch/political-party/48>,
         <https://politics.ld.admin.ch/political-party/49>,
@@ -35850,7 +36155,6 @@
         <https://politics.ld.admin.ch/political-party-version/109_1994-07-01>,
         <https://politics.ld.admin.ch/political-party-version/10_1912-04-22>,
         <https://politics.ld.admin.ch/political-party-version/10_1957-07-01>,
-        <https://politics.ld.admin.ch/political-party-version/10_1970-07-01>,
         <https://politics.ld.admin.ch/political-party-version/10_1970-12-12>,
         <https://politics.ld.admin.ch/political-party-version/10_1976-05-22>,
         <https://politics.ld.admin.ch/political-party-version/10_1997-06-21>,
@@ -36008,7 +36312,7 @@
         <https://politics.ld.admin.ch/political-party-version/175_1944-10-15>,
         <https://politics.ld.admin.ch/political-party-version/175_1963-07-01>,
         <https://politics.ld.admin.ch/political-party-version/175_2007-09-16>,
-        <https://politics.ld.admin.ch/political-party-version/175_2014-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/175_2014-12-15>,
         <https://politics.ld.admin.ch/political-party-version/176_2015-01-25>,
         <https://politics.ld.admin.ch/political-party-version/177_1934-07-01>,
         <https://politics.ld.admin.ch/political-party-version/178_1934-07-01>,
@@ -36205,6 +36509,7 @@
         <https://politics.ld.admin.ch/political-party-version/248_1838-05-20>,
         <https://politics.ld.admin.ch/political-party-version/248_1901-07-01>,
         <https://politics.ld.admin.ch/political-party-version/248_1916-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/248_1917-07-01>,
         <https://politics.ld.admin.ch/political-party-version/249_1991-06-20>,
         <https://politics.ld.admin.ch/political-party-version/24_1971-08-18>,
         <https://politics.ld.admin.ch/political-party-version/24_2008-01-01>,
@@ -36377,12 +36682,12 @@
         <https://politics.ld.admin.ch/political-party-version/310_1987-07-01>,
         <https://politics.ld.admin.ch/political-party-version/311_1919-09-14>,
         <https://politics.ld.admin.ch/political-party-version/311_1941-12-15>,
-        <https://politics.ld.admin.ch/political-party-version/311_1971-07-01>,
         <https://politics.ld.admin.ch/political-party-version/311_1971-09-22>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-06-16>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-06-19>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-07-02>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-11-01>,
+        <https://politics.ld.admin.ch/political-party-version/311_2021-01-01>,
         <https://politics.ld.admin.ch/political-party-version/311_2021-06-06>,
         <https://politics.ld.admin.ch/political-party-version/312_2008-06-19>,
         <https://politics.ld.admin.ch/political-party-version/313_1873-04-02>,
@@ -36519,7 +36824,9 @@
         <https://politics.ld.admin.ch/political-party-version/361_2009-01-01>,
         <https://politics.ld.admin.ch/political-party-version/362_2012-09-26>,
         <https://politics.ld.admin.ch/political-party-version/363_1913-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/363_2009-01-01>,
         <https://politics.ld.admin.ch/political-party-version/364_2021-04-30>,
+        <https://politics.ld.admin.ch/political-party-version/364_2026-09-01>,
         <https://politics.ld.admin.ch/political-party-version/365_1952-03-15>,
         <https://politics.ld.admin.ch/political-party-version/365_1970-01-01>,
         <https://politics.ld.admin.ch/political-party-version/365_2021-01-01>,
@@ -36755,6 +37062,11 @@
         <https://politics.ld.admin.ch/political-party-version/460_1989-03-29>,
         <https://politics.ld.admin.ch/political-party-version/461_2023-05-15>,
         <https://politics.ld.admin.ch/political-party-version/462_2026-01-01>,
+        <https://politics.ld.admin.ch/political-party-version/463_1936-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/464_1938-01-01>,
+        <https://politics.ld.admin.ch/political-party-version/465_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/466_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/467_1937-07-01>,
         <https://politics.ld.admin.ch/political-party-version/46_2007-09-25>,
         <https://politics.ld.admin.ch/political-party-version/47_1921-01-29>,
         <https://politics.ld.admin.ch/political-party-version/48_1975-09-05>,
@@ -36766,7 +37078,7 @@
         <https://politics.ld.admin.ch/political-party-version/50_2018-07-01>,
         <https://politics.ld.admin.ch/political-party-version/51_1945-01-01>,
         <https://politics.ld.admin.ch/political-party-version/52_1882-12-15>,
-        <https://politics.ld.admin.ch/political-party-version/53_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/53_1937-02-23>,
         <https://politics.ld.admin.ch/political-party-version/53_1999-12-04>,
         <https://politics.ld.admin.ch/political-party-version/54_1992-04-30>,
         <https://politics.ld.admin.ch/political-party-version/55_1895-07-01>,
@@ -36889,7 +37201,8 @@
         <https://politics.ld.admin.ch/political-party-version/92_1957-03-01>,
         <https://politics.ld.admin.ch/political-party-version/92_1978-07-01>,
         <https://politics.ld.admin.ch/political-party-version/92_2009-01-01>,
-        <https://politics.ld.admin.ch/political-party-version/93_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/92_2013-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/93_1937-03-09>,
         <https://politics.ld.admin.ch/political-party-version/94_1961-07-01>,
         <https://politics.ld.admin.ch/political-party-version/94_1990-07-01>,
         <https://politics.ld.admin.ch/political-party-version/94_1995-01-01>,
@@ -36935,7 +37248,6 @@
         <https://politics.ld.admin.ch/political-party-version/109_1994-07-01>,
         <https://politics.ld.admin.ch/political-party-version/10_1912-04-22>,
         <https://politics.ld.admin.ch/political-party-version/10_1957-07-01>,
-        <https://politics.ld.admin.ch/political-party-version/10_1970-07-01>,
         <https://politics.ld.admin.ch/political-party-version/10_1970-12-12>,
         <https://politics.ld.admin.ch/political-party-version/10_1976-05-22>,
         <https://politics.ld.admin.ch/political-party-version/10_1997-06-21>,
@@ -37093,7 +37405,7 @@
         <https://politics.ld.admin.ch/political-party-version/175_1944-10-15>,
         <https://politics.ld.admin.ch/political-party-version/175_1963-07-01>,
         <https://politics.ld.admin.ch/political-party-version/175_2007-09-16>,
-        <https://politics.ld.admin.ch/political-party-version/175_2014-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/175_2014-12-15>,
         <https://politics.ld.admin.ch/political-party-version/176_2015-01-25>,
         <https://politics.ld.admin.ch/political-party-version/177_1934-07-01>,
         <https://politics.ld.admin.ch/political-party-version/178_1934-07-01>,
@@ -37290,6 +37602,7 @@
         <https://politics.ld.admin.ch/political-party-version/248_1838-05-20>,
         <https://politics.ld.admin.ch/political-party-version/248_1901-07-01>,
         <https://politics.ld.admin.ch/political-party-version/248_1916-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/248_1917-07-01>,
         <https://politics.ld.admin.ch/political-party-version/249_1991-06-20>,
         <https://politics.ld.admin.ch/political-party-version/24_1971-08-18>,
         <https://politics.ld.admin.ch/political-party-version/24_2008-01-01>,
@@ -37462,12 +37775,12 @@
         <https://politics.ld.admin.ch/political-party-version/310_1987-07-01>,
         <https://politics.ld.admin.ch/political-party-version/311_1919-09-14>,
         <https://politics.ld.admin.ch/political-party-version/311_1941-12-15>,
-        <https://politics.ld.admin.ch/political-party-version/311_1971-07-01>,
         <https://politics.ld.admin.ch/political-party-version/311_1971-09-22>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-06-16>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-06-19>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-07-02>,
         <https://politics.ld.admin.ch/political-party-version/311_2008-11-01>,
+        <https://politics.ld.admin.ch/political-party-version/311_2021-01-01>,
         <https://politics.ld.admin.ch/political-party-version/311_2021-06-06>,
         <https://politics.ld.admin.ch/political-party-version/312_2008-06-19>,
         <https://politics.ld.admin.ch/political-party-version/313_1873-04-02>,
@@ -37604,7 +37917,9 @@
         <https://politics.ld.admin.ch/political-party-version/361_2009-01-01>,
         <https://politics.ld.admin.ch/political-party-version/362_2012-09-26>,
         <https://politics.ld.admin.ch/political-party-version/363_1913-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/363_2009-01-01>,
         <https://politics.ld.admin.ch/political-party-version/364_2021-04-30>,
+        <https://politics.ld.admin.ch/political-party-version/364_2026-09-01>,
         <https://politics.ld.admin.ch/political-party-version/365_1952-03-15>,
         <https://politics.ld.admin.ch/political-party-version/365_1970-01-01>,
         <https://politics.ld.admin.ch/political-party-version/365_2021-01-01>,
@@ -37840,6 +38155,11 @@
         <https://politics.ld.admin.ch/political-party-version/460_1989-03-29>,
         <https://politics.ld.admin.ch/political-party-version/461_2023-05-15>,
         <https://politics.ld.admin.ch/political-party-version/462_2026-01-01>,
+        <https://politics.ld.admin.ch/political-party-version/463_1936-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/464_1938-01-01>,
+        <https://politics.ld.admin.ch/political-party-version/465_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/466_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/467_1937-07-01>,
         <https://politics.ld.admin.ch/political-party-version/46_2007-09-25>,
         <https://politics.ld.admin.ch/political-party-version/47_1921-01-29>,
         <https://politics.ld.admin.ch/political-party-version/48_1975-09-05>,
@@ -37851,7 +38171,7 @@
         <https://politics.ld.admin.ch/political-party-version/50_2018-07-01>,
         <https://politics.ld.admin.ch/political-party-version/51_1945-01-01>,
         <https://politics.ld.admin.ch/political-party-version/52_1882-12-15>,
-        <https://politics.ld.admin.ch/political-party-version/53_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/53_1937-02-23>,
         <https://politics.ld.admin.ch/political-party-version/53_1999-12-04>,
         <https://politics.ld.admin.ch/political-party-version/54_1992-04-30>,
         <https://politics.ld.admin.ch/political-party-version/55_1895-07-01>,
@@ -37974,7 +38294,8 @@
         <https://politics.ld.admin.ch/political-party-version/92_1957-03-01>,
         <https://politics.ld.admin.ch/political-party-version/92_1978-07-01>,
         <https://politics.ld.admin.ch/political-party-version/92_2009-01-01>,
-        <https://politics.ld.admin.ch/political-party-version/93_1937-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/92_2013-07-01>,
+        <https://politics.ld.admin.ch/political-party-version/93_1937-03-09>,
         <https://politics.ld.admin.ch/political-party-version/94_1961-07-01>,
         <https://politics.ld.admin.ch/political-party-version/94_1990-07-01>,
         <https://politics.ld.admin.ch/political-party-version/94_1995-01-01>,
@@ -38380,6 +38701,11 @@
         <https://politics.ld.admin.ch/political-party/460>,
         <https://politics.ld.admin.ch/political-party/461>,
         <https://politics.ld.admin.ch/political-party/462>,
+        <https://politics.ld.admin.ch/political-party/463>,
+        <https://politics.ld.admin.ch/political-party/464>,
+        <https://politics.ld.admin.ch/political-party/465>,
+        <https://politics.ld.admin.ch/political-party/466>,
+        <https://politics.ld.admin.ch/political-party/467>,
         <https://politics.ld.admin.ch/political-party/47>,
         <https://politics.ld.admin.ch/political-party/48>,
         <https://politics.ld.admin.ch/political-party/49>,

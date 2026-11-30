@@ -2673,8 +2673,8 @@
       "10_1957-07-01": {
         "valid_from": "1957-07-01",
         "valid_from_precision": "year",
-        "valid_through": "1970-07-01",
-        "valid_through_precision": "year",
+        "valid_through": "1970-12-12",
+        "valid_through_precision": "exact",
         "is_founding": false,
         "is_dissolution": false,
         "name": {
@@ -2687,7 +2687,7 @@
         },
         "relationships": [],
         "successors": [
-          "10_1970-07-01"
+          "10_1970-12-12"
         ],
         "starting_events": [
           {
@@ -2711,44 +2711,18 @@
           {
             "event_type": "name-change_stop",
             "corresponding_id": 12,
-            "date": "1970-07-01",
-            "date_precision": "year",
-            "started_version": "10_1970-07-01",
+            "date": "1970-12-12",
+            "date_precision": "exact",
+            "started_version": "10_1970-12-12",
             "stopped_version": "10_1957-07-01"
-          }
-        ]
-      },
-      "10_1970-07-01": {
-        "valid_from": "1970-07-01",
-        "valid_from_precision": "year",
-        "valid_through": "1970-12-12",
-        "valid_through_precision": "exact",
-        "is_founding": false,
-        "is_dissolution": false,
-        "name": null,
-        "abbr": null,
-        "relationships": [],
-        "successors": [
-          "10_1970-12-12"
-        ],
-        "starting_events": [
-          {
-            "event_type": "name-change_stop",
-            "corresponding_id": 12,
-            "date": "1970-07-01",
-            "date_precision": "year",
-            "started_version": "10_1970-07-01",
-            "stopped_version": "10_1957-07-01"
-          }
-        ],
-        "stopping_events": [
+          },
           {
             "event_type": "name-change_start",
             "corresponding_id": 13,
             "date": "1970-12-12",
             "date_precision": "exact",
             "started_version": "10_1970-12-12",
-            "stopped_version": "10_1970-07-01"
+            "stopped_version": "10_1957-07-01"
           }
         ]
       },
@@ -2774,12 +2748,20 @@
         ],
         "starting_events": [
           {
+            "event_type": "name-change_stop",
+            "corresponding_id": 12,
+            "date": "1970-12-12",
+            "date_precision": "exact",
+            "started_version": "10_1970-12-12",
+            "stopped_version": "10_1957-07-01"
+          },
+          {
             "event_type": "name-change_start",
             "corresponding_id": 13,
             "date": "1970-12-12",
             "date_precision": "exact",
             "started_version": "10_1970-12-12",
-            "stopped_version": "10_1970-07-01"
+            "stopped_version": "10_1957-07-01"
           }
         ],
         "stopping_events": [
@@ -2934,8 +2916,8 @@
           },
           "valid_from": "1957-07-01",
           "valid_from_precision": "year",
-          "valid_through": "1970-07-01",
-          "valid_through_precision": "year"
+          "valid_through": "1970-12-12",
+          "valid_through_precision": "exact"
         },
         {
           "id": 13,
@@ -2998,7 +2980,6 @@
       "event_dates": [
         "1912-04-22",
         "1957-07-01",
-        "1970-07-01",
         "1970-12-12",
         "1976-05-22",
         "1997-06-21",
@@ -3007,7 +2988,6 @@
       "version_ids": [
         "10_1912-04-22",
         "10_1957-07-01",
-        "10_1970-07-01",
         "10_1970-12-12",
         "10_1976-05-22",
         "10_1997-06-21"
@@ -3057,9 +3037,9 @@
         {
           "event_type": "name-change_stop",
           "corresponding_id": 12,
-          "date": "1970-07-01",
-          "date_precision": "year",
-          "started_version": "10_1970-07-01",
+          "date": "1970-12-12",
+          "date_precision": "exact",
+          "started_version": "10_1970-12-12",
           "stopped_version": "10_1957-07-01"
         },
         {
@@ -3068,7 +3048,7 @@
           "date": "1970-12-12",
           "date_precision": "exact",
           "started_version": "10_1970-12-12",
-          "stopped_version": "10_1970-07-01"
+          "stopped_version": "10_1957-07-01"
         },
         {
           "event_type": "split-from",
@@ -16663,11 +16643,13 @@
   },
   "53": {
     "identity": {
-      "founding_date": "1937-07-01",
-      "founding_date_precision": "year",
+      "founding_date": "1937-02-23",
+      "founding_date_precision": "exact",
       "dissolution_date": "1999-12-15",
       "dissolution_date_precision": "exact",
-      "name": {},
+      "name": {
+        "de": "Standesring Bern"
+      },
       "abbr": {},
       "party_codes": [
         {
@@ -16687,15 +16669,17 @@
       "relationships": []
     },
     "versions": {
-      "53_1937-07-01": {
-        "valid_from": "1937-07-01",
-        "valid_from_precision": "year",
+      "53_1937-02-23": {
+        "valid_from": "1937-02-23",
+        "valid_from_precision": "exact",
         "valid_through": "1999-12-04",
         "valid_through_precision": "exact",
         "is_founding": true,
         "is_dissolution": false,
-        "name": null,
-        "abbr": null,
+        "name": {
+          "de": "Standesring Bern"
+        },
+        "abbr": {},
         "relationships": [
           {
             "type_label": "child-of",
@@ -16708,19 +16692,27 @@
         "starting_events": [
           {
             "event_type": "founding",
-            "date": "1937-07-01",
-            "date_precision": "year",
-            "started_version": "53_1937-07-01",
+            "date": "1937-02-23",
+            "date_precision": "exact",
+            "started_version": "53_1937-02-23",
+            "stopped_version": null
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 751,
+            "date": "1937-02-23",
+            "date_precision": "exact",
+            "started_version": "53_1937-02-23",
             "stopped_version": null
           },
           {
             "event_type": "child-of_start",
             "corresponding_id": 67,
-            "date": "1937-07-01",
-            "date_precision": "year",
+            "date": "1937-02-23",
+            "date_precision": "exact",
             "party_from": 53,
             "party_to": 34,
-            "started_version": "53_1937-07-01",
+            "started_version": "53_1937-02-23",
             "stopped_version": null
           }
         ],
@@ -16733,7 +16725,7 @@
             "party_from": 53,
             "party_to": 34,
             "started_version": "53_1999-12-04",
-            "stopped_version": "53_1937-07-01"
+            "stopped_version": "53_1937-02-23"
           }
         ]
       },
@@ -16744,8 +16736,10 @@
         "valid_through_precision": "exact",
         "is_founding": false,
         "is_dissolution": true,
-        "name": null,
-        "abbr": null,
+        "name": {
+          "de": "Standesring Bern"
+        },
+        "abbr": {},
         "relationships": [],
         "successors": [],
         "starting_events": [
@@ -16757,10 +16751,18 @@
             "party_from": 53,
             "party_to": 34,
             "started_version": "53_1999-12-04",
-            "stopped_version": "53_1937-07-01"
+            "stopped_version": "53_1937-02-23"
           }
         ],
         "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 751,
+            "date": "1999-12-15",
+            "date_precision": "exact",
+            "started_version": null,
+            "stopped_version": "53_1999-12-04"
+          },
           {
             "event_type": "dissolution",
             "date": "1999-12-15",
@@ -16772,44 +16774,64 @@
       }
     },
     "debug": {
-      "names": [],
+      "names": [
+        {
+          "id": 751,
+          "name": {
+            "de": "Standesring Bern"
+          },
+          "abbr": {},
+          "valid_from": "1937-02-23",
+          "valid_from_precision": "exact",
+          "valid_through": "1999-12-15",
+          "valid_through_precision": "exact"
+        }
+      ],
       "relationships": [
         {
           "id": 67,
           "type_label": "child-of",
           "party_from": 53,
           "party_to": 34,
-          "valid_from": "1937-07-01",
-          "valid_from_precision": "year",
+          "valid_from": "1937-02-23",
+          "valid_from_precision": "exact",
           "valid_through": "1999-12-04",
           "valid_through_precision": "exact"
         }
       ],
       "event_dates": [
-        "1937-07-01",
+        "1937-02-23",
         "1999-12-04",
         "1999-12-15"
       ],
       "version_ids": [
-        "53_1937-07-01",
+        "53_1937-02-23",
         "53_1999-12-04"
       ],
       "events": [
         {
           "event_type": "founding",
-          "date": "1937-07-01",
-          "date_precision": "year",
-          "started_version": "53_1937-07-01",
+          "date": "1937-02-23",
+          "date_precision": "exact",
+          "started_version": "53_1937-02-23",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 751,
+          "date": "1937-02-23",
+          "date_precision": "exact",
+          "started_version": "53_1937-02-23",
           "stopped_version": null
         },
         {
           "event_type": "child-of_start",
           "corresponding_id": 67,
-          "date": "1937-07-01",
-          "date_precision": "year",
+          "date": "1937-02-23",
+          "date_precision": "exact",
           "party_from": 53,
           "party_to": 34,
-          "started_version": "53_1937-07-01",
+          "started_version": "53_1937-02-23",
           "stopped_version": null
         },
         {
@@ -16820,7 +16842,15 @@
           "party_from": 53,
           "party_to": 34,
           "started_version": "53_1999-12-04",
-          "stopped_version": "53_1937-07-01"
+          "stopped_version": "53_1937-02-23"
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 751,
+          "date": "1999-12-15",
+          "date_precision": "exact",
+          "started_version": null,
+          "stopped_version": "53_1999-12-04"
         },
         {
           "event_type": "dissolution",
@@ -29075,6 +29105,22 @@
         ],
         "stopping_events": [
           {
+            "event_type": "name-change_stop",
+            "corresponding_id": 161,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "started_version": "92_2009-01-01",
+            "stopped_version": "92_1978-07-01"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 749,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "started_version": "92_2009-01-01",
+            "stopped_version": "92_1978-07-01"
+          },
+          {
             "event_type": "child-of_stop",
             "corresponding_id": 134,
             "date": "2009-01-01",
@@ -29099,12 +29145,12 @@
       "92_2009-01-01": {
         "valid_from": "2009-01-01",
         "valid_from_precision": "exact",
-        "valid_through": null,
-        "valid_through_precision": null,
+        "valid_through": "2013-07-01",
+        "valid_through_precision": "year",
         "is_founding": false,
         "is_dissolution": false,
         "name": {
-          "de": "Liberal-Demokratische Partei Basel-Stadt"
+          "de": "Die Liberalen LDP"
         },
         "abbr": {
           "de": "LDP"
@@ -29115,8 +29161,26 @@
             "party_to": 3
           }
         ],
-        "successors": [],
+        "successors": [
+          "92_2013-07-01"
+        ],
         "starting_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 161,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "started_version": "92_2009-01-01",
+            "stopped_version": "92_1978-07-01"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 749,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "started_version": "92_2009-01-01",
+            "stopped_version": "92_1978-07-01"
+          },
           {
             "event_type": "child-of_stop",
             "corresponding_id": 134,
@@ -29136,6 +29200,63 @@
             "party_to": 3,
             "started_version": "92_2009-01-01",
             "stopped_version": "92_1978-07-01"
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 749,
+            "date": "2013-07-01",
+            "date_precision": "year",
+            "started_version": "92_2013-07-01",
+            "stopped_version": "92_2009-01-01"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 748,
+            "date": "2013-07-01",
+            "date_precision": "year",
+            "started_version": "92_2013-07-01",
+            "stopped_version": "92_2009-01-01"
+          }
+        ]
+      },
+      "92_2013-07-01": {
+        "valid_from": "2013-07-01",
+        "valid_from_precision": "year",
+        "valid_through": null,
+        "valid_through_precision": null,
+        "is_founding": false,
+        "is_dissolution": false,
+        "name": {
+          "de": "Liberal-Demokratische Partei Basel-Stadt"
+        },
+        "abbr": {
+          "de": "LDP"
+        },
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 3
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 749,
+            "date": "2013-07-01",
+            "date_precision": "year",
+            "started_version": "92_2013-07-01",
+            "stopped_version": "92_2009-01-01"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 748,
+            "date": "2013-07-01",
+            "date_precision": "year",
+            "started_version": "92_2013-07-01",
+            "stopped_version": "92_2009-01-01"
           }
         ],
         "stopping_events": []
@@ -29163,6 +29284,32 @@
             "de": "LDP"
           },
           "valid_from": "1978-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "2009-01-01",
+          "valid_through_precision": "exact"
+        },
+        {
+          "id": 749,
+          "name": {
+            "de": "Die Liberalen LDP"
+          },
+          "abbr": {
+            "de": "LDP"
+          },
+          "valid_from": "2009-01-01",
+          "valid_from_precision": "exact",
+          "valid_through": "2013-07-01",
+          "valid_through_precision": "year"
+        },
+        {
+          "id": 748,
+          "name": {
+            "de": "Liberal-Demokratische Partei Basel-Stadt"
+          },
+          "abbr": {
+            "de": "LDP"
+          },
+          "valid_from": "2013-07-01",
           "valid_from_precision": "year",
           "valid_through": null,
           "valid_through_precision": null
@@ -29213,12 +29360,14 @@
       "event_dates": [
         "1957-03-01",
         "1978-07-01",
-        "2009-01-01"
+        "2009-01-01",
+        "2013-07-01"
       ],
       "version_ids": [
         "92_1957-03-01",
         "92_1978-07-01",
-        "92_2009-01-01"
+        "92_2009-01-01",
+        "92_2013-07-01"
       ],
       "events": [
         {
@@ -29283,6 +29432,22 @@
           "stopped_version": "92_1957-03-01"
         },
         {
+          "event_type": "name-change_stop",
+          "corresponding_id": 161,
+          "date": "2009-01-01",
+          "date_precision": "exact",
+          "started_version": "92_2009-01-01",
+          "stopped_version": "92_1978-07-01"
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 749,
+          "date": "2009-01-01",
+          "date_precision": "exact",
+          "started_version": "92_2009-01-01",
+          "stopped_version": "92_1978-07-01"
+        },
+        {
           "event_type": "child-of_stop",
           "corresponding_id": 134,
           "date": "2009-01-01",
@@ -29301,18 +29466,34 @@
           "party_to": 3,
           "started_version": "92_2009-01-01",
           "stopped_version": "92_1978-07-01"
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 749,
+          "date": "2013-07-01",
+          "date_precision": "year",
+          "started_version": "92_2013-07-01",
+          "stopped_version": "92_2009-01-01"
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 748,
+          "date": "2013-07-01",
+          "date_precision": "year",
+          "started_version": "92_2013-07-01",
+          "stopped_version": "92_2009-01-01"
         }
       ]
     }
   },
   "93": {
     "identity": {
-      "founding_date": "1937-07-01",
-      "founding_date_precision": "year",
+      "founding_date": "1937-03-09",
+      "founding_date_precision": "exact",
       "dissolution_date": "1999-12-04",
       "dissolution_date_precision": "unknown",
       "name": {
-        "de": "Standesring BS"
+        "de": "Standesring der Unabhängigen Baselstadt"
       },
       "abbr": {},
       "party_codes": [
@@ -29338,15 +29519,15 @@
       ]
     },
     "versions": {
-      "93_1937-07-01": {
-        "valid_from": "1937-07-01",
-        "valid_from_precision": "year",
+      "93_1937-03-09": {
+        "valid_from": "1937-03-09",
+        "valid_from_precision": "exact",
         "valid_through": "1999-12-04",
         "valid_through_precision": "unknown",
         "is_founding": true,
         "is_dissolution": true,
         "name": {
-          "de": "Standesring BS"
+          "de": "Standesring der Unabhängigen Baselstadt"
         },
         "abbr": {},
         "relationships": [
@@ -29359,31 +29540,39 @@
         "starting_events": [
           {
             "event_type": "founding",
-            "date": "1937-07-01",
-            "date_precision": "year",
-            "started_version": "93_1937-07-01",
+            "date": "1937-03-09",
+            "date_precision": "exact",
+            "started_version": "93_1937-03-09",
             "stopped_version": null
           },
           {
             "event_type": "name-change_start",
             "corresponding_id": 653,
-            "date": "1937-07-01",
-            "date_precision": "year",
-            "started_version": "93_1937-07-01",
+            "date": "1937-03-09",
+            "date_precision": "exact",
+            "started_version": "93_1937-03-09",
             "stopped_version": null
           },
           {
             "event_type": "child-of_start",
             "corresponding_id": 465,
-            "date": "1937-07-01",
-            "date_precision": "year",
+            "date": "1937-03-09",
+            "date_precision": "exact",
             "party_from": 93,
             "party_to": 34,
-            "started_version": "93_1937-07-01",
+            "started_version": "93_1937-03-09",
             "stopped_version": null
           }
         ],
         "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 653,
+            "date": "1999-12-04",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "93_1937-03-09"
+          },
           {
             "event_type": "child-of_stop",
             "corresponding_id": 465,
@@ -29392,14 +29581,14 @@
             "party_from": 93,
             "party_to": 34,
             "started_version": null,
-            "stopped_version": "93_1937-07-01"
+            "stopped_version": "93_1937-03-09"
           },
           {
             "event_type": "dissolution",
             "date": "1999-12-04",
             "date_precision": "unknown",
             "started_version": null,
-            "stopped_version": "93_1937-07-01"
+            "stopped_version": "93_1937-03-09"
           }
         ]
       }
@@ -29409,13 +29598,13 @@
         {
           "id": 653,
           "name": {
-            "de": "Standesring BS"
+            "de": "Standesring der Unabhängigen Baselstadt"
           },
           "abbr": {},
-          "valid_from": "1937-07-01",
-          "valid_from_precision": "year",
-          "valid_through": null,
-          "valid_through_precision": null
+          "valid_from": "1937-03-09",
+          "valid_from_precision": "exact",
+          "valid_through": "1999-12-04",
+          "valid_through_precision": "unknown"
         }
       ],
       "relationships": [
@@ -29424,44 +29613,52 @@
           "type_label": "child-of",
           "party_from": 93,
           "party_to": 34,
-          "valid_from": "1937-07-01",
-          "valid_from_precision": "year",
+          "valid_from": "1937-03-09",
+          "valid_from_precision": "exact",
           "valid_through": "1999-12-04",
           "valid_through_precision": "unknown"
         }
       ],
       "event_dates": [
-        "1937-07-01",
+        "1937-03-09",
         "1999-12-04"
       ],
       "version_ids": [
-        "93_1937-07-01"
+        "93_1937-03-09"
       ],
       "events": [
         {
           "event_type": "founding",
-          "date": "1937-07-01",
-          "date_precision": "year",
-          "started_version": "93_1937-07-01",
+          "date": "1937-03-09",
+          "date_precision": "exact",
+          "started_version": "93_1937-03-09",
           "stopped_version": null
         },
         {
           "event_type": "name-change_start",
           "corresponding_id": 653,
-          "date": "1937-07-01",
-          "date_precision": "year",
-          "started_version": "93_1937-07-01",
+          "date": "1937-03-09",
+          "date_precision": "exact",
+          "started_version": "93_1937-03-09",
           "stopped_version": null
         },
         {
           "event_type": "child-of_start",
           "corresponding_id": 465,
-          "date": "1937-07-01",
-          "date_precision": "year",
+          "date": "1937-03-09",
+          "date_precision": "exact",
           "party_from": 93,
           "party_to": 34,
-          "started_version": "93_1937-07-01",
+          "started_version": "93_1937-03-09",
           "stopped_version": null
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 653,
+          "date": "1999-12-04",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "93_1937-03-09"
         },
         {
           "event_type": "child-of_stop",
@@ -29471,14 +29668,14 @@
           "party_from": 93,
           "party_to": 34,
           "started_version": null,
-          "stopped_version": "93_1937-07-01"
+          "stopped_version": "93_1937-03-09"
         },
         {
           "event_type": "dissolution",
           "date": "1999-12-04",
           "date_precision": "unknown",
           "started_version": null,
-          "stopped_version": "93_1937-07-01"
+          "stopped_version": "93_1937-03-09"
         }
       ]
     }
@@ -51818,8 +52015,8 @@
       "175_2007-09-16": {
         "valid_from": "2007-09-16",
         "valid_from_precision": "exact",
-        "valid_through": "2014-07-01",
-        "valid_through_precision": "year",
+        "valid_through": "2014-12-15",
+        "valid_through_precision": "month",
         "is_founding": false,
         "is_dissolution": false,
         "name": {
@@ -51835,7 +52032,7 @@
           }
         ],
         "successors": [
-          "175_2014-07-01"
+          "175_2014-12-15"
         ],
         "starting_events": [
           {
@@ -51859,18 +52056,18 @@
           {
             "event_type": "child-of_stop",
             "corresponding_id": 252,
-            "date": "2014-07-01",
-            "date_precision": "year",
+            "date": "2014-12-15",
+            "date_precision": "month",
             "party_from": 175,
             "party_to": 14,
-            "started_version": "175_2014-07-01",
+            "started_version": "175_2014-12-15",
             "stopped_version": "175_2007-09-16"
           }
         ]
       },
-      "175_2014-07-01": {
-        "valid_from": "2014-07-01",
-        "valid_from_precision": "year",
+      "175_2014-12-15": {
+        "valid_from": "2014-12-15",
+        "valid_from_precision": "month",
         "valid_through": null,
         "valid_through_precision": null,
         "is_founding": false,
@@ -51887,11 +52084,11 @@
           {
             "event_type": "child-of_stop",
             "corresponding_id": 252,
-            "date": "2014-07-01",
-            "date_precision": "year",
+            "date": "2014-12-15",
+            "date_precision": "month",
             "party_from": 175,
             "party_to": 14,
-            "started_version": "175_2014-07-01",
+            "started_version": "175_2014-12-15",
             "stopped_version": "175_2007-09-16"
           }
         ],
@@ -51948,8 +52145,8 @@
           "party_to": 14,
           "valid_from": "1944-10-15",
           "valid_from_precision": "month",
-          "valid_through": "2014-07-01",
-          "valid_through_precision": "year"
+          "valid_through": "2014-12-15",
+          "valid_through_precision": "month"
         }
       ],
       "event_dates": [
@@ -51957,14 +52154,14 @@
         "1944-10-15",
         "1963-07-01",
         "2007-09-16",
-        "2014-07-01"
+        "2014-12-15"
       ],
       "version_ids": [
         "175_1944-08-15",
         "175_1944-10-15",
         "175_1963-07-01",
         "175_2007-09-16",
-        "175_2014-07-01"
+        "175_2014-12-15"
       ],
       "events": [
         {
@@ -52027,11 +52224,11 @@
         {
           "event_type": "child-of_stop",
           "corresponding_id": 252,
-          "date": "2014-07-01",
-          "date_precision": "year",
+          "date": "2014-12-15",
+          "date_precision": "month",
           "party_from": 175,
           "party_to": 14,
-          "started_version": "175_2014-07-01",
+          "started_version": "175_2014-12-15",
           "stopped_version": "175_2007-09-16"
         }
       ]
@@ -53433,7 +53630,7 @@
         "is_founding": false,
         "is_dissolution": false,
         "name": {
-          "de": "Liberale-Volkspartei des Kantons Schwyz"
+          "de": "Liberale Volkspartei des Kantons Schwyz"
         },
         "abbr": {
           "de": "LVP"
@@ -53644,7 +53841,7 @@
         {
           "id": 293,
           "name": {
-            "de": "Liberale-Volkspartei des Kantons Schwyz"
+            "de": "Liberale Volkspartei des Kantons Schwyz"
           },
           "abbr": {
             "de": "LVP"
@@ -72832,8 +73029,7 @@
       "dissolution_date": "1925-07-01",
       "dissolution_date_precision": "year",
       "name": {
-        "de": "Grütliverein",
-        "fr": "Société du Grutli"
+        "de": "Grütliverein - Sozialdemokratische Volkspartei der Schweiz"
       },
       "abbr": {},
       "party_codes": [
@@ -72957,10 +73153,10 @@
       "248_1916-07-01": {
         "valid_from": "1916-07-01",
         "valid_from_precision": "exact",
-        "valid_through": "1925-07-01",
+        "valid_through": "1917-07-01",
         "valid_through_precision": "year",
         "is_founding": false,
-        "is_dissolution": true,
+        "is_dissolution": false,
         "name": {
           "de": "Grütliverein",
           "fr": "Société du Grutli"
@@ -72968,7 +73164,7 @@
         "abbr": {},
         "relationships": [],
         "successors": [
-          "248_1925-07-01"
+          "248_1917-07-01"
         ],
         "starting_events": [
           {
@@ -72986,10 +73182,62 @@
           {
             "event_type": "name-change_stop",
             "corresponding_id": 400,
+            "date": "1917-07-01",
+            "date_precision": "year",
+            "started_version": "248_1917-07-01",
+            "stopped_version": "248_1916-07-01"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 747,
+            "date": "1917-07-01",
+            "date_precision": "year",
+            "started_version": "248_1917-07-01",
+            "stopped_version": "248_1916-07-01"
+          }
+        ]
+      },
+      "248_1917-07-01": {
+        "valid_from": "1917-07-01",
+        "valid_from_precision": "year",
+        "valid_through": "1925-07-01",
+        "valid_through_precision": "year",
+        "is_founding": false,
+        "is_dissolution": true,
+        "name": {
+          "de": "Grütliverein - Sozialdemokratische Volkspartei der Schweiz"
+        },
+        "abbr": {},
+        "relationships": [],
+        "successors": [
+          "248_1925-07-01"
+        ],
+        "starting_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 400,
+            "date": "1917-07-01",
+            "date_precision": "year",
+            "started_version": "248_1917-07-01",
+            "stopped_version": "248_1916-07-01"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 747,
+            "date": "1917-07-01",
+            "date_precision": "year",
+            "started_version": "248_1917-07-01",
+            "stopped_version": "248_1916-07-01"
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 747,
             "date": "1925-07-01",
             "date_precision": "year",
             "started_version": null,
-            "stopped_version": "248_1916-07-01"
+            "stopped_version": "248_1917-07-01"
           },
           {
             "event_type": "accessed",
@@ -72999,7 +73247,7 @@
             "party_from": 248,
             "party_to": 2,
             "started_version": null,
-            "stopped_version": "248_1916-07-01",
+            "stopped_version": "248_1917-07-01",
             "outside_successor": "248_1925-07-01"
           },
           {
@@ -73007,7 +73255,7 @@
             "date": "1925-07-01",
             "date_precision": "year",
             "started_version": null,
-            "stopped_version": "248_1916-07-01"
+            "stopped_version": "248_1917-07-01"
           }
         ]
       }
@@ -73023,6 +73271,17 @@
           "abbr": {},
           "valid_from": "1838-05-20",
           "valid_from_precision": "exact",
+          "valid_through": "1917-07-01",
+          "valid_through_precision": "year"
+        },
+        {
+          "id": 747,
+          "name": {
+            "de": "Grütliverein - Sozialdemokratische Volkspartei der Schweiz"
+          },
+          "abbr": {},
+          "valid_from": "1917-07-01",
+          "valid_from_precision": "year",
           "valid_through": "1925-07-01",
           "valid_through_precision": "year"
         }
@@ -73053,12 +73312,14 @@
         "1838-05-20",
         "1901-07-01",
         "1916-07-01",
+        "1917-07-01",
         "1925-07-01"
       ],
       "version_ids": [
         "248_1838-05-20",
         "248_1901-07-01",
-        "248_1916-07-01"
+        "248_1916-07-01",
+        "248_1917-07-01"
       ],
       "events": [
         {
@@ -73099,10 +73360,26 @@
         {
           "event_type": "name-change_stop",
           "corresponding_id": 400,
+          "date": "1917-07-01",
+          "date_precision": "year",
+          "started_version": "248_1917-07-01",
+          "stopped_version": "248_1916-07-01"
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 747,
+          "date": "1917-07-01",
+          "date_precision": "year",
+          "started_version": "248_1917-07-01",
+          "stopped_version": "248_1916-07-01"
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 747,
           "date": "1925-07-01",
           "date_precision": "year",
           "started_version": null,
-          "stopped_version": "248_1916-07-01"
+          "stopped_version": "248_1917-07-01"
         },
         {
           "event_type": "accessed",
@@ -73112,7 +73389,7 @@
           "party_from": 248,
           "party_to": 2,
           "started_version": null,
-          "stopped_version": "248_1916-07-01",
+          "stopped_version": "248_1917-07-01",
           "outside_successor": "248_1925-07-01"
         },
         {
@@ -73120,7 +73397,7 @@
           "date": "1925-07-01",
           "date_precision": "year",
           "started_version": null,
-          "stopped_version": "248_1916-07-01"
+          "stopped_version": "248_1917-07-01"
         }
       ]
     }
@@ -89981,7 +90258,12 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
-      "relationships": []
+      "relationships": [
+        {
+          "type_label": "child-of",
+          "party_to": 4
+        }
+      ]
     },
     "versions": {
       "311_1919-09-14": {
@@ -90042,8 +90324,8 @@
       "311_1941-12-15": {
         "valid_from": "1941-12-15",
         "valid_from_precision": "month",
-        "valid_through": "1971-07-01",
-        "valid_through_precision": "year",
+        "valid_through": "1971-09-22",
+        "valid_through_precision": "unknown",
         "is_founding": false,
         "is_dissolution": false,
         "name": {
@@ -90057,7 +90339,7 @@
           }
         ],
         "successors": [
-          "311_1971-07-01"
+          "311_1971-09-22"
         ],
         "starting_events": [
           {
@@ -90075,62 +90357,19 @@
           {
             "event_type": "name-change_stop",
             "corresponding_id": 497,
-            "date": "1971-07-01",
+            "date": "1971-09-22",
             "date_precision": "year",
-            "started_version": "311_1971-07-01",
+            "started_version": "311_1971-09-22",
             "stopped_version": "311_1941-12-15"
           },
           {
             "event_type": "name-change_start",
             "corresponding_id": 498,
-            "date": "1971-07-01",
+            "date": "1971-09-22",
             "date_precision": "year",
-            "started_version": "311_1971-07-01",
-            "stopped_version": "311_1941-12-15"
-          }
-        ]
-      },
-      "311_1971-07-01": {
-        "valid_from": "1971-07-01",
-        "valid_from_precision": "year",
-        "valid_through": "1971-09-22",
-        "valid_through_precision": "exact",
-        "is_founding": false,
-        "is_dissolution": false,
-        "name": {
-          "de": "Schweizerische Volkspartei Graubünden"
-        },
-        "abbr": {
-          "de": "SVP Graubünden"
-        },
-        "relationships": [
-          {
-            "type_label": "child-of",
-            "party_to": 18
-          }
-        ],
-        "successors": [
-          "311_1971-09-22"
-        ],
-        "starting_events": [
-          {
-            "event_type": "name-change_stop",
-            "corresponding_id": 497,
-            "date": "1971-07-01",
-            "date_precision": "year",
-            "started_version": "311_1971-07-01",
+            "started_version": "311_1971-09-22",
             "stopped_version": "311_1941-12-15"
           },
-          {
-            "event_type": "name-change_start",
-            "corresponding_id": 498,
-            "date": "1971-07-01",
-            "date_precision": "year",
-            "started_version": "311_1971-07-01",
-            "stopped_version": "311_1941-12-15"
-          }
-        ],
-        "stopping_events": [
           {
             "event_type": "child-of_stop",
             "corresponding_id": 459,
@@ -90139,7 +90378,7 @@
             "party_from": 311,
             "party_to": 18,
             "started_version": "311_1971-09-22",
-            "stopped_version": "311_1971-07-01"
+            "stopped_version": "311_1941-12-15"
           },
           {
             "event_type": "child-of_start",
@@ -90149,13 +90388,13 @@
             "party_from": 311,
             "party_to": 1,
             "started_version": "311_1971-09-22",
-            "stopped_version": "311_1971-07-01"
+            "stopped_version": "311_1941-12-15"
           }
         ]
       },
       "311_1971-09-22": {
         "valid_from": "1971-09-22",
-        "valid_from_precision": "exact",
+        "valid_from_precision": "unknown",
         "valid_through": "2008-06-16",
         "valid_through_precision": "exact",
         "is_founding": false,
@@ -90177,6 +90416,22 @@
         ],
         "starting_events": [
           {
+            "event_type": "name-change_stop",
+            "corresponding_id": 497,
+            "date": "1971-09-22",
+            "date_precision": "year",
+            "started_version": "311_1971-09-22",
+            "stopped_version": "311_1941-12-15"
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 498,
+            "date": "1971-09-22",
+            "date_precision": "year",
+            "started_version": "311_1971-09-22",
+            "stopped_version": "311_1941-12-15"
+          },
+          {
             "event_type": "child-of_stop",
             "corresponding_id": 459,
             "date": "1971-09-22",
@@ -90184,7 +90439,7 @@
             "party_from": 311,
             "party_to": 18,
             "started_version": "311_1971-09-22",
-            "stopped_version": "311_1971-07-01"
+            "stopped_version": "311_1941-12-15"
           },
           {
             "event_type": "child-of_start",
@@ -90194,7 +90449,7 @@
             "party_from": 311,
             "party_to": 1,
             "started_version": "311_1971-09-22",
-            "stopped_version": "311_1971-07-01"
+            "stopped_version": "311_1941-12-15"
           }
         ],
         "stopping_events": [
@@ -90386,7 +90641,7 @@
       "311_2008-11-01": {
         "valid_from": "2008-11-01",
         "valid_from_precision": "exact",
-        "valid_through": "2021-06-06",
+        "valid_through": "2021-01-01",
         "valid_through_precision": "exact",
         "is_founding": false,
         "is_dissolution": false,
@@ -90403,7 +90658,7 @@
           }
         ],
         "successors": [
-          "311_2021-06-06"
+          "311_2021-01-01"
         ],
         "starting_events": [
           {
@@ -90419,22 +90674,79 @@
         ],
         "stopping_events": [
           {
+            "event_type": "child-of_stop",
+            "corresponding_id": 461,
+            "date": "2021-01-01",
+            "date_precision": "exact",
+            "party_from": 311,
+            "party_to": 13,
+            "started_version": "311_2021-01-01",
+            "stopped_version": "311_2008-11-01"
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 713,
+            "date": "2021-01-01",
+            "date_precision": "exact",
+            "party_from": 311,
+            "party_to": 4,
+            "started_version": "311_2021-01-01",
+            "stopped_version": "311_2008-11-01"
+          }
+        ]
+      },
+      "311_2021-01-01": {
+        "valid_from": "2021-01-01",
+        "valid_from_precision": "exact",
+        "valid_through": "2021-06-06",
+        "valid_through_precision": "exact",
+        "is_founding": false,
+        "is_dissolution": false,
+        "name": {
+          "de": "Bürgerlich-Demokratische Partei Kanton Graubünden"
+        },
+        "abbr": {
+          "de": "BDP Graubünden"
+        },
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 4
+          }
+        ],
+        "successors": [
+          "311_2021-06-06"
+        ],
+        "starting_events": [
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 461,
+            "date": "2021-01-01",
+            "date_precision": "exact",
+            "party_from": 311,
+            "party_to": 13,
+            "started_version": "311_2021-01-01",
+            "stopped_version": "311_2008-11-01"
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 713,
+            "date": "2021-01-01",
+            "date_precision": "exact",
+            "party_from": 311,
+            "party_to": 4,
+            "started_version": "311_2021-01-01",
+            "stopped_version": "311_2008-11-01"
+          }
+        ],
+        "stopping_events": [
+          {
             "event_type": "name-change_stop",
             "corresponding_id": 500,
             "date": "2021-06-06",
             "date_precision": "exact",
             "started_version": "311_2021-06-06",
-            "stopped_version": "311_2008-11-01"
-          },
-          {
-            "event_type": "child-of_stop",
-            "corresponding_id": 461,
-            "date": "2021-06-06",
-            "date_precision": "exact",
-            "party_from": 311,
-            "party_to": 13,
-            "started_version": "311_2021-06-06",
-            "stopped_version": "311_2008-11-01"
+            "stopped_version": "311_2021-01-01"
           }
         ]
       },
@@ -90447,7 +90759,12 @@
         "is_dissolution": true,
         "name": null,
         "abbr": null,
-        "relationships": [],
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 4
+          }
+        ],
         "successors": [
           "319_2021-06-07"
         ],
@@ -90458,20 +90775,20 @@
             "date": "2021-06-06",
             "date_precision": "exact",
             "started_version": "311_2021-06-06",
-            "stopped_version": "311_2008-11-01"
-          },
-          {
-            "event_type": "child-of_stop",
-            "corresponding_id": 461,
-            "date": "2021-06-06",
-            "date_precision": "exact",
-            "party_from": 311,
-            "party_to": 13,
-            "started_version": "311_2021-06-06",
-            "stopped_version": "311_2008-11-01"
+            "stopped_version": "311_2021-01-01"
           }
         ],
         "stopping_events": [
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 713,
+            "date": "2021-06-07",
+            "date_precision": "exact",
+            "party_from": 311,
+            "party_to": 4,
+            "started_version": null,
+            "stopped_version": "311_2021-06-06"
+          },
           {
             "event_type": "successor-of",
             "corresponding_id": 473,
@@ -90503,7 +90820,7 @@
           "abbr": {},
           "valid_from": "1919-09-14",
           "valid_from_precision": "exact",
-          "valid_through": "1971-07-01",
+          "valid_through": "1971-09-22",
           "valid_through_precision": "year"
         },
         {
@@ -90514,7 +90831,7 @@
           "abbr": {
             "de": "SVP Graubünden"
           },
-          "valid_from": "1971-07-01",
+          "valid_from": "1971-09-22",
           "valid_from_precision": "year",
           "valid_through": "2008-06-16",
           "valid_through_precision": "exact"
@@ -90594,7 +90911,17 @@
           "party_to": 13,
           "valid_from": "2008-11-01",
           "valid_from_precision": "exact",
-          "valid_through": "2021-06-06",
+          "valid_through": "2021-01-01",
+          "valid_through_precision": "exact"
+        },
+        {
+          "id": 713,
+          "type_label": "child-of",
+          "party_from": 311,
+          "party_to": 4,
+          "valid_from": "2021-01-01",
+          "valid_from_precision": "exact",
+          "valid_through": "2021-06-07",
           "valid_through_precision": "exact"
         },
         {
@@ -90611,24 +90938,24 @@
       "event_dates": [
         "1919-09-14",
         "1941-12-15",
-        "1971-07-01",
         "1971-09-22",
         "2008-06-16",
         "2008-06-19",
         "2008-07-02",
         "2008-11-01",
+        "2021-01-01",
         "2021-06-06",
         "2021-06-07"
       ],
       "version_ids": [
         "311_1919-09-14",
         "311_1941-12-15",
-        "311_1971-07-01",
         "311_1971-09-22",
         "311_2008-06-16",
         "311_2008-06-19",
         "311_2008-07-02",
         "311_2008-11-01",
+        "311_2021-01-01",
         "311_2021-06-06"
       ],
       "events": [
@@ -90670,17 +90997,17 @@
         {
           "event_type": "name-change_stop",
           "corresponding_id": 497,
-          "date": "1971-07-01",
+          "date": "1971-09-22",
           "date_precision": "year",
-          "started_version": "311_1971-07-01",
+          "started_version": "311_1971-09-22",
           "stopped_version": "311_1941-12-15"
         },
         {
           "event_type": "name-change_start",
           "corresponding_id": 498,
-          "date": "1971-07-01",
+          "date": "1971-09-22",
           "date_precision": "year",
-          "started_version": "311_1971-07-01",
+          "started_version": "311_1971-09-22",
           "stopped_version": "311_1941-12-15"
         },
         {
@@ -90691,7 +91018,7 @@
           "party_from": 311,
           "party_to": 18,
           "started_version": "311_1971-09-22",
-          "stopped_version": "311_1971-07-01"
+          "stopped_version": "311_1941-12-15"
         },
         {
           "event_type": "child-of_start",
@@ -90701,7 +91028,7 @@
           "party_from": 311,
           "party_to": 1,
           "started_version": "311_1971-09-22",
-          "stopped_version": "311_1971-07-01"
+          "stopped_version": "311_1941-12-15"
         },
         {
           "event_type": "name-change_stop",
@@ -90767,22 +91094,42 @@
           "stopped_version": "311_2008-07-02"
         },
         {
+          "event_type": "child-of_stop",
+          "corresponding_id": 461,
+          "date": "2021-01-01",
+          "date_precision": "exact",
+          "party_from": 311,
+          "party_to": 13,
+          "started_version": "311_2021-01-01",
+          "stopped_version": "311_2008-11-01"
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 713,
+          "date": "2021-01-01",
+          "date_precision": "exact",
+          "party_from": 311,
+          "party_to": 4,
+          "started_version": "311_2021-01-01",
+          "stopped_version": "311_2008-11-01"
+        },
+        {
           "event_type": "name-change_stop",
           "corresponding_id": 500,
           "date": "2021-06-06",
           "date_precision": "exact",
           "started_version": "311_2021-06-06",
-          "stopped_version": "311_2008-11-01"
+          "stopped_version": "311_2021-01-01"
         },
         {
           "event_type": "child-of_stop",
-          "corresponding_id": 461,
-          "date": "2021-06-06",
+          "corresponding_id": 713,
+          "date": "2021-06-07",
           "date_precision": "exact",
           "party_from": 311,
-          "party_to": 13,
-          "started_version": "311_2021-06-06",
-          "stopped_version": "311_2008-11-01"
+          "party_to": 4,
+          "started_version": null,
+          "stopped_version": "311_2021-06-06"
         },
         {
           "event_type": "successor-of",
@@ -104506,7 +104853,7 @@
       "relationships": [
         {
           "type_label": "child-of",
-          "party_to": 15
+          "party_to": 3
         }
       ]
     },
@@ -104514,10 +104861,10 @@
       "363_1913-07-01": {
         "valid_from": "1913-07-01",
         "valid_from_precision": "year",
-        "valid_through": "2012-09-26",
+        "valid_through": "2009-01-01",
         "valid_through_precision": "exact",
         "is_founding": true,
-        "is_dissolution": true,
+        "is_dissolution": false,
         "name": {
           "fr": "Parti libéral vaudois"
         },
@@ -104531,7 +104878,7 @@
           }
         ],
         "successors": [
-          "362_2012-09-26"
+          "363_2009-01-01"
         ],
         "starting_events": [
           {
@@ -104562,22 +104909,89 @@
         ],
         "stopping_events": [
           {
+            "event_type": "child-of_stop",
+            "corresponding_id": 547,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "party_from": 363,
+            "party_to": 15,
+            "started_version": "363_2009-01-01",
+            "stopped_version": "363_1913-07-01"
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 712,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "party_from": 363,
+            "party_to": 3,
+            "started_version": "363_2009-01-01",
+            "stopped_version": "363_1913-07-01"
+          }
+        ]
+      },
+      "363_2009-01-01": {
+        "valid_from": "2009-01-01",
+        "valid_from_precision": "exact",
+        "valid_through": "2012-09-26",
+        "valid_through_precision": "exact",
+        "is_founding": false,
+        "is_dissolution": true,
+        "name": {
+          "fr": "Parti libéral vaudois"
+        },
+        "abbr": {
+          "fr": "PLV"
+        },
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 3
+          }
+        ],
+        "successors": [
+          "362_2012-09-26"
+        ],
+        "starting_events": [
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 547,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "party_from": 363,
+            "party_to": 15,
+            "started_version": "363_2009-01-01",
+            "stopped_version": "363_1913-07-01"
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 712,
+            "date": "2009-01-01",
+            "date_precision": "exact",
+            "party_from": 363,
+            "party_to": 3,
+            "started_version": "363_2009-01-01",
+            "stopped_version": "363_1913-07-01"
+          }
+        ],
+        "stopping_events": [
+          {
             "event_type": "name-change_stop",
             "corresponding_id": 578,
             "date": "2012-09-26",
             "date_precision": "exact",
             "started_version": null,
-            "stopped_version": "363_1913-07-01"
+            "stopped_version": "363_2009-01-01"
           },
           {
             "event_type": "child-of_stop",
-            "corresponding_id": 547,
+            "corresponding_id": 712,
             "date": "2012-09-26",
             "date_precision": "exact",
             "party_from": 363,
-            "party_to": 15,
+            "party_to": 3,
             "started_version": null,
-            "stopped_version": "363_1913-07-01"
+            "stopped_version": "363_2009-01-01"
           },
           {
             "event_type": "successor-of",
@@ -104587,7 +105001,7 @@
             "party_from": 362,
             "party_to": 363,
             "started_version": null,
-            "stopped_version": "363_1913-07-01",
+            "stopped_version": "363_2009-01-01",
             "outside_successor": "362_2012-09-26"
           },
           {
@@ -104595,7 +105009,7 @@
             "date": "2012-09-26",
             "date_precision": "exact",
             "started_version": null,
-            "stopped_version": "363_1913-07-01"
+            "stopped_version": "363_2009-01-01"
           }
         ]
       }
@@ -104624,6 +105038,16 @@
           "party_to": 15,
           "valid_from": "1913-07-01",
           "valid_from_precision": "year",
+          "valid_through": "2009-01-01",
+          "valid_through_precision": "exact"
+        },
+        {
+          "id": 712,
+          "type_label": "child-of",
+          "party_from": 363,
+          "party_to": 3,
+          "valid_from": "2009-01-01",
+          "valid_from_precision": "exact",
           "valid_through": "2012-09-26",
           "valid_through_precision": "exact"
         },
@@ -104640,10 +105064,12 @@
       ],
       "event_dates": [
         "1913-07-01",
+        "2009-01-01",
         "2012-09-26"
       ],
       "version_ids": [
-        "363_1913-07-01"
+        "363_1913-07-01",
+        "363_2009-01-01"
       ],
       "events": [
         {
@@ -104672,22 +105098,42 @@
           "stopped_version": null
         },
         {
+          "event_type": "child-of_stop",
+          "corresponding_id": 547,
+          "date": "2009-01-01",
+          "date_precision": "exact",
+          "party_from": 363,
+          "party_to": 15,
+          "started_version": "363_2009-01-01",
+          "stopped_version": "363_1913-07-01"
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 712,
+          "date": "2009-01-01",
+          "date_precision": "exact",
+          "party_from": 363,
+          "party_to": 3,
+          "started_version": "363_2009-01-01",
+          "stopped_version": "363_1913-07-01"
+        },
+        {
           "event_type": "name-change_stop",
           "corresponding_id": 578,
           "date": "2012-09-26",
           "date_precision": "exact",
           "started_version": null,
-          "stopped_version": "363_1913-07-01"
+          "stopped_version": "363_2009-01-01"
         },
         {
           "event_type": "child-of_stop",
-          "corresponding_id": 547,
+          "corresponding_id": 712,
           "date": "2012-09-26",
           "date_precision": "exact",
           "party_from": 363,
-          "party_to": 15,
+          "party_to": 3,
           "started_version": null,
-          "stopped_version": "363_1913-07-01"
+          "stopped_version": "363_2009-01-01"
         },
         {
           "event_type": "successor-of",
@@ -104697,7 +105143,7 @@
           "party_from": 362,
           "party_to": 363,
           "started_version": null,
-          "stopped_version": "363_1913-07-01",
+          "stopped_version": "363_2009-01-01",
           "outside_successor": "362_2012-09-26"
         },
         {
@@ -104705,7 +105151,7 @@
           "date": "2012-09-26",
           "date_precision": "exact",
           "started_version": null,
-          "stopped_version": "363_1913-07-01"
+          "stopped_version": "363_2009-01-01"
         }
       ]
     }
@@ -104748,8 +105194,8 @@
       "364_2021-04-30": {
         "valid_from": "2021-04-30",
         "valid_from_precision": "exact",
-        "valid_through": null,
-        "valid_through_precision": null,
+        "valid_through": "2026-09-01",
+        "valid_through_precision": "exact",
         "is_founding": true,
         "is_dissolution": false,
         "name": {
@@ -104764,7 +105210,10 @@
             "party_to": 4
           }
         ],
-        "successors": [],
+        "successors": [
+          "364_2026-09-01",
+          "453_2026-09-01"
+        ],
         "starting_events": [
           {
             "event_type": "founding",
@@ -104810,6 +105259,53 @@
             "party_to": 366,
             "started_version": "364_2021-04-30",
             "stopped_version": null
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "split-from",
+            "corresponding_id": 715,
+            "date": "2026-09-01",
+            "date_precision": "exact",
+            "party_from": 453,
+            "party_to": 364,
+            "started_version": "364_2026-09-01",
+            "stopped_version": "364_2021-04-30",
+            "outside_successor": "453_2026-09-01"
+          }
+        ]
+      },
+      "364_2026-09-01": {
+        "valid_from": "2026-09-01",
+        "valid_from_precision": "exact",
+        "valid_through": null,
+        "valid_through_precision": null,
+        "is_founding": false,
+        "is_dissolution": false,
+        "name": {
+          "fr": "Le Centre Vaud"
+        },
+        "abbr": {
+          "fr": "Le Centre-VD"
+        },
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 4
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "split-from",
+            "corresponding_id": 715,
+            "date": "2026-09-01",
+            "date_precision": "exact",
+            "party_from": 453,
+            "party_to": 364,
+            "started_version": "364_2026-09-01",
+            "stopped_version": "364_2021-04-30",
+            "outside_successor": "453_2026-09-01"
           }
         ],
         "stopping_events": []
@@ -104861,13 +105357,25 @@
           "valid_from_precision": "exact",
           "valid_through": null,
           "valid_through_precision": null
+        },
+        {
+          "id": 715,
+          "type_label": "split-from",
+          "party_from": 453,
+          "party_to": 364,
+          "valid_from": "2026-09-01",
+          "valid_from_precision": "exact",
+          "valid_through": null,
+          "valid_through_precision": null
         }
       ],
       "event_dates": [
-        "2021-04-30"
+        "2021-04-30",
+        "2026-09-01"
       ],
       "version_ids": [
-        "364_2021-04-30"
+        "364_2021-04-30",
+        "364_2026-09-01"
       ],
       "events": [
         {
@@ -104914,6 +105422,17 @@
           "party_to": 366,
           "started_version": "364_2021-04-30",
           "stopped_version": null
+        },
+        {
+          "event_type": "split-from",
+          "corresponding_id": 715,
+          "date": "2026-09-01",
+          "date_precision": "exact",
+          "party_from": 453,
+          "party_to": 364,
+          "started_version": "364_2026-09-01",
+          "stopped_version": "364_2021-04-30",
+          "outside_successor": "453_2026-09-01"
         }
       ]
     }
@@ -105195,6 +105714,16 @@
             "stopped_version": "365_2021-01-22"
           },
           {
+            "event_type": "child-of_stop",
+            "corresponding_id": 551,
+            "date": "2021-04-30",
+            "date_precision": "exact",
+            "party_from": 365,
+            "party_to": 4,
+            "started_version": null,
+            "stopped_version": "365_2021-01-22"
+          },
+          {
             "event_type": "successor-of",
             "corresponding_id": 552,
             "date": "2021-04-30",
@@ -105273,8 +105802,8 @@
           "party_to": 4,
           "valid_from": "2021-01-01",
           "valid_from_precision": "exact",
-          "valid_through": null,
-          "valid_through_precision": null
+          "valid_through": "2021-04-30",
+          "valid_through_precision": "exact"
         },
         {
           "id": 552,
@@ -105383,6 +105912,16 @@
           "corresponding_id": 580,
           "date": "2021-04-30",
           "date_precision": "exact",
+          "started_version": null,
+          "stopped_version": "365_2021-01-22"
+        },
+        {
+          "event_type": "child-of_stop",
+          "corresponding_id": 551,
+          "date": "2021-04-30",
+          "date_precision": "exact",
+          "party_from": 365,
+          "party_to": 4,
           "started_version": null,
           "stopped_version": "365_2021-01-22"
         },
@@ -126643,6 +127182,16 @@
             "date_precision": "exact",
             "started_version": "453_2026-09-01",
             "stopped_version": null
+          },
+          {
+            "event_type": "split-from",
+            "corresponding_id": 715,
+            "date": "2026-09-01",
+            "date_precision": "exact",
+            "party_from": 453,
+            "party_to": 364,
+            "started_version": "453_2026-09-01",
+            "stopped_version": null
           }
         ],
         "stopping_events": []
@@ -126662,7 +127211,18 @@
           "valid_through_precision": null
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "id": 715,
+          "type_label": "split-from",
+          "party_from": 453,
+          "party_to": 364,
+          "valid_from": "2026-09-01",
+          "valid_from_precision": "exact",
+          "valid_through": null,
+          "valid_through_precision": null
+        }
+      ],
       "event_dates": [
         "2026-09-01"
       ],
@@ -126682,6 +127242,16 @@
           "corresponding_id": 729,
           "date": "2026-09-01",
           "date_precision": "exact",
+          "started_version": "453_2026-09-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "split-from",
+          "corresponding_id": 715,
+          "date": "2026-09-01",
+          "date_precision": "exact",
+          "party_from": 453,
+          "party_to": 364,
           "started_version": "453_2026-09-01",
           "stopped_version": null
         }
@@ -128554,6 +129124,956 @@
           "date_precision": "multimonth",
           "started_version": "462_2026-01-01",
           "stopped_version": null
+        }
+      ]
+    }
+  },
+  "463": {
+    "identity": {
+      "founding_date": "1936-07-01",
+      "founding_date_precision": "year",
+      "dissolution_date": "1999-07-01",
+      "dissolution_date_precision": "year",
+      "name": {
+        "de": "Landesring Kanton Zürich"
+      },
+      "abbr": {},
+      "party_codes": [
+        {
+          "code": "ldu-zh",
+          "type_label": "ap-identifier"
+        }
+      ],
+      "color": null,
+      "area": {
+        "type": "canton",
+        "uri": "https://ld.admin.ch/canton/1"
+      },
+      "relationships": [
+        {
+          "type_label": "child-of",
+          "party_to": 34
+        }
+      ]
+    },
+    "versions": {
+      "463_1936-07-01": {
+        "valid_from": "1936-07-01",
+        "valid_from_precision": "year",
+        "valid_through": "1999-07-01",
+        "valid_through_precision": "year",
+        "is_founding": true,
+        "is_dissolution": true,
+        "name": {
+          "de": "Landesring Kanton Zürich"
+        },
+        "abbr": {},
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 34
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "founding",
+            "date": "1936-07-01",
+            "date_precision": "year",
+            "started_version": "463_1936-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 750,
+            "date": "1936-07-01",
+            "date_precision": "year",
+            "started_version": "463_1936-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 714,
+            "date": "1936-07-01",
+            "date_precision": "year",
+            "party_from": 463,
+            "party_to": 34,
+            "started_version": "463_1936-07-01",
+            "stopped_version": null
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 750,
+            "date": "1999-07-01",
+            "date_precision": "year",
+            "started_version": null,
+            "stopped_version": "463_1936-07-01"
+          },
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 714,
+            "date": "1999-07-01",
+            "date_precision": "year",
+            "party_from": 463,
+            "party_to": 34,
+            "started_version": null,
+            "stopped_version": "463_1936-07-01"
+          },
+          {
+            "event_type": "dissolution",
+            "date": "1999-07-01",
+            "date_precision": "year",
+            "started_version": null,
+            "stopped_version": "463_1936-07-01"
+          }
+        ]
+      }
+    },
+    "debug": {
+      "names": [
+        {
+          "id": 750,
+          "name": {
+            "de": "Landesring Kanton Zürich"
+          },
+          "abbr": {},
+          "valid_from": "1936-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "1999-07-01",
+          "valid_through_precision": "year"
+        }
+      ],
+      "relationships": [
+        {
+          "id": 714,
+          "type_label": "child-of",
+          "party_from": 463,
+          "party_to": 34,
+          "valid_from": "1936-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "1999-07-01",
+          "valid_through_precision": "year"
+        }
+      ],
+      "event_dates": [
+        "1936-07-01",
+        "1999-07-01"
+      ],
+      "version_ids": [
+        "463_1936-07-01"
+      ],
+      "events": [
+        {
+          "event_type": "founding",
+          "date": "1936-07-01",
+          "date_precision": "year",
+          "started_version": "463_1936-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 750,
+          "date": "1936-07-01",
+          "date_precision": "year",
+          "started_version": "463_1936-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 714,
+          "date": "1936-07-01",
+          "date_precision": "year",
+          "party_from": 463,
+          "party_to": 34,
+          "started_version": "463_1936-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 750,
+          "date": "1999-07-01",
+          "date_precision": "year",
+          "started_version": null,
+          "stopped_version": "463_1936-07-01"
+        },
+        {
+          "event_type": "child-of_stop",
+          "corresponding_id": 714,
+          "date": "1999-07-01",
+          "date_precision": "year",
+          "party_from": 463,
+          "party_to": 34,
+          "started_version": null,
+          "stopped_version": "463_1936-07-01"
+        },
+        {
+          "event_type": "dissolution",
+          "date": "1999-07-01",
+          "date_precision": "year",
+          "started_version": null,
+          "stopped_version": "463_1936-07-01"
+        }
+      ]
+    }
+  },
+  "464": {
+    "identity": {
+      "founding_date": "1938-01-01",
+      "founding_date_precision": "multiyear",
+      "dissolution_date": "1994-07-01",
+      "dissolution_date_precision": "year",
+      "name": {
+        "de": "Standesring Luzern"
+      },
+      "abbr": {},
+      "party_codes": [
+        {
+          "code": "ldu-lu",
+          "type_label": "ap-identifier"
+        }
+      ],
+      "color": null,
+      "area": {
+        "type": "canton",
+        "uri": "https://ld.admin.ch/canton/3"
+      },
+      "relationships": [
+        {
+          "type_label": "child-of",
+          "party_to": 34
+        }
+      ]
+    },
+    "versions": {
+      "464_1938-01-01": {
+        "valid_from": "1938-01-01",
+        "valid_from_precision": "multiyear",
+        "valid_through": "1994-07-01",
+        "valid_through_precision": "year",
+        "is_founding": true,
+        "is_dissolution": true,
+        "name": {
+          "de": "Standesring Luzern"
+        },
+        "abbr": {},
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 34
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "founding",
+            "date": "1938-01-01",
+            "date_precision": "multiyear",
+            "started_version": "464_1938-01-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 752,
+            "date": "1938-01-01",
+            "date_precision": "multiyear",
+            "started_version": "464_1938-01-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 716,
+            "date": "1938-01-01",
+            "date_precision": "multiyear",
+            "party_from": 464,
+            "party_to": 34,
+            "started_version": "464_1938-01-01",
+            "stopped_version": null
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 752,
+            "date": "1994-07-01",
+            "date_precision": "year",
+            "started_version": null,
+            "stopped_version": "464_1938-01-01"
+          },
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 716,
+            "date": "1994-07-01",
+            "date_precision": "year",
+            "party_from": 464,
+            "party_to": 34,
+            "started_version": null,
+            "stopped_version": "464_1938-01-01"
+          },
+          {
+            "event_type": "dissolution",
+            "date": "1994-07-01",
+            "date_precision": "year",
+            "started_version": null,
+            "stopped_version": "464_1938-01-01"
+          }
+        ]
+      }
+    },
+    "debug": {
+      "names": [
+        {
+          "id": 752,
+          "name": {
+            "de": "Standesring Luzern"
+          },
+          "abbr": {},
+          "valid_from": "1938-01-01",
+          "valid_from_precision": "multiyear",
+          "valid_through": "1994-07-01",
+          "valid_through_precision": "year"
+        }
+      ],
+      "relationships": [
+        {
+          "id": 716,
+          "type_label": "child-of",
+          "party_from": 464,
+          "party_to": 34,
+          "valid_from": "1938-01-01",
+          "valid_from_precision": "multiyear",
+          "valid_through": "1994-07-01",
+          "valid_through_precision": "year"
+        }
+      ],
+      "event_dates": [
+        "1938-01-01",
+        "1994-07-01"
+      ],
+      "version_ids": [
+        "464_1938-01-01"
+      ],
+      "events": [
+        {
+          "event_type": "founding",
+          "date": "1938-01-01",
+          "date_precision": "multiyear",
+          "started_version": "464_1938-01-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 752,
+          "date": "1938-01-01",
+          "date_precision": "multiyear",
+          "started_version": "464_1938-01-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 716,
+          "date": "1938-01-01",
+          "date_precision": "multiyear",
+          "party_from": 464,
+          "party_to": 34,
+          "started_version": "464_1938-01-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 752,
+          "date": "1994-07-01",
+          "date_precision": "year",
+          "started_version": null,
+          "stopped_version": "464_1938-01-01"
+        },
+        {
+          "event_type": "child-of_stop",
+          "corresponding_id": 716,
+          "date": "1994-07-01",
+          "date_precision": "year",
+          "party_from": 464,
+          "party_to": 34,
+          "started_version": null,
+          "stopped_version": "464_1938-01-01"
+        },
+        {
+          "event_type": "dissolution",
+          "date": "1994-07-01",
+          "date_precision": "year",
+          "started_version": null,
+          "stopped_version": "464_1938-01-01"
+        }
+      ]
+    }
+  },
+  "465": {
+    "identity": {
+      "founding_date": "1937-07-01",
+      "founding_date_precision": "year",
+      "dissolution_date": "1950-01-01",
+      "dissolution_date_precision": "unknown",
+      "name": {
+        "de": "Standesring Glarus"
+      },
+      "abbr": {},
+      "party_codes": [
+        {
+          "code": "ldu-gl",
+          "type_label": "ap-identifier"
+        }
+      ],
+      "color": null,
+      "area": {
+        "type": "canton",
+        "uri": "https://ld.admin.ch/canton/8"
+      },
+      "relationships": [
+        {
+          "type_label": "child-of",
+          "party_to": 34
+        }
+      ]
+    },
+    "versions": {
+      "465_1937-07-01": {
+        "valid_from": "1937-07-01",
+        "valid_from_precision": "year",
+        "valid_through": "1950-01-01",
+        "valid_through_precision": "unknown",
+        "is_founding": true,
+        "is_dissolution": true,
+        "name": {
+          "de": "Standesring Glarus"
+        },
+        "abbr": {},
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 34
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "founding",
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "started_version": "465_1937-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 753,
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "started_version": "465_1937-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 717,
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "party_from": 465,
+            "party_to": 34,
+            "started_version": "465_1937-07-01",
+            "stopped_version": null
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 753,
+            "date": "1950-01-01",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "465_1937-07-01"
+          },
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 717,
+            "date": "1950-01-01",
+            "date_precision": "unknown",
+            "party_from": 465,
+            "party_to": 34,
+            "started_version": null,
+            "stopped_version": "465_1937-07-01"
+          },
+          {
+            "event_type": "dissolution",
+            "date": "1950-01-01",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "465_1937-07-01"
+          }
+        ]
+      }
+    },
+    "debug": {
+      "names": [
+        {
+          "id": 753,
+          "name": {
+            "de": "Standesring Glarus"
+          },
+          "abbr": {},
+          "valid_from": "1937-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "1950-01-01",
+          "valid_through_precision": "unknown"
+        }
+      ],
+      "relationships": [
+        {
+          "id": 717,
+          "type_label": "child-of",
+          "party_from": 465,
+          "party_to": 34,
+          "valid_from": "1937-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "1950-01-01",
+          "valid_through_precision": "unknown"
+        }
+      ],
+      "event_dates": [
+        "1937-07-01",
+        "1950-01-01"
+      ],
+      "version_ids": [
+        "465_1937-07-01"
+      ],
+      "events": [
+        {
+          "event_type": "founding",
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "started_version": "465_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 753,
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "started_version": "465_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 717,
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "party_from": 465,
+          "party_to": 34,
+          "started_version": "465_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 753,
+          "date": "1950-01-01",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "465_1937-07-01"
+        },
+        {
+          "event_type": "child-of_stop",
+          "corresponding_id": 717,
+          "date": "1950-01-01",
+          "date_precision": "unknown",
+          "party_from": 465,
+          "party_to": 34,
+          "started_version": null,
+          "stopped_version": "465_1937-07-01"
+        },
+        {
+          "event_type": "dissolution",
+          "date": "1950-01-01",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "465_1937-07-01"
+        }
+      ]
+    }
+  },
+  "466": {
+    "identity": {
+      "founding_date": "1937-07-01",
+      "founding_date_precision": "year",
+      "dissolution_date": "1985-01-01",
+      "dissolution_date_precision": "unknown",
+      "name": {
+        "de": "Standesring Zug"
+      },
+      "abbr": {},
+      "party_codes": [
+        {
+          "code": "ldu-zg",
+          "type_label": "ap-identifier"
+        }
+      ],
+      "color": null,
+      "area": {
+        "type": "canton",
+        "uri": "https://ld.admin.ch/canton/9"
+      },
+      "relationships": [
+        {
+          "type_label": "child-of",
+          "party_to": 34
+        }
+      ]
+    },
+    "versions": {
+      "466_1937-07-01": {
+        "valid_from": "1937-07-01",
+        "valid_from_precision": "year",
+        "valid_through": "1985-01-01",
+        "valid_through_precision": "unknown",
+        "is_founding": true,
+        "is_dissolution": true,
+        "name": {
+          "de": "Standesring Zug"
+        },
+        "abbr": {},
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 34
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "founding",
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "started_version": "466_1937-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 754,
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "started_version": "466_1937-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 718,
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "party_from": 466,
+            "party_to": 34,
+            "started_version": "466_1937-07-01",
+            "stopped_version": null
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 754,
+            "date": "1985-01-01",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "466_1937-07-01"
+          },
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 718,
+            "date": "1985-01-01",
+            "date_precision": "unknown",
+            "party_from": 466,
+            "party_to": 34,
+            "started_version": null,
+            "stopped_version": "466_1937-07-01"
+          },
+          {
+            "event_type": "dissolution",
+            "date": "1985-01-01",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "466_1937-07-01"
+          }
+        ]
+      }
+    },
+    "debug": {
+      "names": [
+        {
+          "id": 754,
+          "name": {
+            "de": "Standesring Zug"
+          },
+          "abbr": {},
+          "valid_from": "1937-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "1985-01-01",
+          "valid_through_precision": "unknown"
+        }
+      ],
+      "relationships": [
+        {
+          "id": 718,
+          "type_label": "child-of",
+          "party_from": 466,
+          "party_to": 34,
+          "valid_from": "1937-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "1985-01-01",
+          "valid_through_precision": "unknown"
+        }
+      ],
+      "event_dates": [
+        "1937-07-01",
+        "1985-01-01"
+      ],
+      "version_ids": [
+        "466_1937-07-01"
+      ],
+      "events": [
+        {
+          "event_type": "founding",
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "started_version": "466_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 754,
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "started_version": "466_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 718,
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "party_from": 466,
+          "party_to": 34,
+          "started_version": "466_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 754,
+          "date": "1985-01-01",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "466_1937-07-01"
+        },
+        {
+          "event_type": "child-of_stop",
+          "corresponding_id": 718,
+          "date": "1985-01-01",
+          "date_precision": "unknown",
+          "party_from": 466,
+          "party_to": 34,
+          "started_version": null,
+          "stopped_version": "466_1937-07-01"
+        },
+        {
+          "event_type": "dissolution",
+          "date": "1985-01-01",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "466_1937-07-01"
+        }
+      ]
+    }
+  },
+  "467": {
+    "identity": {
+      "founding_date": "1937-07-01",
+      "founding_date_precision": "year",
+      "dissolution_date": "2000-01-01",
+      "dissolution_date_precision": "unknown",
+      "name": {
+        "de": "Standesring Solothurn"
+      },
+      "abbr": {},
+      "party_codes": [
+        {
+          "code": "ldu-so",
+          "type_label": "ap-identifier"
+        }
+      ],
+      "color": null,
+      "area": {
+        "type": "canton",
+        "uri": "https://ld.admin.ch/canton/11"
+      },
+      "relationships": [
+        {
+          "type_label": "child-of",
+          "party_to": 34
+        }
+      ]
+    },
+    "versions": {
+      "467_1937-07-01": {
+        "valid_from": "1937-07-01",
+        "valid_from_precision": "year",
+        "valid_through": "2000-01-01",
+        "valid_through_precision": "unknown",
+        "is_founding": true,
+        "is_dissolution": true,
+        "name": {
+          "de": "Standesring Solothurn"
+        },
+        "abbr": {},
+        "relationships": [
+          {
+            "type_label": "child-of",
+            "party_to": 34
+          }
+        ],
+        "successors": [],
+        "starting_events": [
+          {
+            "event_type": "founding",
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "started_version": "467_1937-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "name-change_start",
+            "corresponding_id": 755,
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "started_version": "467_1937-07-01",
+            "stopped_version": null
+          },
+          {
+            "event_type": "child-of_start",
+            "corresponding_id": 719,
+            "date": "1937-07-01",
+            "date_precision": "year",
+            "party_from": 467,
+            "party_to": 34,
+            "started_version": "467_1937-07-01",
+            "stopped_version": null
+          }
+        ],
+        "stopping_events": [
+          {
+            "event_type": "name-change_stop",
+            "corresponding_id": 755,
+            "date": "2000-01-01",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "467_1937-07-01"
+          },
+          {
+            "event_type": "child-of_stop",
+            "corresponding_id": 719,
+            "date": "2000-01-01",
+            "date_precision": "unknown",
+            "party_from": 467,
+            "party_to": 34,
+            "started_version": null,
+            "stopped_version": "467_1937-07-01"
+          },
+          {
+            "event_type": "dissolution",
+            "date": "2000-01-01",
+            "date_precision": "unknown",
+            "started_version": null,
+            "stopped_version": "467_1937-07-01"
+          }
+        ]
+      }
+    },
+    "debug": {
+      "names": [
+        {
+          "id": 755,
+          "name": {
+            "de": "Standesring Solothurn"
+          },
+          "abbr": {},
+          "valid_from": "1937-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "2000-01-01",
+          "valid_through_precision": "unknown"
+        }
+      ],
+      "relationships": [
+        {
+          "id": 719,
+          "type_label": "child-of",
+          "party_from": 467,
+          "party_to": 34,
+          "valid_from": "1937-07-01",
+          "valid_from_precision": "year",
+          "valid_through": "2000-01-01",
+          "valid_through_precision": "unknown"
+        }
+      ],
+      "event_dates": [
+        "1937-07-01",
+        "2000-01-01"
+      ],
+      "version_ids": [
+        "467_1937-07-01"
+      ],
+      "events": [
+        {
+          "event_type": "founding",
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "started_version": "467_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_start",
+          "corresponding_id": 755,
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "started_version": "467_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "child-of_start",
+          "corresponding_id": 719,
+          "date": "1937-07-01",
+          "date_precision": "year",
+          "party_from": 467,
+          "party_to": 34,
+          "started_version": "467_1937-07-01",
+          "stopped_version": null
+        },
+        {
+          "event_type": "name-change_stop",
+          "corresponding_id": 755,
+          "date": "2000-01-01",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "467_1937-07-01"
+        },
+        {
+          "event_type": "child-of_stop",
+          "corresponding_id": 719,
+          "date": "2000-01-01",
+          "date_precision": "unknown",
+          "party_from": 467,
+          "party_to": 34,
+          "started_version": null,
+          "stopped_version": "467_1937-07-01"
+        },
+        {
+          "event_type": "dissolution",
+          "date": "2000-01-01",
+          "date_precision": "unknown",
+          "started_version": null,
+          "stopped_version": "467_1937-07-01"
         }
       ]
     }
