@@ -42,6 +42,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "1_2008-11-01",
       "relationships": []
     },
     "versions": {
@@ -304,6 +305,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "2_1994-06-04",
       "relationships": []
     },
     "versions": {
@@ -794,6 +796,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "3_2009-01-01",
       "relationships": []
     },
     "versions": {
@@ -969,6 +972,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "4_2021-01-01",
       "relationships": []
     },
     "versions": {
@@ -1153,6 +1157,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "5_2021-03-27",
       "relationships": []
     },
     "versions": {
@@ -1705,6 +1710,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "6_2007-07-19",
       "relationships": []
     },
     "versions": {
@@ -1861,6 +1867,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "7_2003-01-01",
       "relationships": []
     },
     "versions": {
@@ -2075,6 +2082,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "8_1975-09-03",
       "relationships": []
     },
     "versions": {
@@ -2257,6 +2265,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "9_2008-12-31",
       "relationships": []
     },
     "versions": {
@@ -2602,6 +2611,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "10_1997-06-21",
       "relationships": []
     },
     "versions": {
@@ -3138,6 +3148,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "11_1936-12-23",
       "relationships": []
     },
     "versions": {
@@ -3354,6 +3365,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "12_1991-01-17",
       "relationships": []
     },
     "versions": {
@@ -3479,6 +3491,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "13_2008-11-01",
       "relationships": []
     },
     "versions": {
@@ -3697,6 +3710,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "14_1969-10-15",
       "relationships": []
     },
     "versions": {
@@ -3919,6 +3933,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "15_2008-12-31",
       "relationships": []
     },
     "versions": {
@@ -4431,6 +4446,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "16_1880-01-01",
       "relationships": []
     },
     "versions": {
@@ -4606,6 +4622,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "17_1905-03-19",
       "relationships": []
     },
     "versions": {
@@ -4812,6 +4829,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "18_1941-12-15",
       "relationships": []
     },
     "versions": {
@@ -5009,6 +5027,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "19_1848-01-01",
       "relationships": []
     },
     "versions": {
@@ -5181,6 +5200,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "20_1976-11-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -5752,6 +5772,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "21_1918-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -5972,6 +5993,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "22_1840-11-05",
       "relationships": []
     },
     "versions": {
@@ -6142,6 +6164,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "23_1917-03-04",
       "relationships": [
         {
           "type_label": "child-of",
@@ -6565,6 +6588,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "24_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -6950,6 +6974,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "25_2021-03-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -7536,6 +7561,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "26_2004-06-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -7881,6 +7907,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "27_2007-07-19",
       "relationships": [
         {
           "type_label": "child-of",
@@ -8178,6 +8205,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "28_1975-09-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -8517,6 +8545,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "29_1975-09-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -8695,6 +8724,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "30_1944-10-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -8907,6 +8937,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "31_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -9351,6 +9382,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "32_1991-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -9595,6 +9627,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "33_1990-06-09",
       "relationships": []
     },
     "versions": {
@@ -10029,6 +10062,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "34_1936-12-30",
       "relationships": []
     },
     "versions": {
@@ -10205,6 +10239,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "35_2008-06-21",
       "relationships": [
         {
           "type_label": "child-of",
@@ -10918,6 +10953,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "36_1905-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -11069,6 +11105,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "37_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -11831,6 +11868,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "38_2021-03-24",
       "relationships": [
         {
           "type_label": "child-of",
@@ -12037,6 +12075,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "39_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -12540,6 +12579,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "40_2010-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -12834,6 +12874,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "41_1997-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -13251,6 +13292,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "42_2002-08-24",
       "relationships": [
         {
           "type_label": "child-of",
@@ -13764,6 +13806,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "43_1995-07-01",
       "relationships": []
     },
     "versions": {
@@ -14166,6 +14209,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "44_1989-02-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -14751,6 +14795,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "45_2017-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -15144,6 +15189,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "46_2007-09-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -15296,6 +15342,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "47_1921-01-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -15450,6 +15497,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "48_1975-09-05",
       "relationships": [
         {
           "type_label": "child-of",
@@ -15602,6 +15650,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "49_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -16001,6 +16050,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "50_2018-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -16273,6 +16323,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "51_1945-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -16498,6 +16549,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "52_1882-12-15",
       "relationships": []
     },
     "versions": {
@@ -16666,6 +16718,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "53_1999-12-04",
       "relationships": []
     },
     "versions": {
@@ -16889,6 +16942,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "54_1992-04-30",
       "relationships": [
         {
           "type_label": "child-of",
@@ -17037,6 +17091,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "55_1920-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -17299,6 +17354,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "56_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -17825,6 +17881,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "57_2021-09-06",
       "relationships": [
         {
           "type_label": "child-of",
@@ -18379,6 +18436,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "58_1840-11-05",
       "relationships": []
     },
     "versions": {
@@ -18547,6 +18605,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "59_2006-05-09",
       "relationships": [
         {
           "type_label": "child-of",
@@ -19005,6 +19064,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "60_2008-04-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -19153,6 +19213,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "61_2003-10-10",
       "relationships": [
         {
           "type_label": "child-of",
@@ -19299,6 +19360,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "62_1997-06-21",
       "relationships": [
         {
           "type_label": "child-of",
@@ -20064,6 +20126,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "63_2010-04-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -20264,6 +20327,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "64_1987-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -20537,6 +20601,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "65_1976-05-22",
       "relationships": []
     },
     "versions": {
@@ -20748,6 +20813,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "66_2014-01-11",
       "relationships": []
     },
     "versions": {
@@ -21009,6 +21075,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "67_1998-12-05",
       "relationships": [
         {
           "type_label": "child-of",
@@ -21157,6 +21224,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "68_1913-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -21449,6 +21517,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "69_2010-05-18",
       "relationships": [
         {
           "type_label": "child-of",
@@ -21866,6 +21935,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "70_2024-05-16",
       "relationships": [
         {
           "type_label": "child-of",
@@ -22487,6 +22557,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "71_2008-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -22744,6 +22815,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "72_1983-07-01",
       "relationships": []
     },
     "versions": {
@@ -22883,6 +22955,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/4"
       },
+      "latest_version": "73_2022-04-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -23031,6 +23104,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "74_1991-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -23179,6 +23253,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "75_1982-06-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -23555,6 +23630,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "76_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -24147,6 +24223,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "77_2021-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -24759,6 +24836,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "78_2022-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -25068,6 +25146,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "79_1989-06-28",
       "relationships": [
         {
           "type_label": "observer-in",
@@ -25461,6 +25540,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "80_1988-06-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -25725,6 +25805,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "81_2004-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -26104,6 +26185,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "82_2008-02-26",
       "relationships": [
         {
           "type_label": "child-of",
@@ -26252,6 +26334,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "83_2006-11-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -26615,6 +26698,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "84_1948-12-17",
       "relationships": [
         {
           "type_label": "child-of",
@@ -26888,6 +26972,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "85_1986-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -27036,6 +27121,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "86_1941-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -27594,6 +27680,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "87_2021-01-01",
       "relationships": []
     },
     "versions": {
@@ -27857,6 +27944,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "88_2014-07-01",
       "relationships": []
     },
     "versions": {
@@ -28314,6 +28402,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "89_1991-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -28575,6 +28664,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "90_2019-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -28799,6 +28889,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "91_1905-07-01",
       "relationships": []
     },
     "versions": {
@@ -28969,6 +29060,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "92_2013-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -29511,6 +29603,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "93_1937-03-09",
       "relationships": [
         {
           "type_label": "child-of",
@@ -29707,6 +29800,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "94_1995-01-01",
       "relationships": []
     },
     "versions": {
@@ -29984,6 +30078,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "95_1972-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -30216,6 +30311,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "96_1921-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -30477,6 +30573,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "97_1987-02-21",
       "relationships": [
         {
           "type_label": "child-of",
@@ -30751,6 +30848,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "98_1994-06-04",
       "relationships": [
         {
           "type_label": "child-of",
@@ -31015,6 +31113,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "99_1991-07-01",
       "relationships": []
     },
     "versions": {
@@ -31152,6 +31251,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "100_1932-07-01",
       "relationships": []
     },
     "versions": {
@@ -31287,6 +31387,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "103_1976-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -31908,6 +32009,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "104_1921-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -32127,6 +32229,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "105_2009-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -32606,6 +32709,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "106_2022-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -32814,6 +32918,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "107_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -33403,6 +33508,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "108_2020-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -33785,6 +33891,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "109_1994-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -34140,6 +34247,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "110_1988-06-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -34398,6 +34506,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "111_1990-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -34798,6 +34907,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "112_1983-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -35028,6 +35138,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "113_2007-09-18",
       "relationships": [
         {
           "type_label": "child-of",
@@ -35176,6 +35287,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "114_1922-01-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -35324,6 +35436,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "115_1989-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -35472,6 +35585,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "116_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -35803,6 +35917,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "117_1944-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -35997,6 +36112,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "118_1975-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -36225,6 +36341,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "119_1975-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -36457,6 +36574,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "120_1921-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -36681,6 +36799,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "121_1983-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -36941,6 +37060,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "122_1986-06-17",
       "relationships": [
         {
           "type_label": "child-of",
@@ -37234,6 +37354,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "123_1979-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -37382,6 +37503,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "124_1983-03-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -37562,6 +37684,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "125_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -38144,6 +38267,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "126_1974-01-01",
       "relationships": []
     },
     "versions": {
@@ -38367,6 +38491,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "127_1974-03-01",
       "relationships": []
     },
     "versions": {
@@ -38535,6 +38660,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "128_2022-12-08",
       "relationships": [
         {
           "type_label": "child-of",
@@ -39477,6 +39603,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "130_2021-08-13",
       "relationships": [
         {
           "type_label": "child-of",
@@ -39944,6 +40071,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "131_2020-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -40088,6 +40216,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "132_2011-09-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -40236,6 +40365,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "134_1997-06-21",
       "relationships": [
         {
           "type_label": "child-of",
@@ -40566,6 +40696,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "135_1945-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -40799,6 +40930,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "136_1967-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -41063,6 +41195,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "137_1977-05-15",
       "relationships": []
     },
     "versions": {
@@ -41235,6 +41368,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/26"
       },
+      "latest_version": "138_2020-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -41529,6 +41663,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "139_2002-09-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -41750,6 +41885,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "140_2002-09-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -41928,6 +42064,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "141_1982-05-01",
       "relationships": []
     },
     "versions": {
@@ -42209,6 +42346,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "142_1971-09-23",
       "relationships": []
     },
     "versions": {
@@ -42385,6 +42523,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "143_1982-05-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -42635,6 +42774,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "144_1982-05-01",
       "relationships": [
         {
           "type_label": "affiliated-with",
@@ -42853,6 +42993,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "145_2013-09-12",
       "relationships": [
         {
           "type_label": "child-of",
@@ -43065,6 +43206,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "147_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -43458,6 +43600,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "148_1894-02-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -43726,6 +43869,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "149_2010-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -44147,6 +44291,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "150_2022-03-24",
       "relationships": [
         {
           "type_label": "child-of",
@@ -44478,6 +44623,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "151_2014-10-04",
       "relationships": [
         {
           "type_label": "child-of",
@@ -45009,6 +45155,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "152_2022-05-19",
       "relationships": [
         {
           "type_label": "child-of",
@@ -45535,6 +45682,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "153_2026-02-19",
       "relationships": []
     },
     "versions": {
@@ -45951,6 +46099,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "154_1971-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -46241,6 +46390,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "155_2020-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -46707,6 +46857,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "156_2024-03-07",
       "relationships": [
         {
           "type_label": "child-of",
@@ -46953,6 +47104,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "157_2009-01-09",
       "relationships": [
         {
           "type_label": "child-of",
@@ -47189,6 +47341,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "158_1944-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -47420,6 +47573,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "159_2019-10-08",
       "relationships": [
         {
           "type_label": "child-of",
@@ -47600,6 +47754,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/23"
       },
+      "latest_version": "160_1988-03-20",
       "relationships": [
         {
           "type_label": "child-of",
@@ -47838,6 +47993,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "161_1971-09-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -48232,6 +48388,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "163_1986-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -48612,6 +48769,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "164_2020-02-16",
       "relationships": [
         {
           "type_label": "child-of",
@@ -48914,6 +49072,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "165_1969-04-27",
       "relationships": []
     },
     "versions": {
@@ -49102,6 +49261,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "166_1988-01-24",
       "relationships": []
     },
     "versions": {
@@ -49336,6 +49496,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "167_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -49641,6 +49802,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "168_2022-06-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -50182,6 +50344,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "169_1994-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -50420,6 +50583,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "170_1991-05-04",
       "relationships": []
     },
     "versions": {
@@ -50962,6 +51126,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "171_1990-03-25",
       "relationships": []
     },
     "versions": {
@@ -51166,6 +51331,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "172_1990-10-26",
       "relationships": [
         {
           "type_label": "observer-in",
@@ -51464,6 +51630,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "173_2023-05-20",
       "relationships": [
         {
           "type_label": "child-of",
@@ -51702,6 +51869,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "174_2005-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -51850,6 +52018,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "175_2014-12-15",
       "relationships": []
     },
     "versions": {
@@ -52265,6 +52434,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "176_2015-01-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -52411,6 +52581,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "177_1934-07-01",
       "relationships": []
     },
     "versions": {
@@ -52605,6 +52776,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "178_1934-07-01",
       "relationships": []
     },
     "versions": {
@@ -52803,6 +52975,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "179_1894-07-01",
       "relationships": []
     },
     "versions": {
@@ -53006,6 +53179,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/21"
       },
+      "latest_version": "180_1986-07-01",
       "relationships": []
     },
     "versions": {
@@ -53210,6 +53384,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "181_1975-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -53392,6 +53567,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "182_1919-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -53538,6 +53714,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "183_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -54022,6 +54199,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "184_2021-08-26",
       "relationships": [
         {
           "type_label": "child-of",
@@ -54417,6 +54595,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "185_1946-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -54675,6 +54854,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "186_1946-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -55006,6 +55186,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "187_2012-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -55210,6 +55391,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "188_1989-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -55635,6 +55817,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "189_2012-08-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -55783,6 +55966,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "190_2009-08-31",
       "relationships": [
         {
           "type_label": "child-of",
@@ -55931,6 +56115,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "191_2009-08-17",
       "relationships": [
         {
           "type_label": "child-of",
@@ -56131,6 +56316,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "192_1999-12-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -56279,6 +56465,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "193_1998-02-02",
       "relationships": [
         {
           "type_label": "child-of",
@@ -56451,6 +56638,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "194_1992-10-15",
       "relationships": []
     },
     "versions": {
@@ -56620,6 +56808,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "195_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -57008,6 +57197,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "196_2024-05-02",
       "relationships": [
         {
           "type_label": "child-of",
@@ -57678,6 +57868,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "197_2008-12-05",
       "relationships": [
         {
           "type_label": "child-of",
@@ -57874,6 +58065,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "198_2021-06-11",
       "relationships": [
         {
           "type_label": "child-of",
@@ -58022,6 +58214,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "199_2009-07-01",
       "relationships": []
     },
     "versions": {
@@ -58372,6 +58565,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "200_2008-11-19",
       "relationships": []
     },
     "versions": {
@@ -58511,6 +58705,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "201_1999-08-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -58657,6 +58852,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "202_1947-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -58885,6 +59081,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "203_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -59305,6 +59502,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "204_2021-05-12",
       "relationships": [
         {
           "type_label": "child-of",
@@ -59696,6 +59894,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "205_1946-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -60023,6 +60222,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "206_1946-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -60281,6 +60481,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "207_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -60648,6 +60849,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/7"
       },
+      "latest_version": "208_2021-06-21",
       "relationships": [
         {
           "type_label": "child-of",
@@ -60791,6 +60993,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "209_1920-01-01",
       "relationships": []
     },
     "versions": {
@@ -60961,6 +61164,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "210_2008-08-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -61579,6 +61783,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "211_1917-12-30",
       "relationships": [
         {
           "type_label": "child-of",
@@ -61727,6 +61932,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "212_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -62123,6 +62329,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "213_2022-05-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -62413,6 +62620,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "214_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -62862,6 +63070,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "215_2000-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -63130,6 +63339,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "216_2013-03-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -63278,6 +63488,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "217_1991-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -63426,6 +63637,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "218_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -63821,6 +64033,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "219_1927-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -64152,6 +64365,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "220_1925-07-01",
       "relationships": []
     },
     "versions": {
@@ -64537,6 +64751,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "221_1991-09-11",
       "relationships": [
         {
           "type_label": "child-of",
@@ -64685,6 +64900,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "222_1912-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -65186,6 +65402,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "223_2010-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -65635,6 +65852,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "224_2021-06-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -66186,6 +66404,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "225_2009-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -66579,6 +66798,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "226_2005-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -66846,6 +67066,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "227_2007-11-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -66994,6 +67215,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "228_2021-12-09",
       "relationships": [
         {
           "type_label": "child-of",
@@ -67142,6 +67364,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "229_2005-01-01",
       "relationships": []
     },
     "versions": {
@@ -67339,6 +67562,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "230_2025-01-24",
       "relationships": [
         {
           "type_label": "child-of",
@@ -67489,6 +67713,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "231_1986-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -67932,6 +68157,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "232_1989-05-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -68161,6 +68387,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "233_1894-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -68401,6 +68628,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "234_2010-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -68807,6 +69035,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "235_1982-07-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -69071,6 +69300,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "236_2021-03-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -69759,6 +69989,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "237_2021-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -69965,6 +70196,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "238_1987-09-13",
       "relationships": [
         {
           "type_label": "child-of",
@@ -70331,6 +70563,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "239_2020-11-13",
       "relationships": [
         {
           "type_label": "child-of",
@@ -70928,6 +71161,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "240_2009-05-08",
       "relationships": [
         {
           "type_label": "child-of",
@@ -71082,6 +71316,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "241_2006-09-19",
       "relationships": [
         {
           "type_label": "child-of",
@@ -71272,6 +71507,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "242_2025-09-10",
       "relationships": [
         {
           "type_label": "child-of",
@@ -71766,6 +72002,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "243_1980-01-01",
       "relationships": []
     },
     "versions": {
@@ -72199,6 +72436,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "244_1993-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -72353,6 +72591,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "245_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -72675,6 +72914,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "246_1972-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -72819,6 +73059,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "247_1985-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -73055,6 +73296,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "248_1917-07-01",
       "relationships": []
     },
     "versions": {
@@ -73429,6 +73671,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "249_1991-06-20",
       "relationships": [
         {
           "type_label": "child-of",
@@ -73607,6 +73850,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "250_1944-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -73842,6 +74086,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "251_1897-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -74144,6 +74389,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "252_1890-09-13",
       "relationships": [
         {
           "type_label": "child-of",
@@ -74469,6 +74715,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "253_2010-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -74912,6 +75159,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "254_2022-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -75436,6 +75684,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "255_2021-01-01",
       "relationships": []
     },
     "versions": {
@@ -75697,6 +75946,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "256_1993-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -75938,6 +76188,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "257_2008-11-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -76086,6 +76337,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "258_1989-11-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -76321,6 +76573,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "259_2004-03-12",
       "relationships": [
         {
           "type_label": "child-of",
@@ -76499,6 +76752,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "260_1987-10-07",
       "relationships": [
         {
           "type_label": "child-of",
@@ -76734,6 +76988,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "261_2008-12-04",
       "relationships": [
         {
           "type_label": "child-of",
@@ -76910,6 +77165,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "262_1969-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -77139,6 +77395,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "263_1990-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -77484,6 +77741,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "264_2006-03-04",
       "relationships": [
         {
           "type_label": "child-of",
@@ -77658,6 +77916,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "265_1971-09-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -78149,6 +78408,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "266_1961-11-12",
       "relationships": [
         {
           "type_label": "child-of",
@@ -78441,6 +78701,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "267_1921-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -78669,6 +78930,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "268_1930-10-23",
       "relationships": []
     },
     "versions": {
@@ -79218,6 +79480,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "269_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -79591,6 +79854,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "270_2021-08-18",
       "relationships": [
         {
           "type_label": "child-of",
@@ -80208,6 +80472,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "271_2017-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -80685,6 +80950,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "272_2014-06-30",
       "relationships": [
         {
           "type_label": "child-of",
@@ -80863,6 +81129,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "273_1922-04-02",
       "relationships": [
         {
           "type_label": "child-of",
@@ -81069,6 +81336,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "274_1919-05-10",
       "relationships": [
         {
           "type_label": "child-of",
@@ -81327,6 +81595,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "275_1920-01-01",
       "relationships": []
     },
     "versions": {
@@ -81714,6 +81983,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "276_1985-04-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -81860,6 +82130,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "277_2001-07-01",
       "relationships": []
     },
     "versions": {
@@ -82239,6 +82510,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "278_1937-03-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -82419,6 +82691,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "279_1974-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -82771,6 +83044,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "280_1975-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -82919,6 +83193,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "281_1913-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -83065,6 +83340,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "282_1910-07-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -83386,6 +83662,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "283_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -83804,6 +84081,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "284_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -84194,6 +84472,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "285_1997-11-26",
       "relationships": [
         {
           "type_label": "child-of",
@@ -84342,6 +84621,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "287_1996-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -84488,6 +84768,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "288_1925-07-01",
       "relationships": []
     },
     "versions": {
@@ -84705,6 +84986,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "289_1911-10-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -84931,6 +85213,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "290_1965-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -85246,6 +85529,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "291_1969-07-01",
       "relationships": []
     },
     "versions": {
@@ -85353,6 +85637,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "292_2012-08-17",
       "relationships": [
         {
           "type_label": "child-of",
@@ -85499,6 +85784,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "293_2017-06-24",
       "relationships": [
         {
           "type_label": "child-of",
@@ -85675,6 +85961,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "294_2022-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -86012,6 +86299,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "295_2011-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -86246,6 +86534,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "296_2021-08-30",
       "relationships": [
         {
           "type_label": "child-of",
@@ -86394,6 +86683,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "297_1997-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -86542,6 +86832,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "298_1992-11-23",
       "relationships": [
         {
           "type_label": "child-of",
@@ -86690,6 +86981,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "299_1905-01-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -86838,6 +87130,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "300_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -87231,6 +87524,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "301_2021-08-25",
       "relationships": [
         {
           "type_label": "child-of",
@@ -87793,6 +88087,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "302_2017-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -88513,6 +88808,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "303_2022-05-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -88848,6 +89144,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "304_1928-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -89079,6 +89376,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "305_1971-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -89257,6 +89555,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "306_1994-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -89405,6 +89704,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "307_2009-01-30",
       "relationships": [
         {
           "type_label": "child-of",
@@ -89603,6 +89903,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "308_1944-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -89832,6 +90133,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "309_2003-02-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -90058,6 +90360,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "310_1987-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -90258,6 +90561,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "311_2021-06-06",
       "relationships": [
         {
           "type_label": "child-of",
@@ -91179,6 +91483,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "312_2008-06-19",
       "relationships": [
         {
           "type_label": "child-of",
@@ -91351,6 +91656,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "313_1881-10-23",
       "relationships": []
     },
     "versions": {
@@ -91581,6 +91887,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "314_1931-07-01",
       "relationships": []
     },
     "versions": {
@@ -91714,6 +92021,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "315_1927-11-15",
       "relationships": []
     },
     "versions": {
@@ -91944,6 +92252,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "316_1927-11-15",
       "relationships": []
     },
     "versions": {
@@ -92110,6 +92419,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "317_1987-11-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -92330,6 +92640,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "318_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -92823,6 +93134,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "319_2021-06-07",
       "relationships": [
         {
           "type_label": "child-of",
@@ -93027,6 +93339,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "320_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -93719,6 +94032,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "321_2020-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -94114,6 +94428,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "322_1993-07-01",
       "relationships": [
         {
           "type_label": "observer-in",
@@ -94462,6 +94777,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "323_2008-02-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -94606,6 +94922,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "324_2007-05-12",
       "relationships": [
         {
           "type_label": "child-of",
@@ -94752,6 +95069,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "325_1999-09-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -95243,6 +95561,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "326_1951-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -95691,6 +96010,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "327_1995-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -95839,6 +96159,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "328_1972-05-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -96288,6 +96609,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "329_1911-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -96550,6 +96872,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "330_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -96852,6 +97175,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "331_2021-01-19",
       "relationships": [
         {
           "type_label": "child-of",
@@ -97056,6 +97380,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "332_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -97593,6 +97918,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "333_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -97924,6 +98250,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "334_1988-11-05",
       "relationships": [
         {
           "type_label": "child-of",
@@ -98293,6 +98620,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "335_2008-06-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -98439,6 +98767,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "336_1921-10-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -98583,6 +98912,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "337_1987-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -98731,6 +99061,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "338_2022-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -98874,6 +99205,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "339_2005-06-25",
       "relationships": []
     },
     "versions": {
@@ -99011,6 +99343,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "340_1985-04-23",
       "relationships": [
         {
           "type_label": "child-of",
@@ -99189,6 +99522,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "341_1906-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -99335,6 +99669,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "342_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -99673,6 +100008,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "344_2021-09-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -100370,6 +100706,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "345_1947-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -100634,6 +100971,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "346_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -100933,6 +101271,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "347_2020-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -101197,6 +101536,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "348_2008-01-09",
       "relationships": [
         {
           "type_label": "child-of",
@@ -101341,6 +101681,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "349_1955-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -101489,6 +101830,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "350_1997-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -101635,6 +101977,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "351_1945-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -101829,6 +102172,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "352_1891-02-01",
       "relationships": []
     },
     "versions": {
@@ -101960,6 +102304,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "353_1849-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -102142,6 +102487,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/16"
       },
+      "latest_version": "354_1925-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -102332,6 +102678,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/17"
       },
+      "latest_version": "355_1834-10-24",
       "relationships": []
     },
     "versions": {
@@ -102510,6 +102857,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "356_2009-10-24",
       "relationships": []
     },
     "versions": {
@@ -102887,6 +103235,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "357_1980-01-01",
       "relationships": []
     },
     "versions": {
@@ -103215,6 +103564,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "358_1919-07-01",
       "relationships": []
     },
     "versions": {
@@ -103542,6 +103892,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "359_1985-03-02",
       "relationships": [
         {
           "type_label": "child-of",
@@ -104003,6 +104354,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "360_1890-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -104151,6 +104503,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "361_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -104642,6 +104995,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "362_2012-09-26",
       "relationships": [
         {
           "type_label": "child-of",
@@ -104850,6 +105204,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "363_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -105183,6 +105538,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "364_2026-09-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -105464,6 +105820,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "365_2021-01-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -105973,6 +106330,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "366_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -106306,6 +106664,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "367_1973-07-01",
       "relationships": []
     },
     "versions": {
@@ -106480,6 +106839,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "368_1983-05-28",
       "relationships": [
         {
           "type_label": "child-of",
@@ -106776,6 +107136,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "369_2021-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -107068,6 +107429,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "370_1991-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -107500,6 +107862,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "371_1983-06-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -107726,6 +108089,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "372_2010-02-18",
       "relationships": [
         {
           "type_label": "child-of",
@@ -107870,6 +108234,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "373_2004-05-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -108018,6 +108383,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "374_1975-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -108166,6 +108532,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "375_2011-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -108380,6 +108747,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "376_1944-10-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -108561,6 +108929,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "377_2011-07-01",
       "relationships": []
     },
     "versions": {
@@ -108666,6 +109035,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "378_2001-10-18",
       "relationships": [
         {
           "type_label": "child-of",
@@ -108814,6 +109184,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "379_1896-09-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -108962,6 +109333,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "380_1990-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -109515,6 +109887,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "381_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -109820,6 +110193,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "382_1981-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -110109,6 +110483,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "383_1920-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -110457,6 +110832,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "384_1919-07-01",
       "relationships": []
     },
     "versions": {
@@ -110629,6 +111005,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "385_1928-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -110825,6 +111202,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "386_2021-01-26",
       "relationships": [
         {
           "type_label": "child-of",
@@ -111190,6 +111568,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "387_2021-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -111629,6 +112008,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "388_2012-10-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -111775,6 +112155,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "389_2006-05-31",
       "relationships": [
         {
           "type_label": "child-of",
@@ -111919,6 +112300,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "390_1992-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -112067,6 +112449,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "391_2011-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -112301,6 +112684,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "392_2010-10-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -112501,6 +112885,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "393_1944-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -112649,6 +113034,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "394_2005-06-06",
       "relationships": [
         {
           "type_label": "child-of",
@@ -112870,6 +113256,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "395_1941-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -113194,6 +113581,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "396_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -113684,6 +114072,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "397_2011-05-24",
       "relationships": [
         {
           "type_label": "child-of",
@@ -113892,6 +114281,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "398_2009-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -114427,6 +114817,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "399_2022-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -115041,6 +115432,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "400_2021-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -115577,6 +115969,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "401_2010-09-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -115721,6 +116114,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "402_2007-08-27",
       "relationships": [
         {
           "type_label": "child-of",
@@ -115869,6 +116263,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "403_1993-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -116021,6 +116416,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "404_2024-09-18",
       "relationships": [
         {
           "type_label": "child-of",
@@ -116404,6 +116800,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "405_2021-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -116821,6 +117218,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "406_1944-10-14",
       "relationships": [
         {
           "type_label": "child-of",
@@ -117106,6 +117504,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "407_1921-03-06",
       "relationships": [
         {
           "type_label": "child-of",
@@ -117375,6 +117774,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "408_1971-07-01",
       "relationships": []
     },
     "versions": {
@@ -117516,6 +117916,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "409_1973-07-01",
       "relationships": []
     },
     "versions": {
@@ -117614,6 +118015,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "410_1850-01-01",
       "relationships": []
     },
     "versions": {
@@ -117792,6 +118194,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "411_1921-03-06",
       "relationships": []
     },
     "versions": {
@@ -118000,6 +118403,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "413_1850-01-01",
       "relationships": []
     },
     "versions": {
@@ -118167,6 +118571,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "414_1930-01-01",
       "relationships": []
     },
     "versions": {
@@ -118333,6 +118738,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "415_1921-03-06",
       "relationships": [
         {
           "type_label": "child-of",
@@ -118631,6 +119037,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "416_1946-07-01",
       "relationships": []
     },
     "versions": {
@@ -118945,6 +119352,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "417_1935-11-09",
       "relationships": []
     },
     "versions": {
@@ -119115,6 +119523,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "418_1980-07-01",
       "relationships": []
     },
     "versions": {
@@ -119379,6 +119788,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "419_1995-07-01",
       "relationships": []
     },
     "versions": {
@@ -119569,6 +119979,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "420_1901-07-01",
       "relationships": []
     },
     "versions": {
@@ -119698,6 +120109,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "421_1943-09-15",
       "relationships": []
     },
     "versions": {
@@ -119833,6 +120245,7 @@
         "type": "country",
         "uri": "https://ld.admin.ch/country/CHE"
       },
+      "latest_version": "422_1994-06-04",
       "relationships": []
     },
     "versions": {
@@ -120001,6 +120414,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "423_1995-09-23",
       "relationships": [
         {
           "type_label": "child-of",
@@ -120193,6 +120607,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "424_1994-06-04",
       "relationships": [
         {
           "type_label": "child-of",
@@ -120454,6 +120869,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "425_2000-09-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -120812,6 +121228,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "426_1997-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -121078,6 +121495,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "427_1976-05-22",
       "relationships": [
         {
           "type_label": "child-of",
@@ -121300,6 +121718,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "428_1917-07-01",
       "relationships": []
     },
     "versions": {
@@ -121530,6 +121949,7 @@
         "type": "part-of-canton",
         "uri": null
       },
+      "latest_version": "429_1919-04-23",
       "relationships": [
         {
           "type_label": "child-of",
@@ -121833,6 +122253,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/24"
       },
+      "latest_version": "433_1997-03-03",
       "relationships": [
         {
           "type_label": "child-of",
@@ -122062,6 +122483,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/19"
       },
+      "latest_version": "434_2009-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -122372,6 +122794,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "435_1998-07-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -122767,6 +123190,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/2"
       },
+      "latest_version": "436_2010-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -123133,6 +123557,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "437_1989-04-22",
       "relationships": []
     },
     "versions": {
@@ -123382,6 +123807,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "438_1995-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -123658,6 +124084,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "439_1994-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -124027,6 +124454,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "440_1995-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -124305,6 +124733,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "441_1995-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -124533,6 +124962,7 @@
         "type": "intercantonal",
         "uri": null
       },
+      "latest_version": "442_1989-03-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -124794,6 +125224,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/6"
       },
+      "latest_version": "443_1989-06-10",
       "relationships": [
         {
           "type_label": "child-of",
@@ -124986,6 +125417,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "444_2026-08-19",
       "relationships": [
         {
           "type_label": "child-of",
@@ -125130,6 +125562,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/5"
       },
+      "latest_version": "445_2026-09-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -125272,6 +125705,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "446_1908-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -125614,6 +126048,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "447_1919-07-01",
       "relationships": []
     },
     "versions": {
@@ -125859,6 +126294,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "448_1994-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -126135,6 +126571,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/12"
       },
+      "latest_version": "449_1995-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -126387,6 +126824,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "450_1941-12-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -126762,6 +127200,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/13"
       },
+      "latest_version": "451_2000-01-01",
       "relationships": []
     },
     "versions": {
@@ -127151,6 +127590,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "453_2026-09-01",
       "relationships": []
     },
     "versions": {
@@ -127281,6 +127721,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/14"
       },
+      "latest_version": "454_1995-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -127561,6 +128002,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/15"
       },
+      "latest_version": "455_1995-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -127813,6 +128255,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/18"
       },
+      "latest_version": "456_1987-07-13",
       "relationships": [
         {
           "type_label": "child-of",
@@ -128006,6 +128449,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "457_1994-05-15",
       "relationships": [
         {
           "type_label": "child-of",
@@ -128327,6 +128771,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/20"
       },
+      "latest_version": "458_2003-01-20",
       "relationships": [
         {
           "type_label": "child-of",
@@ -128551,6 +128996,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/22"
       },
+      "latest_version": "459_1989-03-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -128743,6 +129189,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "460_1989-03-29",
       "relationships": [
         {
           "type_label": "child-of",
@@ -128939,6 +129386,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/25"
       },
+      "latest_version": "461_2023-05-15",
       "relationships": []
     },
     "versions": {
@@ -129044,6 +129492,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/10"
       },
+      "latest_version": "462_2026-01-01",
       "relationships": []
     },
     "versions": {
@@ -129149,6 +129598,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/1"
       },
+      "latest_version": "463_1936-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -129339,6 +129789,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/3"
       },
+      "latest_version": "464_1938-01-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -129529,6 +129980,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/8"
       },
+      "latest_version": "465_1937-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -129719,6 +130171,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/9"
       },
+      "latest_version": "466_1937-07-01",
       "relationships": [
         {
           "type_label": "child-of",
@@ -129909,6 +130362,7 @@
         "type": "canton",
         "uri": "https://ld.admin.ch/canton/11"
       },
+      "latest_version": "467_1937-07-01",
       "relationships": [
         {
           "type_label": "child-of",
