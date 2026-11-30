@@ -480,8 +480,7 @@
         },
         "relationships": [],
         "successors": [
-          "2_1925-07-01",
-          "248_1925-07-01"
+          "2_1925-07-01"
         ],
         "starting_events": [
           {
@@ -505,8 +504,7 @@
             "party_from": 248,
             "party_to": 2,
             "started_version": "2_1925-07-01",
-            "stopped_version": "2_1921-03-06",
-            "outside_successor": "248_1925-07-01"
+            "stopped_version": "2_1921-03-06"
           }
         ]
       },
@@ -539,8 +537,7 @@
             "party_from": 248,
             "party_to": 2,
             "started_version": "2_1925-07-01",
-            "stopped_version": "2_1921-03-06",
-            "outside_successor": "248_1925-07-01"
+            "stopped_version": "2_1921-03-06"
           }
         ],
         "stopping_events": [
@@ -741,8 +738,7 @@
           "party_from": 248,
           "party_to": 2,
           "started_version": "2_1925-07-01",
-          "stopped_version": "2_1921-03-06",
-          "outside_successor": "248_1925-07-01"
+          "stopped_version": "2_1921-03-06"
         },
         {
           "event_type": "split-from",
@@ -7218,8 +7214,7 @@
           }
         ],
         "successors": [
-          "25_2021-03-27",
-          "31_2021-03-27"
+          "25_2021-03-27"
         ],
         "starting_events": [
           {
@@ -7268,8 +7263,7 @@
             "party_from": 31,
             "party_to": 25,
             "started_version": "25_2021-03-27",
-            "stopped_version": "25_2021-01-01",
-            "outside_successor": "31_2021-03-27"
+            "stopped_version": "25_2021-01-01"
           }
         ]
       },
@@ -7318,8 +7312,7 @@
             "party_from": 31,
             "party_to": 25,
             "started_version": "25_2021-03-27",
-            "stopped_version": "25_2021-01-01",
-            "outside_successor": "31_2021-03-27"
+            "stopped_version": "25_2021-01-01"
           }
         ],
         "stopping_events": []
@@ -7528,8 +7521,7 @@
           "party_from": 31,
           "party_to": 25,
           "started_version": "25_2021-03-27",
-          "stopped_version": "25_2021-01-01",
-          "outside_successor": "31_2021-03-27"
+          "stopped_version": "25_2021-01-01"
         }
       ]
     }
@@ -9118,7 +9110,7 @@
           }
         ],
         "successors": [
-          "31_2021-03-27"
+          "25_2021-03-27"
         ],
         "starting_events": [
           {
@@ -9170,7 +9162,7 @@
             "party_to": 25,
             "started_version": null,
             "stopped_version": "31_2021-01-01",
-            "outside_successor": "31_2021-03-27"
+            "outside_successor": "25_2021-03-27"
           },
           {
             "event_type": "dissolution",
@@ -9343,7 +9335,7 @@
           "party_to": 25,
           "started_version": null,
           "stopped_version": "31_2021-01-01",
-          "outside_successor": "31_2021-03-27"
+          "outside_successor": "25_2021-03-27"
         },
         {
           "event_type": "dissolution",
@@ -10327,8 +10319,7 @@
         },
         "relationships": [],
         "successors": [
-          "35_1922-07-01",
-          "52_1922-07-01"
+          "35_1922-07-01"
         ],
         "starting_events": [
           {
@@ -10357,8 +10348,7 @@
             "party_from": 52,
             "party_to": 35,
             "started_version": "35_1922-07-01",
-            "stopped_version": "35_1921-07-01",
-            "outside_successor": "52_1922-07-01"
+            "stopped_version": "35_1921-07-01"
           }
         ]
       },
@@ -10391,8 +10381,7 @@
             "party_from": 52,
             "party_to": 35,
             "started_version": "35_1922-07-01",
-            "stopped_version": "35_1921-07-01",
-            "outside_successor": "52_1922-07-01"
+            "stopped_version": "35_1921-07-01"
           }
         ],
         "stopping_events": [
@@ -10850,8 +10839,7 @@
           "party_from": 52,
           "party_to": 35,
           "started_version": "35_1922-07-01",
-          "stopped_version": "35_1921-07-01",
-          "outside_successor": "52_1922-07-01"
+          "stopped_version": "35_1921-07-01"
         },
         {
           "event_type": "split-from",
@@ -16566,7 +16554,7 @@
         "abbr": {},
         "relationships": [],
         "successors": [
-          "52_1922-07-01"
+          "35_1922-07-01"
         ],
         "starting_events": [
           {
@@ -16603,7 +16591,7 @@
             "party_to": 35,
             "started_version": null,
             "stopped_version": "52_1882-12-15",
-            "outside_successor": "52_1922-07-01"
+            "outside_successor": "35_1922-07-01"
           },
           {
             "event_type": "dissolution",
@@ -16681,7 +16669,7 @@
           "party_to": 35,
           "started_version": null,
           "stopped_version": "52_1882-12-15",
-          "outside_successor": "52_1922-07-01"
+          "outside_successor": "35_1922-07-01"
         },
         {
           "event_type": "dissolution",
@@ -24533,8 +24521,7 @@
           }
         ],
         "successors": [
-          "77_2021-07-01",
-          "87_2021-07-01"
+          "77_2021-07-01"
         ],
         "starting_events": [
           {
@@ -24563,8 +24550,7 @@
             "party_from": 87,
             "party_to": 77,
             "started_version": "77_2021-07-01",
-            "stopped_version": "77_2021-01-25",
-            "outside_successor": "87_2021-07-01"
+            "stopped_version": "77_2021-01-25"
           }
         ]
       },
@@ -24595,8 +24581,7 @@
             "party_from": 87,
             "party_to": 77,
             "started_version": "77_2021-07-01",
-            "stopped_version": "77_2021-01-25",
-            "outside_successor": "87_2021-07-01"
+            "stopped_version": "77_2021-01-25"
           }
         ],
         "stopping_events": []
@@ -24805,8 +24790,7 @@
           "party_from": 87,
           "party_to": 77,
           "started_version": "77_2021-07-01",
-          "stopped_version": "77_2021-01-25",
-          "outside_successor": "87_2021-07-01"
+          "stopped_version": "77_2021-01-25"
         }
       ]
     }
@@ -27761,7 +27745,7 @@
         },
         "relationships": [],
         "successors": [
-          "87_2021-07-01"
+          "77_2021-07-01"
         ],
         "starting_events": [
           {
@@ -27793,7 +27777,7 @@
             "party_to": 77,
             "started_version": null,
             "stopped_version": "87_2021-01-01",
-            "outside_successor": "87_2021-07-01"
+            "outside_successor": "77_2021-07-01"
           },
           {
             "event_type": "dissolution",
@@ -27905,7 +27889,7 @@
           "party_to": 77,
           "started_version": null,
           "stopped_version": "87_2021-01-01",
-          "outside_successor": "87_2021-07-01"
+          "outside_successor": "77_2021-07-01"
         },
         {
           "event_type": "dissolution",
@@ -64105,8 +64089,7 @@
           }
         ],
         "successors": [
-          "219_1927-07-01",
-          "220_1927-07-01"
+          "219_1927-07-01"
         ],
         "starting_events": [
           {
@@ -64129,8 +64112,7 @@
             "party_from": 220,
             "party_to": 219,
             "started_version": "219_1927-07-01",
-            "stopped_version": "219_1905-07-01",
-            "outside_successor": "220_1927-07-01"
+            "stopped_version": "219_1905-07-01"
           }
         ]
       },
@@ -64163,8 +64145,7 @@
             "party_from": 220,
             "party_to": 219,
             "started_version": "219_1927-07-01",
-            "stopped_version": "219_1905-07-01",
-            "outside_successor": "220_1927-07-01"
+            "stopped_version": "219_1905-07-01"
           }
         ],
         "stopping_events": [
@@ -64298,8 +64279,7 @@
           "party_from": 220,
           "party_to": 219,
           "started_version": "219_1927-07-01",
-          "stopped_version": "219_1905-07-01",
-          "outside_successor": "220_1927-07-01"
+          "stopped_version": "219_1905-07-01"
         },
         {
           "event_type": "name-change_stop",
@@ -64536,7 +64516,7 @@
         "abbr": {},
         "relationships": [],
         "successors": [
-          "220_1927-07-01"
+          "219_1927-07-01"
         ],
         "starting_events": [
           {
@@ -64568,7 +64548,7 @@
             "party_to": 219,
             "started_version": null,
             "stopped_version": "220_1925-07-01",
-            "outside_successor": "220_1927-07-01"
+            "outside_successor": "219_1927-07-01"
           },
           {
             "event_type": "dissolution",
@@ -64712,7 +64692,7 @@
           "party_to": 219,
           "started_version": null,
           "stopped_version": "220_1925-07-01",
-          "outside_successor": "220_1927-07-01"
+          "outside_successor": "219_1927-07-01"
         },
         {
           "event_type": "dissolution",
@@ -73452,7 +73432,7 @@
         "abbr": {},
         "relationships": [],
         "successors": [
-          "248_1925-07-01"
+          "2_1925-07-01"
         ],
         "starting_events": [
           {
@@ -73490,7 +73470,7 @@
             "party_to": 2,
             "started_version": null,
             "stopped_version": "248_1917-07-01",
-            "outside_successor": "248_1925-07-01"
+            "outside_successor": "2_1925-07-01"
           },
           {
             "event_type": "dissolution",
@@ -73632,7 +73612,7 @@
           "party_to": 2,
           "started_version": null,
           "stopped_version": "248_1917-07-01",
-          "outside_successor": "248_1925-07-01"
+          "outside_successor": "2_1925-07-01"
         },
         {
           "event_type": "dissolution",
@@ -75347,8 +75327,7 @@
           }
         ],
         "successors": [
-          "254_2021-07-01",
-          "255_2021-07-01"
+          "254_2021-07-01"
         ],
         "starting_events": [
           {
@@ -75381,8 +75360,7 @@
             "party_from": 255,
             "party_to": 254,
             "started_version": "254_2021-07-01",
-            "stopped_version": "254_2021-01-01",
-            "outside_successor": "255_2021-07-01"
+            "stopped_version": "254_2021-01-01"
           }
         ]
       },
@@ -75417,8 +75395,7 @@
             "party_from": 255,
             "party_to": 254,
             "started_version": "254_2021-07-01",
-            "stopped_version": "254_2021-01-01",
-            "outside_successor": "255_2021-07-01"
+            "stopped_version": "254_2021-01-01"
           }
         ],
         "stopping_events": [
@@ -75635,8 +75612,7 @@
           "party_from": 255,
           "party_to": 254,
           "started_version": "254_2021-07-01",
-          "stopped_version": "254_2021-01-01",
-          "outside_successor": "255_2021-07-01"
+          "stopped_version": "254_2021-01-01"
         },
         {
           "event_type": "name-change_stop",
@@ -75765,7 +75741,7 @@
         },
         "relationships": [],
         "successors": [
-          "255_2021-07-01"
+          "254_2021-07-01"
         ],
         "starting_events": [
           {
@@ -75797,7 +75773,7 @@
             "party_to": 254,
             "started_version": null,
             "stopped_version": "255_2021-01-01",
-            "outside_successor": "255_2021-07-01"
+            "outside_successor": "254_2021-07-01"
           },
           {
             "event_type": "dissolution",
@@ -75909,7 +75885,7 @@
           "party_to": 254,
           "started_version": null,
           "stopped_version": "255_2021-01-01",
-          "outside_successor": "255_2021-07-01"
+          "outside_successor": "254_2021-07-01"
         },
         {
           "event_type": "dissolution",
@@ -100246,8 +100222,7 @@
           }
         ],
         "successors": [
-          "344_1973-06-28",
-          "345_1973-06-28"
+          "344_1973-06-28"
         ],
         "starting_events": [
           {
@@ -100276,8 +100251,7 @@
             "party_from": 345,
             "party_to": 344,
             "started_version": "344_1973-06-28",
-            "stopped_version": "344_1971-02-18",
-            "outside_successor": "345_1973-06-28"
+            "stopped_version": "344_1971-02-18"
           }
         ]
       },
@@ -100312,8 +100286,7 @@
             "party_from": 345,
             "party_to": 344,
             "started_version": "344_1973-06-28",
-            "stopped_version": "344_1971-02-18",
-            "outside_successor": "345_1973-06-28"
+            "stopped_version": "344_1971-02-18"
           }
         ],
         "stopping_events": [
@@ -100637,8 +100610,7 @@
           "party_from": 345,
           "party_to": 344,
           "started_version": "344_1973-06-28",
-          "stopped_version": "344_1971-02-18",
-          "outside_successor": "345_1973-06-28"
+          "stopped_version": "344_1971-02-18"
         },
         {
           "event_type": "child-of_stop",
@@ -100735,7 +100707,7 @@
           }
         ],
         "successors": [
-          "345_1973-06-28"
+          "344_1973-06-28"
         ],
         "starting_events": [
           {
@@ -100802,7 +100774,7 @@
             "party_to": 344,
             "started_version": null,
             "stopped_version": "345_1947-07-01",
-            "outside_successor": "345_1973-06-28"
+            "outside_successor": "344_1973-06-28"
           },
           {
             "event_type": "dissolution",
@@ -100932,7 +100904,7 @@
           "party_to": 344,
           "started_version": null,
           "stopped_version": "345_1947-07-01",
-          "outside_successor": "345_1973-06-28"
+          "outside_successor": "344_1973-06-28"
         },
         {
           "event_type": "dissolution",
@@ -115064,8 +115036,7 @@
           }
         ],
         "successors": [
-          "399_2021-12-21",
-          "405_2021-12-21"
+          "399_2021-12-21"
         ],
         "starting_events": [
           {
@@ -115098,8 +115069,7 @@
             "party_from": 405,
             "party_to": 399,
             "started_version": "399_2021-12-21",
-            "stopped_version": "399_2021-01-01",
-            "outside_successor": "405_2021-12-21"
+            "stopped_version": "399_2021-01-01"
           }
         ]
       },
@@ -115134,8 +115104,7 @@
             "party_from": 405,
             "party_to": 399,
             "started_version": "399_2021-12-21",
-            "stopped_version": "399_2021-01-01",
-            "outside_successor": "405_2021-12-21"
+            "stopped_version": "399_2021-01-01"
           }
         ],
         "stopping_events": [
@@ -115383,8 +115352,7 @@
           "party_from": 405,
           "party_to": 399,
           "started_version": "399_2021-12-21",
-          "stopped_version": "399_2021-01-01",
-          "outside_successor": "405_2021-12-21"
+          "stopped_version": "399_2021-01-01"
         },
         {
           "event_type": "name-change_stop",
@@ -116958,7 +116926,7 @@
           }
         ],
         "successors": [
-          "405_2021-12-21"
+          "399_2021-12-21"
         ],
         "starting_events": [
           {
@@ -117010,7 +116978,7 @@
             "party_to": 399,
             "started_version": null,
             "stopped_version": "405_2021-01-01",
-            "outside_successor": "405_2021-12-21"
+            "outside_successor": "399_2021-12-21"
           },
           {
             "event_type": "dissolution",
@@ -117181,7 +117149,7 @@
           "party_to": 399,
           "started_version": null,
           "stopped_version": "405_2021-01-01",
-          "outside_successor": "405_2021-12-21"
+          "outside_successor": "399_2021-12-21"
         },
         {
           "event_type": "dissolution",
