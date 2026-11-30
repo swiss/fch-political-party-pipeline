@@ -15,6 +15,42 @@ The conversion is done by using Jupyter notebooks in the folder `notebooks`. The
 - `3_queries.ipynb` contains some example queries to work with the LINDAS data.
 - `4_delete.ipynb` contains the code to delete the LINDAS Shared Dimension and the I14Y concept from the respective platforms.
 
+## version.link
+
+The RDF data of the political parties is modeled using the [version.link schema](https://version.link). The main idea of this schema is to have both a representation of the current state of the party, but also a representation of the historical changes of the party.
+
+Each party exists as *one* vl:Identity with a unique ID. The vl:Identity represents the current state of the party. The historical changes of the party are represented as vl:Version instances. The following changes trigger the creation of a new vl:Version instance:
+
+- the party changes its **name**
+- the party starts or stops being a **child of** another party
+- the party starts or stops being an **observer in** another party
+- the party starts or stops being **affiliated with** another party
+- the party is involved in a **successor-of**, **split-from** or **accessed** event
+
+The vl:Version instances also have a unique ID built from the party's ID and the starting date of the version.
+
+### Changes to the "pure" version.link schema
+
+The original idea of the version.link schema is, that all the information on the vl:Identiy is coming from a vl:Version. This is not the case in the political party data. The vl:Identity contains information that is not available in a versioned form. An example would be some alternate identifiers.
+
+### Relationships and Events
+
+The original data in the `relationship.csv` file contains data that are from a version.link perspective two different types of relationships: Such events that have a start and stop date (e.g. "child of", "observer in", "affiliated with") and events that are instantaneously one-time events (e.g. "successor of", "split from", "accessed").
+
+The solution chosen here is to create events from the relationships so that e.g a "child of" relationship results in a child-of-start-event and a child-of-stop-event. On the other hand, a "successor of" relationship results only in one event. Each vl:Version is started and stopped by events (can be multiple events for starting and stopping a vl:Version). Furthermore, name changes are also represented as events (name-change-start-event and name-change-stop-event).
+
+### Hierarchies
+
+Versioned data in a hierarchical structure is potentially complex. If a new relationship (e.g. child-of) triggers also on the parent side a new version, this changed parent version will consequently also trigger new versions on *all* children. This leads to a not very useful **cascade of new versions**. Therefore, the approach chosen here is to create only a new version on the lower hierarchy level (e.g. on the child level). The link to the parent will be done to the vl:Identity and not to the vl:Version of the parent.
+
+### Alternative Rejected Approach
+
+An alternative approach would be to have only one version per identity. The version has got all the history, the identity only the currently valid data. This would resemble more of a "Wikidata" approach.
+
+The problem with such an approach is, that this would make it difficult to build vl:successor and vl:predecessor relationships, because the vl:successor can be the same party (if a split happens, the new party is one of the followers, but the existing party is also a follower, because it is still existing). This is difficult to model with only one version per identity.
+
 ## Good Examples
+
+In this section, some good examples of the data are listed. The examples are chosen to show the different types of relationships and events that can happen in the political party data.
 
 - For different child-of relationships: Party 49
