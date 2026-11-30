@@ -49,8 +49,36 @@ An alternative approach would be to have only one version per identity. The vers
 
 The problem with such an approach is, that this would make it difficult to build vl:successor and vl:predecessor relationships, because the vl:successor can be the same party (if a split happens, the new party is one of the followers, but the existing party is also a follower, because it is still existing). This is difficult to model with only one version per identity.
 
-## Good Examples
+## Instructional Examples
 
-In this section, some good examples of the data are listed. The examples are chosen to show the different types of relationships and events that can happen in the political party data.
+In this section, some instructional examples of the data are listed. The examples are chosen to show the different types of relationships and events that can happen in the political party data.
 
-- For different child-of relationships: Party 49
+### Successor-of Event
+
+Two in, one out:
+
+- Event: https://politics.ld.admin.ch/political-party/event/4e7104e5
+- Version A in: https://politics.ld.admin.ch/political-party/version/11_1936-12-23
+- Version B in: https://politics.ld.admin.ch/political-party/version/18_1941-12-15
+- Version out: https://politics.ld.admin.ch/political-party/version/1_1971-09-22
+
+One in, two out:
+
+- Event: https://politics.ld.admin.ch/political-party/event/ccf300d4
+- Version in: https://politics.ld.admin.ch/political-party/version/122_1986-06-17
+- Version A out: https://politics.ld.admin.ch/political-party/version/110_1988-06-27
+- Version B out: https://politics.ld.admin.ch/political-party/version/80_1988-06-27
+
+### Accessed Event
+
+- Event: https://politics.ld.admin.ch/political-party/event/34a306e8
+- Accessing Version: https://politics.ld.admin.ch/political-party/version/248_1917-07-01
+- Accessed Version before: https://politics.ld.admin.ch/political-party/version/2_1921-03-06
+- Accessed Version after: https://politics.ld.admin.ch/political-party/version/2_1925-07-01
+
+### Split-from Event
+
+- Event: https://politics.ld.admin.ch/political-party/event/b6e9d0d6
+- Version before: https://politics.ld.admin.ch/political-party/version/1_1971-09-22
+- Version after: https://politics.ld.admin.ch/political-party/version/1_2008-11-01
+- Split-off Version after: https://politics.ld.admin.ch/political-party/version/13_2008-11-01
