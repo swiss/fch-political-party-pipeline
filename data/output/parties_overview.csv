@@ -51,7 +51,7 @@ id,bfs_id,founding_date,dissolution_date,name_de,abbr_de,name_fr,abbr_fr,name_it
 50,9,2003-05-05,,Partei der Arbeit des Kantons Bern,PdA POP BE,Parti ouvrier et populaire du canton de Berne,PdA POP BE,,,,,14
 51,9,1945-01-01,1998-12-31,Partei der Arbeit des Kantons Bern,,,,,,,,14
 52,,1882-12-15,1922-06-30,Bernische Volkspartei,,,,,,,,
-53,6,1937-07-01,1999-12-14,,,,,,,,,
+53,6,1937-02-23,1999-12-14,Standesring Bern,,,,,,,,
 54,4,1992-04-30,,Schweizerische Volkspartei des Kantons Luzern,SVP Kanton Luzern,,,,,,,1
 55,3,1895-07-01,,Sozialdemokratische Partei des Kantons Luzern,SP Kanton Luzern,,,,,,,2
 56,1,1831-07-01,,FDP.Die Liberalen Luzern,,,,,,,,3
@@ -91,7 +91,7 @@ id,bfs_id,founding_date,dissolution_date,name_de,abbr_de,name_fr,abbr_fr,name_it
 90,9,2019-06-15,,Partei der Arbeit der Schweiz Sektion Basel,PdAS Sektion Basel,,,,,,,14
 91,5,1905-07-01,1957-02-28,Liberale Partei des Kantons Basel-Stadt,,,,,,,,
 92,5,1957-03-01,,Liberal-Demokratische Partei Basel-Stadt,LDP,,,,,,,3
-93,6,1937-07-01,1999-12-03,Standesring BS,,,,,,,,34
+93,6,1937-03-09,1999-12-03,Standesring der Unabhängigen Baselstadt,,,,,,,,34
 94,15,1961-07-01,,Schweizer Demokraten des Kantons Basel-Stadt,SD des Kantons Basel-Stadt,,,,,,,
 95,11,1970-01-15,1993-06-30,Progressive Organisationen Basel,POB,,,,,,,408
 96,9,1921-07-01,1940-11-25,Kommunistische Partei Basel-Stadt,,,,,,,,411
@@ -240,7 +240,7 @@ id,bfs_id,founding_date,dissolution_date,name_de,abbr_de,name_fr,abbr_fr,name_it
 245,32,2010-04-28,2021-06-30,Bürgerlich-Demokratische Partei Kanton Freiburg,BDP Freiburg,Parti Bourgeois-Démocratique du canton de Fribourg,PBD Fribourg,,,,,4
 246,9,1972-07-01,,Partei der Arbeit Freiburg,,Parti ouvrier et populaire Fribourg,,,,,,14
 247,12,1985-07-01,1990-06-30,,,Ecologie et Solidarité,,,,,,43
-248,22,1838-05-20,1925-06-30,Grütliverein,,Société du Grutli,,,,,,
+248,22,1838-05-20,1925-06-30,Grütliverein - Sozialdemokratische Volkspartei der Schweiz,,,,,,,,
 249,4,1991-06-20,,Schweizerische Volkspartei des Kantons Solothurn,SVP Kanton Solothurn,,,,,,,1
 250,4,1944-07-01,1947-06-30,"Bauern-, Gewerbe- und Bürgerpartei Kanton Solothurn",BGB Kanton Solothurn,,,,,,,11
 251,3,1890-09-14,,Sozialdemokratische Partei des Kantons Solothurn,SP,,,,,,,2
@@ -302,7 +302,7 @@ id,bfs_id,founding_date,dissolution_date,name_de,abbr_de,name_fr,abbr_fr,name_it
 308,9,1944-07-01,1984-12-31,Partei der Arbeit Kanton St. Gallen,,,,,,,,14
 309,9,2003-02-28,2019-12-31,Partei der Arbeit St.Gallen,,,,,,,,14
 310,17,1987-07-01,2000-01-14,Auto-Partei St.Gallen,APSG,,,,,,,356
-311,32,1919-09-14,2021-06-06,Bürgerlich-Demokratische Partei Kanton Graubünden,BDP Graubünden,,,,,,,
+311,32,1919-09-14,2021-06-06,Bürgerlich-Demokratische Partei Kanton Graubünden,BDP Graubünden,,,,,,,4
 312,4,2008-06-19,,Schweizerische Volkspartei des Kantons Graubünden,SVP Graubünden,,,,,,,1
 313,,1873-04-02,1890-12-13,Liberaler Verein Kanton St. Gallen,,,,,,,,
 314,,1931-07-01,1945-12-31,Fortschrittliche Bürgerpartei,,,,,,,,
@@ -354,7 +354,7 @@ id,bfs_id,founding_date,dissolution_date,name_de,abbr_de,name_fr,abbr_fr,name_it
 360,3,1890-07-01,,,,Parti socialiste vaudois,PSV,,,,,2
 361,1,1845-07-01,2012-09-04,,,Parti radical-démocratique vaudois,PRDV,,,,,3
 362,1,2012-09-26,,,,PLR.Les Libéraux-Radicaux Vaud,PLRV,,,,,3
-363,5,1913-07-01,2012-09-25,,,Parti libéral vaudois,PLV,,,,,15
+363,5,1913-07-01,2012-09-25,,,Parti libéral vaudois,PLV,,,,,3
 364,34,2021-04-30,,,,Le Centre Vaud,Le Centre-VD,,,,,4
 365,2,1952-03-15,2021-04-29,,,Le Centre Vaud,Le Centre-VD,,,,,4
 366,32,2011-04-14,2021-04-29,,,Parti Bourgeois Démocratique du Canton de Vaud,PBD Vaud,,,,,4
@@ -449,3 +449,8 @@ id,bfs_id,founding_date,dissolution_date,name_de,abbr_de,name_fr,abbr_fr,name_it
 460,,1989-03-29,1994-12-31,,,Parti des automobilistes du canton de Genève,PAG,,,,,356
 461,,2023-05-15,,,,Libertés et Justice sociale,LJS,,,,,
 462,,2026-01-01,,Würde Aktion Solidarität,Das-Was,Dignité Action Solidarité,Das-Was,,,,,
+463,,1936-07-01,1999-06-30,Landesring Kanton Zürich,,,,,,,,34
+464,,1938-01-01,1994-06-30,Standesring Luzern,,,,,,,,34
+465,,1937-07-01,1949-12-31,Standesring Glarus,,,,,,,,34
+466,,1937-07-01,1984-12-31,Standesring Zug,,,,,,,,34
+467,,1937-07-01,1999-12-31,Standesring Solothurn,,,,,,,,34
